@@ -81,6 +81,64 @@ Uneven, and the type model needs to reflect it:
   reaching for `null` to mean both.
 - **Endorsements** — manual, always.
 
+## Data sources
+
+Liveness checked **2026-11-30** with real requests. Re-check before relying on any of
+these; civic-data APIs shut down often. API keys go in `.env.local` (gitignored), never
+in code or chat.
+
+### To get (keys to register)
+
+| Source | Covers | Key | Status |
+|---|---|---|---|
+| **OpenFEC API** (api.open.fec.gov) | Federal candidates, committees, campaign finance, donors. Also lists candidates already filed for the next cycle. | api.data.gov key (free; `DEMO_KEY` for testing) | Live |
+| **Congress.gov API** (api.congress.gov) | Members of Congress, office address and phone, bills, committees, some roll-call votes | Same api.data.gov key | Live |
+| **Open States API** (v3.openstates.org, run by Plural Policy) | State legislators (Ohio House and Senate), contact info, bills, votes | Free Open States key, daily limit | Live, key required |
+| **Google Civic Information API** (`voterInfo`) | Every contest on the ballot for an address, but only near an election. The `representatives` endpoint was shut down in 2025. | Google Cloud key (free tier) | Unconfirmed: returns 403 without a key. Optional; can wait. |
+
+Sign-up links: api.data.gov at https://api.data.gov/signup/, and Open States at
+https://open.pluralpolicy.com/accounts/signup/.
+
+### No key needed
+
+| Source | Covers | Status |
+|---|---|---|
+| **`unitedstates/congress-legislators`** (GitHub data files) | Social media accounts, office phones, websites, and a crosswalk of each member of Congress's IDs (Bioguide, FEC, Ballotpedia, VoteSmart, etc.) | Live |
+| **Census Geocoder** (geocoding.geo.census.gov) | Address → congressional and state legislative districts | Live |
+| **Wikidata SPARQL** (query.wikidata.org) | Social media handles and IDs for well-known politicians, looked up by Bioguide ID | Live |
+
+### Manual download or scraping
+
+| Source | Covers | Status |
+|---|---|---|
+| **Ohio Secretary of State** campaign finance | State-level campaign finance (bulk files) | Site is behind Cloudflare bot protection; scripted requests get 403. Plan on downloading by hand in a browser. |
+| **Franklin County Board of Elections** | Certified candidate lists for the whole county, including judges and county offices | Not checked by script. Published as web pages/PDFs, not an API. |
+
+### Gone (do not use)
+
+- **OpenSecrets API**: discontinued April 15, 2025.
+- **ProPublica Congress API**: no longer available.
+- **Vote Smart API**: host `api.votesmart.org` no longer resolves.
+
+### Paid (out of budget for now)
+
+Ballotpedia, BallotReady, Cicero, Democracy Works. Strongest down-ballot coverage, priced
+for organizations.
+
+### Gaps no source covers
+
+- **Endorsements**: no API anywhere. Always hand-entered.
+- **Judges and county offices**: no API for bios, finance, or contact info. Manual entry
+  or scraping.
+- **Ohio campaign finance**: data exists but isn't an API (see the Ohio Secretary of State row above).
+
+### Matching candidates across sources
+
+Each source has its own ID for the same person (e.g. Joyce Beatty is `B001281` in
+Congress.gov and Bioguide, and has a separate FEC candidate ID). A candidate record needs a
+list of IDs, one per source, before any data can be merged. `congress-legislators` supplies
+this for members of Congress; everyone else's IDs are maintained by hand.
+
 ## The ballot itself
 
 The author's voting address and precinct are deliberately not recorded in this file —
