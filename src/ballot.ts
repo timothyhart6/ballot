@@ -12,6 +12,13 @@ export type Candidate = {
   ids?: CandidateIds;
 };
 
+export function attachIds(
+  candidates: Candidate[],
+  idsByName: Record<string, CandidateIds>,
+): Candidate[] {
+  return candidates.map((candidate) => ({ ...candidate, ids: idsByName[candidate.name] }));
+}
+
 export type Race = {
   office: string;
   candidates: Candidate[];

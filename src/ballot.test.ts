@@ -1,5 +1,12 @@
 import { describe, expect, test } from "vitest";
-import { buildBallot, groupByRace, type Candidate, type Issue } from "./ballot.js";
+import {
+  attachIds,
+  buildBallot,
+  groupByRace,
+  type Candidate,
+  type CandidateIds,
+  type Issue,
+} from "./ballot.js";
 
 describe("groupByRace", () => {
   test("puts candidates running for the same office into one race", () => {
@@ -107,5 +114,24 @@ describe("Candidate ids", () => {
     const races = groupByRace([brown]);
 
     expect(races[0].candidates[0].ids?.fec).toEqual(["H2OH13033", "S6OH00163"]);
+  });
+});
+
+describe("attachIds", () => {
+  test("gives a candidate the IDs listed under their name", () => {
+    const beatty: Candidate = { name: "Joyce Beatty", office: "US House District 3" };
+    const idsByName: Record<string, CandidateIds> = {
+      "Joyce Beatty": { bioguide: "B001281", fec: ["H2OH03125"], wikidata: "Q976417" },
+    };
+
+    const result = attachIds([beatty], idsByName);
+
+    expect(result).toEqual([
+      {
+        name: "Joyce Beatty",
+        office: "US House District 3",
+        ids: { bioguide: "B001281", fec: ["H2OH03125"], wikidata: "Q976417" },
+      },
+    ]);
   });
 });
