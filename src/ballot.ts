@@ -16,7 +16,10 @@ export function attachIds(
   candidates: Candidate[],
   idsByName: Record<string, CandidateIds>,
 ): Candidate[] {
-  return candidates.map((candidate) => ({ ...candidate, ids: idsByName[candidate.name] }));
+  return candidates.map((candidate) => {
+    const ids: CandidateIds | undefined = idsByName[candidate.name];
+    return ids ? { ...candidate, ids } : candidate;
+  });
 }
 
 export type Race = {

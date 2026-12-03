@@ -134,4 +134,15 @@ describe("attachIds", () => {
       },
     ]);
   });
+
+  test("leaves a candidate without an ids property when their name isn't listed", () => {
+    const dulaney: Candidate = { name: "Cleophus Dulaney", office: "US House District 3" };
+    const idsByName: Record<string, CandidateIds> = {
+      "Joyce Beatty": { bioguide: "B001281", fec: ["H2OH03125"], wikidata: "Q976417" },
+    };
+
+    const result = attachIds([dulaney], idsByName);
+
+    expect(result).toStrictEqual([{ name: "Cleophus Dulaney", office: "US House District 3" }]);
+  });
 });
