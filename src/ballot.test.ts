@@ -79,3 +79,21 @@ describe("buildBallot", () => {
     expect(ballot.races).toEqual([]);
   });
 });
+
+describe("Candidate ids", () => {
+  test("keeps a candidate's source IDs when grouped into a race", () => {
+    const beatty: Candidate = {
+      name: "Joyce Beatty",
+      office: "US House District 3",
+      ids: { bioguide: "B001281", fec: ["H2OH03125"], wikidata: "Q976417" },
+    };
+
+    const races = groupByRace([beatty]);
+
+    expect(races[0].candidates[0].ids).toEqual({
+      bioguide: "B001281",
+      fec: ["H2OH03125"],
+      wikidata: "Q976417",
+    });
+  });
+});

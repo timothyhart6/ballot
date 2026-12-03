@@ -1,6 +1,15 @@
+// Each source's ID for the same Candidate
+export type CandidateIds = {
+  bioguide?: string;
+  //The FEC issues a new ID for each office a person runs for.
+  fec?: string[];
+  wikidata?: string;
+};
+
 export type Candidate = {
   name: string;
   office: string;
+  ids?: CandidateIds;
 };
 
 export type Race = {
