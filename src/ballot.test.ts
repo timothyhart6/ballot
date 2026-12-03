@@ -96,4 +96,16 @@ describe("Candidate ids", () => {
       wikidata: "Q976417",
     });
   });
+
+  test("keeps every FEC ID for a candidate who has run for more than one office", () => {
+    const brown: Candidate = {
+      name: "Sherrod Brown",
+      office: "US Senator",
+      ids: { fec: ["H2OH13033", "S6OH00163"] },
+    };
+
+    const races = groupByRace([brown]);
+
+    expect(races[0].candidates[0].ids?.fec).toEqual(["H2OH13033", "S6OH00163"]);
+  });
 });
