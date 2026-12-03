@@ -6,6 +6,7 @@ import {
   type Candidate,
   type CandidateIds,
   type Issue,
+  unmatchedNames,
 } from "./ballot.js";
 
 describe("groupByRace", () => {
@@ -144,5 +145,18 @@ describe("attachIds", () => {
     const result = attachIds([dulaney], idsByName);
 
     expect(result).toStrictEqual([{ name: "Cleophus Dulaney", office: "US House District 3" }]);
+  });
+});
+
+describe("unmatchedNames", () => {
+  test("lists crosswalk names that match no candidate", () => {
+    const beatty: Candidate = { name: "Joyce Beatty", office: "US House District 3" };
+    const brown: Candidate = { name: "Sherrod Brown", office: "US Senator" };
+    const idsByName: Record<string, CandidateIds> = {
+      "Joyce Beatty": { bioguide: "B001281" },
+      "Sherrod C. Brown": { bioguide: "B000944" },
+    };
+
+    expect(unmatchedNames([beatty, brown], idsByName)).toEqual(["Sherrod C. Brown"]);
   });
 });

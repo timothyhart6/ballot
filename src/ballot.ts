@@ -22,6 +22,14 @@ export function attachIds(
   });
 }
 
+export function unmatchedNames(
+  candidates: Candidate[],
+  idsByName: Record<string, CandidateIds>,
+): string[] {
+  const ballotNames = new Set(candidates.map((candidate) => candidate.name));
+  return Object.keys(idsByName).filter((name) => !ballotNames.has(name));
+}
+
 export type Race = {
   office: string;
   candidates: Candidate[];
