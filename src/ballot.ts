@@ -1,7 +1,34 @@
+// Each source's ID for the same Candidate
+export type CandidateIds = {
+  bioguide?: string;
+  //The FEC issues a new ID for each office a person runs for.
+  fec?: string[];
+  wikidata?: string;
+};
+
 export type Candidate = {
   name: string;
   office: string;
+  ids?: CandidateIds;
 };
+
+export function attachIds(
+  candidates: Candidate[],
+  idsByName: Record<string, CandidateIds>,
+): Candidate[] {
+  return candidates.map((candidate) => {
+    const ids: CandidateIds | undefined = idsByName[candidate.name];
+    return ids ? { ...candidate, ids } : candidate;
+  });
+}
+
+export function unmatchedNames(
+  candidates: Candidate[],
+  idsByName: Record<string, CandidateIds>,
+): string[] {
+  const ballotNames = new Set(candidates.map((candidate) => candidate.name));
+  return Object.keys(idsByName).filter((name) => !ballotNames.has(name));
+}
 
 export type Race = {
   office: string;

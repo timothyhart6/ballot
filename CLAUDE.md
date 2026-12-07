@@ -37,7 +37,15 @@ Concepts already covered (build on these; don't re-explain from scratch):
   `array.join`; single vs double quotes (no `char` type).
 - `===` for strings (compares contents, like Java's `.equals`).
 - Vitest: `toEqual` (deep) vs `toBe` (`Object.is`), reading the expected/received diff,
-  and why Vitest misses type errors that `tsc` catches.
+  and why Vitest misses type errors that `tsc` catches. `toStrictEqual` for when an absent
+  property and one set to `undefined` must differ. A missing export fails as `undefined`
+  at call time; a missing file fails the whole suite ("Failed Suites").
+- `Record<K, V>` as a plain-object lookup table (like `Map<K, V>`, but JSON-friendly), and
+  its gap: a missing key is typed `V` but is `undefined` at runtime. `Object.keys` (keys
+  in insertion order), `array.filter`, and `Set.has` for fast membership.
+- Spread (`{ ...obj, extra }`, a shallow copy), `=> ({ ... })` to return an object from an
+  arrow function, block-bodied arrows, optional chaining (`a?.b`), truthiness in a
+  ternary (`x ? … : …`), and returning new objects rather than mutating inputs.
 
 ## Stack
 
@@ -68,6 +76,17 @@ Candidate data splits into two categories that must be stored separately and mer
   from press releases, union sites, and newspaper editorials, and are entered by hand.
 
 A pipeline run must never overwrite hand-entered data. Design merges accordingly.
+
+**Candidate IDs** follow the same split. Each source has its own ID for a person (Bioguide,
+FEC, Wikidata), and `src/data/candidate-ids.ts` is the hand-curated crosswalk: IDs verified
+by hand, keyed by the candidate's name exactly as printed on the ballot, kept separate from
+the per-election ballot file because IDs outlast any one election. `attachIds` merges it
+into candidates at build time; a data test (`unmatchedNames`) fails if a crosswalk name
+matches no one on the ballot. Later, the pipeline should *generate* most IDs, matching by
+race (state + district + office) rather than by name, and this file shrinks to the
+exceptions a program can't settle, always taking precedence over generated IDs. IDs are
+looked up at build time, never in the visitor's browser: API keys and rate limits rule
+that out.
 
 ### Data availability, by field
 
@@ -184,9 +203,11 @@ where sources conflict, the site says so rather than picking a winner.
 - **Next: one candidate in depth.** Pick one candidate and fill in every possible field
   (endorsements, campaign finance, social media, voting record), researching which public
   APIs exist for each. The point is to measure how much of the data must be sourced by
-  hand before scaling to every candidate. Candidate not yet chosen; a judge (worst case
-  for available data) was suggested over a federal incumbent (best case). Verify any API
-  is actually live before relying on it; several civic-data APIs have shut down.
+  hand before scaling to every candidate. Started with **Joyce Beatty** (federal incumbent,
+  best case for available data); a judge (worst case) is to follow. Verify any API is
+  actually live before relying on it; several civic-data APIs have shut down.
+  *Status:* source IDs are done for Beatty and Sherrod Brown.
+  Remaining fields: campaign finance, social media, voting record, endorsements.
 
 **MVP:** a hosted static site listing every candidate on this ballot, easy to read.
 Candidate data is hardcoded for now. Which fields beyond name, party, and office make
@@ -196,7 +217,8 @@ the MVP is still undecided.
    before any React. Model races as belonging to districts, and a ballot as the set of
    districts a voter is in — not as a flat list of "my candidates" — so the per-voter
    lookup below plugs in later without a rewrite.
-   *Status:* `Candidate`, `Issue`, `groupByRace`, and `buildBallot` are done and tested.
+   *Status:* `Candidate`, `Issue`, `groupByRace`, and `buildBallot` are done and tested,
+   as are `CandidateIds` (optional per source), `attachIds`, and `unmatchedNames`.
    **Districts are deferred** to their own branch; races are still keyed by office string.
 2. **React + Vite** — render races and candidates on a plain page.
 3. **Layout and readability** — grouping, dropdowns, spacing.
@@ -235,6 +257,13 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
 - **Party labels.** Left out of the model for now. When they return, use the ballot's
   wording: Greg Levy is printed as "Other-party candidate," not "Independent" as in the
   party data saved in commit `e937818`.
+- **Duplicate names break name keys.** The ID crosswalk is keyed by ballot name, so two
+  candidates with the same name on one ballot would both get the same IDs. Not an issue
+  on this ballot, but certain at scale. The fix is our own stable person ID on each
+  candidate, with the crosswalk keyed by that instead.
+- **Crosswalk is one-sided.** Only Brown has IDs in the US Senate race. Jon Husted is a
+  current senator, so `congress-legislators` has his full set; add him (and the other
+  candidates' FEC IDs) so no race shows data for one side only.
 
 ## Setting up on a new machine
 

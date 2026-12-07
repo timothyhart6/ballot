@@ -1,5 +1,13 @@
 import { describe, expect, test } from "vitest";
-import { buildBallot, groupByRace, type Candidate, type Issue } from "./ballot.js";
+import {
+  attachIds,
+  buildBallot,
+  groupByRace,
+  type Candidate,
+  type CandidateIds,
+  type Issue,
+  unmatchedNames,
+} from "./ballot.js";
 
 describe("groupByRace", () => {
   test("puts candidates running for the same office into one race", () => {
@@ -77,5 +85,99 @@ describe("buildBallot", () => {
     const ballot = buildBallot([], [photoId]);
 
     expect(ballot.races).toEqual([]);
+  });
+});
+
+describe("Candidate ids", () => {
+  test("keeps a candidate's source IDs when grouped into a race", () => {
+    const beatty: Candidate = {
+      name: "Joyce Beatty",
+      office: "US House District 3",
+      ids: { bioguide: "B001281", fec: ["H2OH03125"], wikidata: "Q976417" },
+    };
+
+    const races = groupByRace([beatty]);
+
+    expect(races[0].candidates[0].ids).toEqual({
+      bioguide: "B001281",
+      fec: ["H2OH03125"],
+      wikidata: "Q976417",
+    });
+  });
+
+  test("keeps every FEC ID for a candidate who has run for more than one office", () => {
+    const brown: Candidate = {
+      name: "Sherrod Brown",
+      office: "US Senator",
+      ids: { fec: ["H2OH13033", "S6OH00163"] },
+    };
+
+    const races = groupByRace([brown]);
+
+    expect(races[0].candidates[0].ids?.fec).toEqual(["H2OH13033", "S6OH00163"]);
+  });
+});
+
+describe("attachIds", () => {
+  test("gives a candidate the IDs listed under their name", () => {
+    const beatty: Candidate = { name: "Joyce Beatty", office: "US House District 3" };
+    const idsByName: Record<string, CandidateIds> = {
+      "Joyce Beatty": { bioguide: "B001281", fec: ["H2OH03125"], wikidata: "Q976417" },
+    };
+
+    const result = attachIds([beatty], idsByName);
+
+    expect(result).toEqual([
+      {
+        name: "Joyce Beatty",
+        office: "US House District 3",
+        ids: { bioguide: "B001281", fec: ["H2OH03125"], wikidata: "Q976417" },
+      },
+    ]);
+  });
+
+  test("leaves a candidate without an ids property when their name isn't listed", () => {
+    const dulaney: Candidate = { name: "Cleophus Dulaney", office: "US House District 3" };
+    const idsByName: Record<string, CandidateIds> = {
+      "Joyce Beatty": { bioguide: "B001281", fec: ["H2OH03125"], wikidata: "Q976417" },
+    };
+
+    const result = attachIds([dulaney], idsByName);
+
+    expect(result).toStrictEqual([{ name: "Cleophus Dulaney", office: "US House District 3" }]);
+  });
+
+  test("leaves every candidate unchanged when the crosswalk is empty", () => {
+    const beatty: Candidate = { name: "Joyce Beatty", office: "US House District 3" };
+    const dulaney: Candidate = { name: "Cleophus Dulaney", office: "US House District 3" };
+
+    const result = attachIds([beatty, dulaney], {});
+
+    expect(result).toStrictEqual([
+      { name: "Joyce Beatty", office: "US House District 3" },
+      { name: "Cleophus Dulaney", office: "US House District 3" },
+    ]);
+  });
+});
+
+describe("unmatchedNames", () => {
+  test("lists crosswalk names that match no candidate", () => {
+    const beatty: Candidate = { name: "Joyce Beatty", office: "US House District 3" };
+    const brown: Candidate = { name: "Sherrod Brown", office: "US Senator" };
+    const idsByName: Record<string, CandidateIds> = {
+      "Joyce Beatty": { bioguide: "B001281" },
+      "Sherrod C. Brown": { bioguide: "B000944" },
+    };
+
+    expect(unmatchedNames([beatty, brown], idsByName)).toEqual(["Sherrod C. Brown"]);
+  });
+
+  test("lists every crosswalk name when there are no candidates", () => {
+    const idsByName: Record<string, CandidateIds> = {
+      "Joyce Beatty": { bioguide: "B001281" },
+      "Sherrod Brown": { bioguide: "B000944" },
+    };
+
+    expect(unmatchedNames([], idsByName)).toEqual(["Joyce Beatty", "Sherrod Brown"]);
   });
 });
