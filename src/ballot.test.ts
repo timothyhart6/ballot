@@ -146,6 +146,18 @@ describe("attachIds", () => {
 
     expect(result).toStrictEqual([{ name: "Cleophus Dulaney", office: "US House District 3" }]);
   });
+
+  test("leaves every candidate unchanged when the crosswalk is empty", () => {
+    const beatty: Candidate = { name: "Joyce Beatty", office: "US House District 3" };
+    const dulaney: Candidate = { name: "Cleophus Dulaney", office: "US House District 3" };
+
+    const result = attachIds([beatty, dulaney], {});
+
+    expect(result).toStrictEqual([
+      { name: "Joyce Beatty", office: "US House District 3" },
+      { name: "Cleophus Dulaney", office: "US House District 3" },
+    ]);
+  });
 });
 
 describe("unmatchedNames", () => {
