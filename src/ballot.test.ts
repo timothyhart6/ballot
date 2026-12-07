@@ -171,4 +171,13 @@ describe("unmatchedNames", () => {
 
     expect(unmatchedNames([beatty, brown], idsByName)).toEqual(["Sherrod C. Brown"]);
   });
+
+  test("lists every crosswalk name when there are no candidates", () => {
+    const idsByName: Record<string, CandidateIds> = {
+      "Joyce Beatty": { bioguide: "B001281" },
+      "Sherrod Brown": { bioguide: "B000944" },
+    };
+
+    expect(unmatchedNames([], idsByName)).toEqual(["Joyce Beatty", "Sherrod Brown"]);
+  });
 });
