@@ -33,6 +33,7 @@ resource "aws_cloudfront_distribution" "site" {
   default_root_object = "index.html"
   is_ipv6_enabled     = true
   http_version        = "http2and3"
+  web_acl_id          = aws_wafv2_web_acl.site.arn # required by the flat-rate plan (plan.tf)
 
   origin {
     origin_id                = "site-bucket"
