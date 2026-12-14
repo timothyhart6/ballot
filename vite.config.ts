@@ -3,6 +3,9 @@ import { defineConfig } from "vitest/config";
 
 export default defineConfig({
   plugins: [react()],
+  build: {
+    outDir: "dist-site",
+  },
   test: {
     setupFiles: ["./src/web/test-setup.ts"],
   },
