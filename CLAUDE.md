@@ -172,46 +172,48 @@ whole county.
 
 ## Roadmap
 
-### Current focus
+Work proceeds in **vertical slices** (ADR-0007): each slice runs end to end, from data to
+a deployed page, and each is taken through QRSPI on its own branch.
 
-- **The 2026 ballot is seed data.** The site won't be ready for November 3, 2026, and
-  that's fine. Before the next election the data gets replaced; the logic stays.
+### Ground rules
+
+- **The 2026 ballot is seed data.** The next ballot for this precinct (likely the May 2027
+  primary) isn't certified yet. Build on the 2026 data; swap it out later, the logic stays.
 - **Only Tim's own ballot** until there's a working prototype. Other districts, other
   voters, and the rest of the county come after that.
-- **Done:** every race, candidate, and issue on the ballot, matching the sample ballot's
-  order and wording (name and office only for candidates).
-- **Next: one candidate in depth.** Pick one candidate and fill in every possible field
-  (endorsements, campaign finance, social media, voting record), researching which public
-  APIs exist for each. The point is to measure how much of the data must be sourced by
-  hand before scaling to every candidate. Started with **Joyce Beatty** (federal incumbent,
-  best case for available data); a judge (worst case) is to follow. Verify any API is
-  actually live before relying on it; several civic-data APIs have shut down.
-  *Status:* source IDs are done for Beatty and Sherrod Brown.
-  Remaining fields: campaign finance, social media, voting record, endorsements.
 
-**MVP:** a hosted static site listing every candidate on this ballot, easy to read.
-Candidate data is hardcoded for now. Which fields beyond name, party, and office make
-the MVP is still undecided.
+### Already built (before the switch to slices)
 
-1. **Data model (TDD)** — a `Candidate` type and grouping candidates by race, tested,
-   before any React. Model races as belonging to districts, and a ballot as the set of
-   districts a voter is in — not as a flat list of "my candidates" — so the per-voter
-   lookup below plugs in later without a rewrite.
-   *Status:* `Candidate`, `Issue`, `groupByRace`, and `buildBallot` are done and tested,
-   as are `CandidateIds` (optional per source), `attachIds`, and `unmatchedNames`.
-   **Districts are deferred** to their own branch; races are still keyed by office string.
-2. **React + Vite** — render races and candidates on a plain page.
-3. **Layout and readability** — grouping, dropdowns, spacing.
-4. **Deploy** to static hosting.
-5. **Pipeline** — replace hardcoded data with government CSVs converted to JSON at build
-   time, starting with Franklin County. The aim is to scale to other counties.
+- Every race, candidate, and issue on the ballot, matching the sample ballot's order and
+  wording (name and office only for candidates).
+- `Candidate`, `Issue`, `groupByRace`, and `buildBallot`, tested; `CandidateIds`
+  (optional per source), `attachIds`, and `unmatchedNames`, tested.
+- Source IDs for Joyce Beatty and Sherrod Brown in the crosswalk.
+- **Districts are deferred:** races are still keyed by office string. When districts
+  arrive, model a ballot as the set of districts a voter is in, not a flat list of
+  "my candidates," so the per-voter lookup below plugs in without a rewrite.
+
+### Slices
+
+1. **Next: the thinnest live slice.** One candidate from the 2026 ballot, shown on a
+   static page, hosted in AWS. Which candidate, what's shown, and how it's hosted are
+   settled in this slice's Questions and Structure phases (hosting gets an ADR).
+2. **Depth on that candidate**, one field per slice, until it feels exhausted: campaign
+   finance, social media, voting record, endorsements. Each slice measures how much of
+   that field has to be sourced by hand. Verify any API is live before relying on it.
+3. **Then the next candidate**, and so on. A judge is the worst case for available data
+   and a useful contrast to a federal incumbent.
+
+Not yet sequenced: layout and readability across the whole ballot, and the pipeline that
+replaces hardcoded data with government data converted to JSON at build time. Both
+become slices when the hardcoded approach stops scaling.
 
 **Later:** Tim wants other counties, and possibly other projects, to be able to use
 this data, served as static JSON at predictable URLs. A database and API server only if
-static files stop being enough; see ADR-0002. Revisit after step 5; do not build ahead
-of it.
+static files stop being enough; see ADR-0002. Revisit once the pipeline exists; do not
+build ahead of it.
 
-**Later: per-voter ballots.** The MVP covers only Tim's ballot. Serving anyone else means
+**Later: per-voter ballots.** The prototype covers only Tim's ballot. Serving anyone else means
 determining their exact ballot, and sharing a federal district is not enough — state and
 local races differ within it. The key is the **precinct**, or more precisely the
 **ballot style** (the exact set of contests; a precinct split by a district line has more
@@ -247,7 +249,7 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
 ## Setting up on a new machine
 
 1. Clone this repo and run `npm install`.
-2. Clone Tim's `claude-config` repo to `~/dev/projects/claude-config`. The TDD workflow
+2. Clone Tim's `claude-config` repo to `~/dev/projects/claude-config`. The QRSPI workflow
    below is imported from there; without it, the workflow rules don't load.
 3. Copy `CLAUDE.local.md` over by hand. It's gitignored on purpose (personal info).
 4. Run `npm run check` to confirm everything passes.
@@ -271,11 +273,12 @@ about type errors; run `npm run typecheck` too.
 real type errors will execute happily. Run `npm run typecheck` before believing anything
 works. Do not report a change as verified on the basis of `npm run dev` alone.
 
-## Test-driven development
+## Development workflow
 
-This project follows the shared TDD workflow, imported here:
+This project is built in vertical slices with the shared QRSPI workflow (ADR-0007),
+imported here:
 
-@~/dev/projects/claude-config/tdd-workflow.md
+@~/dev/projects/claude-config/qrspi-workflow.md
 
 In this project, "green" means both `npm test` and `npm run typecheck` pass;
 `npm run check` runs both.
