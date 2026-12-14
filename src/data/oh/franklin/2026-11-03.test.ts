@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { buildBallot } from "../../../ballot.js";
+import { buildBallot, findRace } from "../../../ballot.js";
 import { candidates, issues } from "./2026-11-03.js";
 
 // Guards against editing mistakes. Expected values come from the official
@@ -138,5 +138,13 @@ describe("Franklin County, 2026-11-03 ballot data", () => {
     const numbers = issues.map((i) => i.number);
 
     expect(new Set(numbers).size).toBe(numbers.length);
+  });
+
+  // The web page looks this race up by its exact office string.
+  test("finds the 3rd District race by the office string the page uses", () => {
+    const ballot = buildBallot(candidates, issues);
+    const race = findRace(ballot, "Representative to Congress (3rd District)");
+
+    expect(race?.candidates.map((c) => c.name)).toEqual(["Joyce Beatty", "Cleophus Dulaney"]);
   });
 });

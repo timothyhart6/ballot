@@ -63,3 +63,7 @@ export type Ballot = {
 export function buildBallot(candidates: Candidate[], issues: Issue[]): Ballot {
   return { races: groupByRace(candidates), issues };
 }
+
+export function findRace(ballot: Ballot, office: string): Race | undefined {
+  return ballot.races.find((race) => race.office === office);
+}

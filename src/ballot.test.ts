@@ -2,6 +2,7 @@ import { describe, expect, test } from "vitest";
 import {
   attachIds,
   buildBallot,
+  findRace,
   groupByRace,
   type Candidate,
   type CandidateIds,
@@ -179,5 +180,19 @@ describe("unmatchedNames", () => {
     };
 
     expect(unmatchedNames([], idsByName)).toEqual(["Joyce Beatty", "Sherrod Brown"]);
+  });
+});
+
+describe("findRace", () => {
+  const beatty: Candidate = { name: "Joyce Beatty", office: "US House District 3" };
+  const brown: Candidate = { name: "Sherrod Brown", office: "US Senator" };
+  const ballot = buildBallot([beatty, brown], []);
+
+  test("returns the race whose office matches", () => {
+    expect(findRace(ballot, "US Senator")).toEqual({ office: "US Senator", candidates: [brown] });
+  });
+
+  test("returns undefined when no race has that office", () => {
+    expect(findRace(ballot, "Governor")).toBeUndefined();
   });
 });
