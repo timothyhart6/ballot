@@ -10,3 +10,4 @@ Significant, hard-to-reverse decisions, one per file. See ADR-0001 for how they 
 | [0004](0004-hand-curated-candidate-id-crosswalk.md) | Hand-curated candidate ID crosswalk | Accepted |
 | [0005](0005-sample-ballot-is-source-of-truth.md) | The sample ballot is the source of truth for ballot content | Accepted |
 | [0006](0006-editorial-stance.md) | Editorial stance: facts with sources, no recommendations | Accepted |
+| [0007](0007-vertical-slices-with-qrspi.md) | Vertical slices with QRSPI, replacing layer-by-layer TDD | Accepted |
