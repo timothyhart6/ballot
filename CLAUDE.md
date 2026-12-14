@@ -233,6 +233,15 @@ know where it came from; layout and sizing live in CSS, not component logic.
 
 Smaller items deferred on purpose, kept here so they aren't forgotten:
 
+- **Serve ballot data as JSON once the data pipeline exists.** Slice 1 imports the ballot
+  data straight into the React bundle, so any data change means rebuilding the site. When
+  the build-time data pipeline (ADR-0002) is implemented, have it write the ballot to a
+  JSON file at a predictable URL and have the page fetch it, so data can update without
+  rebuilding the app and others can reuse it. Only the data-loading code should change;
+  components already take typed data and don't know its source.
+
+- **"Vote for not more than N" lines.** The ballot prints one under every race heading.
+  Not modeled yet; adding it means checking every race against the sample ballot.
 - **Write-in lines.** The ballot prints a write-in line under Governor and US Senator.
   Not modeled yet; they aren't candidates.
 - **Party labels.** Left out of the model for now. When they return, use the ballot's
