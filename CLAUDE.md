@@ -56,37 +56,25 @@ Concepts already covered (build on these; don't re-explain from scratch):
 
 ## Architecture
 
-The data changes on the order of days and weeks, never per-request, and there are no user
-accounts or writes. So this is a **build-time pipeline, not a running service**:
+Significant decisions are recorded as ADRs in `docs/adr/` (index in its README). Read the
+relevant ADR before changing anything it covers. Accepted ADRs are never edited; a new ADR
+supersedes an old one. Draft new ADRs during a slice's Structure phase, for Tim to accept.
 
-1. Node scripts fetch from public sources and write JSON.
-2. The site is built from that JSON as static files.
-3. A scheduled job re-runs the pipeline and redeploys.
+The decisions that affect day-to-day work:
 
-Static hosting, no server to operate. Do not introduce Express, a database, or an API
-layer without discussing it first — the absence of those is a deliberate decision, not
-an oversight. A database and API may come later; see "Later" under Roadmap.
-
-### Two tiers of data
-
-Candidate data splits into two categories that must be stored separately and merged:
-
-- **Automated** — campaign finance and voting records, fetched from public sources.
-- **Hand-curated** — endorsements above all. No API publishes these anywhere; they come
-  from press releases, union sites, and newspaper editorials, and are entered by hand.
-
-A pipeline run must never overwrite hand-entered data. Design merges accordingly.
-
-**Candidate IDs** follow the same split. Each source has its own ID for a person (Bioguide,
-FEC, Wikidata), and `src/data/candidate-ids.ts` is the hand-curated crosswalk: IDs verified
-by hand, keyed by the candidate's name exactly as printed on the ballot, kept separate from
-the per-election ballot file because IDs outlast any one election. `attachIds` merges it
-into candidates at build time; a data test (`unmatchedNames`) fails if a crosswalk name
-matches no one on the ballot. Later, the pipeline should *generate* most IDs, matching by
-race (state + district + office) rather than by name, and this file shrinks to the
-exceptions a program can't settle, always taking precedence over generated IDs. IDs are
-looked up at build time, never in the visitor's browser: API keys and rate limits rule
-that out.
+- **Build-time static pipeline** ([ADR-0002](docs/adr/0002-static-build-time-pipeline.md)):
+  scripts fetch to JSON, the site is built from it as static files. No Express, database,
+  or API layer without discussing it first.
+- **Two tiers of data** ([ADR-0003](docs/adr/0003-two-tiers-of-candidate-data.md)):
+  automated and hand-curated data are stored separately; a pipeline run never overwrites
+  hand-entered data.
+- **ID crosswalk** ([ADR-0004](docs/adr/0004-hand-curated-candidate-id-crosswalk.md)):
+  `src/data/candidate-ids.ts`, keyed by ballot name, merged by `attachIds` at build time,
+  never looked up in the browser.
+- **Sample ballot is the source of truth** ([ADR-0005](docs/adr/0005-sample-ballot-is-source-of-truth.md))
+  for races, order, and wording.
+- **Facts with sources, no recommendations** ([ADR-0006](docs/adr/0006-editorial-stance.md)):
+  every substantive claim carries a source link, so the data model must carry sources.
 
 ### Data availability, by field
 
@@ -178,17 +166,9 @@ seats, seven Common Pleas judgeships (four General, two Domestic Relations, one 
 two county offices, Issue 3 (a statewide constitutional amendment on voter photo ID), and
 Issues 8 and 9 (competing Columbus charter amendments on City Council elections).
 
-The sample ballot is the source of truth for what's on this ballot: which races, their
-order, and their wording. The Board's certified lists at
+The sample ballot is the source of truth (ADR-0005). The Board's certified lists at
 https://vote.franklincountyohio.gov/election-info/2026 are a secondary source covering the
 whole county.
-
-## Editorial stance
-
-The site presents candidates factually and evenhandedly. It records what candidates have
-said, how they have voted, who has endorsed them, and who funds them. It does not rank,
-score, or recommend. Every substantive claim about a candidate carries a source link, and
-where sources conflict, the site says so rather than picking a winner.
 
 ## Roadmap
 
@@ -227,10 +207,9 @@ the MVP is still undecided.
    time, starting with Franklin County. The aim is to scale to other counties.
 
 **Later:** Tim wants other counties, and possibly other projects, to be able to use
-this data. Static JSON files at predictable URLs (e.g. `/data/oh/franklin/2026-11-03.json`)
-serve that as a read-only API. A real database and API server are on the table only if
-static files stop being enough (e.g. cross-county search, data that changes faster than
-rebuilds). Revisit after step 5; do not build ahead of it.
+this data, served as static JSON at predictable URLs. A database and API server only if
+static files stop being enough; see ADR-0002. Revisit after step 5; do not build ahead
+of it.
 
 **Later: per-voter ballots.** The MVP covers only Tim's ballot. Serving anyone else means
 determining their exact ballot, and sharing a federal district is not enough — state and
