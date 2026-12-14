@@ -7,3 +7,10 @@ dist-site/
 *.log
 # Personal info (voter address, precinct) — never commit
 CLAUDE.local.md
+
+# Terraform: provider downloads, local state, and saved plans. The lock file
+# (.terraform.lock.hcl) IS committed, like package-lock.json.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
