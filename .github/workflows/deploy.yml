@@ -78,9 +78,19 @@ jobs:
           aws s3 cp dist-site/index.html "s3://$SITE_BUCKET/index.html"
           --cache-control "no-cache"
 
+      # Any other top-level files (favicon, robots.txt, ...) keep their names too, so
+      # they get the same re-check-every-time header as index.html.
+      - name: Upload other files
+        run: >
+          aws s3 sync dist-site "s3://$SITE_BUCKET"
+          --exclude "assets/*" --exclude "index.html"
+          --cache-control "no-cache"
+
       # Only now remove assets from earlier deploys that the new page no longer uses.
+      # --size-only: asset names contain a content hash, so a file already in S3 under the
+      # same name is the same file and is never re-uploaded (which would drop its header).
       - name: Remove stale assets
-        run: aws s3 sync dist-site/assets "s3://$SITE_BUCKET/assets" --delete
+        run: aws s3 sync dist-site/assets "s3://$SITE_BUCKET/assets" --delete --size-only
 
       - name: Clear CloudFront's cached copy of the page
         run: |
@@ -91,7 +101,7 @@ jobs:
       - name: Smoke check the live site
         run: |
           html=$(curl -fsS "$SITE_URL/")
-          asset=$(echo "$html" | grep -o '/assets/index-[^"]*\.js')
+          asset=$(echo "$html" | grep -o '/assets/index-[^"]*\.js' | head -n1)
           echo "Page loads $asset"
           curl -fsS --compressed "$SITE_URL$asset" | grep -q "Joyce Beatty"
           echo "Live site shows Joyce Beatty"

@@ -250,7 +250,6 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
   JSON file at a predictable URL and have the page fetch it, so data can update without
   rebuilding the app and others can reuse it. Only the data-loading code should change;
   components already take typed data and don't know its source.
-
 - **Protect `main` with a ruleset.** In the repo, go to Settings → Rules → Rulesets. Require a pull
   request and the `Type check, test, build` status check (source: GitHub Actions), so a
   PR can't be merged until its checks pass. Tim's setting to make on GitHub; not code.
@@ -264,7 +263,14 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
 - **Duplicate names break name keys.** The ID crosswalk is keyed by ballot name, so two
   candidates with the same name on one ballot would both get the same IDs. Not an issue
   on this ballot, but certain at scale. The fix is our own stable person ID on each
-  candidate, with the crosswalk keyed by that instead.
+  candidate, with the crosswalk keyed by that instead. The same ID should replace
+  `candidate.name` as the React `key` in `RaceView`, which has the same flaw.
+- **Separate tsconfig for the site.** The shared `tsconfig.json` includes the `DOM` lib
+  for `src/web`, so Node code (the future pipeline) also type-checks browser globals like
+  `document` and would crash at runtime instead. And `vite.config.ts`, outside `src/`,
+  isn't type-checked by `npm run check` at all. Fix both together: a tsconfig for
+  `src/web` with DOM, one for root config files, and the Node config without DOM.
+  Do it before the pipeline slice.
 - **Crosswalk is one-sided.** Only Brown has IDs in the US Senate race. Jon Husted is a
   current senator, so `congress-legislators` has his full set; add him (and the other
   candidates' FEC IDs) so no race shows data for one side only.
