@@ -1,0 +1,97 @@
+name: Check and deploy
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+# Default for every job: read the repo, nothing else. Jobs ask for more explicitly.
+permissions:
+  contents: read
+
+# Naming bash explicitly turns on pipefail: a failure anywhere in a pipe fails the step.
+defaults:
+  run:
+    shell: bash
+
+env:
+  SITE_URL: https://d254uued53adzu.cloudfront.net
+  SITE_BUCKET: ballot-site-19082917
+  DISTRIBUTION_ID: EXG2IR9Z4ALZS
+
+jobs:
+  check:
+    name: Type check, test, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          cache: npm
+
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build:web
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: dist-site/
+          retention-days: 7
+
+  deploy:
+    name: Deploy to CloudFront
+    needs: check
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    # Never run two deploys at once; queue the newer one instead of cancelling mid-upload.
+    concurrency:
+      group: deploy
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write # lets this job request a GitHub OIDC token for AWS
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: dist-site/
+
+      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: us-east-1
+
+      # Hashed asset files never change content, so they can be cached for a year.
+      # Upload them before index.html, so the page never points at a missing file.
+      - name: Upload assets
+        run: >
+          aws s3 sync dist-site/assets "s3://$SITE_BUCKET/assets"
+          --cache-control "public, max-age=31536000, immutable"
+
+      # index.html keeps its name across deploys, so browsers must re-check it every time.
+      - name: Upload index.html
+        run: >
+          aws s3 cp dist-site/index.html "s3://$SITE_BUCKET/index.html"
+          --cache-control "no-cache"
+
+      # Only now remove assets from earlier deploys that the new page no longer uses.
+      - name: Remove stale assets
+        run: aws s3 sync dist-site/assets "s3://$SITE_BUCKET/assets" --delete
+
+      - name: Clear CloudFront's cached copy of the page
+        run: |
+          id=$(aws cloudfront create-invalidation --distribution-id "$DISTRIBUTION_ID" \
+            --paths "/" "/index.html" --query Invalidation.Id --output text)
+          aws cloudfront wait invalidation-completed --distribution-id "$DISTRIBUTION_ID" --id "$id"
+
+      - name: Smoke check the live site
+        run: |
+          html=$(curl -fsS "$SITE_URL/")
+          asset=$(echo "$html" | grep -o '/assets/index-[^"]*\.js')
+          echo "Page loads $asset"
+          curl -fsS --compressed "$SITE_URL$asset" | grep -q "Joyce Beatty"
+          echo "Live site shows Joyce Beatty"
