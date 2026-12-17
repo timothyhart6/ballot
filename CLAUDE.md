@@ -46,12 +46,23 @@ Concepts already covered (build on these; don't re-explain from scratch):
 - Spread (`{ ...obj, extra }`, a shallow copy), `=> ({ ... })` to return an object from an
   arrow function, block-bodied arrows, optional chaining (`a?.b`), truthiness in a
   ternary (`x ? … : …`), and returning new objects rather than mutating inputs.
+- React basics: components as functions returning JSX, typed props and destructuring them,
+  `key` on list items, conditional rendering, and `Array.find` returning `T | undefined`.
+  React Testing Library queries (`getBy` throws, `queryBy` returns `null`, `getAllBy`),
+  and the per-file `// @vitest-environment jsdom` directive.
 
 ## Stack
 
 - **TypeScript on Node**, ESM (`"type": "module"`), `strict: true`, `tsx` for the dev loop.
-- **React + Vite** for the frontend, when we get there. Not yet added.
+- **React + Vite** for the frontend, in `src/web/`. Tested with Vitest, jsdom, and React
+  Testing Library. Built to `dist-site/` (gitignored).
 - **No backend server and no database.** See the architecture note below.
+- **Hosting** ([ADR-0008](docs/adr/0008-host-on-s3-and-cloudfront.md)): a private S3 bucket
+  behind CloudFront on the flat-rate Free plan, defined in Terraform in `infra/` (see
+  `infra/README.md`). Live at https://d254uued53adzu.cloudfront.net.
+- **CI/CD:** `.github/workflows/deploy.yml`. PRs into `main` run the checks and build; a
+  merge to `main` also deploys, using GitHub OIDC to assume a deploy role (no stored AWS
+  keys). The role ARN is the `AWS_DEPLOY_ROLE_ARN` repo variable.
 - Developed in IntelliJ IDEA Ultimate, on more than one machine (macOS and Windows).
 
 ## Architecture
@@ -195,10 +206,10 @@ a deployed page, and each is taken through QRSPI on its own branch.
 
 ### Slices
 
-1. **Next: the thinnest live slice.** One candidate from the 2026 ballot, shown on a
-   static page, hosted in AWS. Which candidate, what's shown, and how it's hosted are
-   settled in this slice's Questions and Structure phases (hosting gets an ADR).
-2. **Depth on that candidate**, one field per slice, until it feels exhausted: campaign
+1. **Done: the thinnest live slice.** Joyce Beatty's race (Representative to Congress,
+   3rd District) as printed on the ballot, listing its candidates without party, on a
+   React page hosted on S3 + CloudFront, deployed by GitHub Actions.
+2. **Next: depth on that candidate**, one field per slice, until it feels exhausted: campaign
    finance, social media, voting record, endorsements. Each slice measures how much of
    that field has to be sourced by hand. Verify any API is live before relying on it.
 3. **Then the next candidate**, and so on. A judge is the worst case for available data
@@ -240,6 +251,9 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
   rebuilding the app and others can reuse it. Only the data-loading code should change;
   components already take typed data and don't know its source.
 
+- **Protect `main` with a ruleset.** In the repo, go to Settings → Rules → Rulesets. Require a pull
+  request and the `Type check, test, build` status check (source: GitHub Actions), so a
+  PR can't be merged until its checks pass. Tim's setting to make on GitHub; not code.
 - **"Vote for not more than N" lines.** The ballot prints one under every race heading.
   Not modeled yet; adding it means checking every race against the sample ballot.
 - **Write-in lines.** The ballot prints a write-in line under Governor and US Senator.
@@ -262,6 +276,8 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
    below is imported from there; without it, the workflow rules don't load.
 3. Copy `CLAUDE.local.md` over by hand. It's gitignored on purpose (personal info).
 4. Run `npm run check` to confirm everything passes.
+5. Only to change infrastructure: install Terraform and the AWS CLI, set up the `ballot`
+   AWS CLI profile, then `terraform init` in `infra/`.
 
 ## Commands
 
@@ -273,7 +289,15 @@ npm start          # node dist/index.js
 npm test           # vitest run — runs the test suite once
 npm run test:watch # vitest — re-runs tests on file save
 npm run check      # typecheck, then tests only if types pass
+npm run dev:web    # vite — local dev server for the site, reloads on save
+npm run build:web  # vite build — production build to dist-site/
+npm run preview:web # vite preview — serves dist-site/ locally, as it will be deployed
 ```
+
+Infrastructure is changed with Terraform from `infra/`, always with
+`$env:AWS_PROFILE = "ballot"` (never the default profile, which belongs to another
+project). Show Tim the `terraform plan` and apply only on his explicit approval. The site
+itself is deployed by CI on merge to `main`, not by hand.
 
 Vitest, like tsx, strips types without checking them. A passing test run says nothing
 about type errors; run `npm run typecheck` too.
