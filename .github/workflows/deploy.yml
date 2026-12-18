@@ -103,5 +103,8 @@ jobs:
           html=$(curl -fsS "$SITE_URL/")
           asset=$(echo "$html" | grep -o '/assets/index-[^"]*\.js' | head -n1)
           echo "Page loads $asset"
-          curl -fsS --compressed "$SITE_URL$asset" | grep -q "Joyce Beatty"
-          echo "Live site shows Joyce Beatty"
+          bundle=$(curl -fsS --compressed "$SITE_URL$asset")
+          for text in "Joyce Beatty" "No campaign finance reports."; do
+            grep -qF "$text" <<< "$bundle"
+            echo "Live site includes: $text"
+          done
