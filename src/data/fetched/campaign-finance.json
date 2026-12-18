@@ -1,0 +1,5323 @@
+[
+  {
+    "status": "reported",
+    "fecCandidateId": "H2OH03125",
+    "totals": [
+      {
+        "report": "pre-general",
+        "periodStart": "2025-01-01",
+        "periodEnd": "2026-10-14",
+        "raisedCents": 145625627,
+        "spentCents": 143706991,
+        "cashOnHandCents": 273175986,
+        "source": {
+          "url": "https://docquery.fec.gov/pdf/362/202612019945629362/202612019945629362.pdf",
+          "retrieved": "2026-12-18"
+        }
+      },
+      {
+        "report": "post-general",
+        "periodStart": "2025-01-01",
+        "periodEnd": "2026-11-23",
+        "raisedCents": 163937370,
+        "spentCents": 177004260,
+        "cashOnHandCents": 258190460,
+        "source": {
+          "url": "https://docquery.fec.gov/pdf/203/202612019945630203/202612019945630203.pdf",
+          "retrieved": "2026-12-18"
+        }
+      }
+    ],
+    "contributors": [
+      {
+        "kind": "small-donors",
+        "amountCents": 4715567
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1250000,
+        "donations": 5
+      },
+      {
+        "kind": "committee",
+        "name": "NMHC PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1250000,
+        "donations": 5
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE (AICPA PAC)",
+        "city": "DURHAM",
+        "state": "NC",
+        "amountCents": 1250000,
+        "donations": 5
+      },
+      {
+        "kind": "committee",
+        "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 1000000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "REALTORS POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
+        "city": "SAN JOSE",
+        "state": "CA",
+        "amountCents": 1000000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS PAC",
+        "city": "FALLS CHURCH",
+        "state": "VA",
+        "amountCents": 1000000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "BREAD FINANCIAL HOLDINGS, INC. PAC (AKA BREAD FINANCIAL PAC)",
+        "city": "PLANO",
+        "state": "TX",
+        "amountCents": 1000000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "POLITICAL EDUCATION PATTERNS POLITICAL ARM INTL UNION OPERATING ENG LOCAL 18",
+        "city": "CLEVELAND",
+        "state": "OH",
+        "amountCents": 1000000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "ALLY FINANCIAL INC. ADVOCACY POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "SYNCHRONY FINANCIAL EMPLOYEES POLITICAL ACTION COMMITTEE (SYNCPAC)",
+        "city": "STAMFORD",
+        "state": "CT",
+        "amountCents": 1000000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "PRICEWATERHOUSECOOPERS PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "THE AMERICAN ELECTRIC POWER COMMITTEE FOR RESPONSIBLE GOVERNMENT",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 1000000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "NISOURCE INC. PAC",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 1000000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "SHEET METAL WORKERS' POLITICAL ACTION LEAGUE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "FIFTH THIRD BANCORP PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "THE GOLDMAN SACHS GROUP, INC. PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 5
+      },
+      {
+        "kind": "committee",
+        "name": "THRIVENT FINANCIAL FOR LUTHERANS - EMPLOYEE POLITICAL ACTION COMMITTEE",
+        "city": "APPLETON",
+        "state": "WI",
+        "amountCents": 1000000,
+        "donations": 5
+      },
+      {
+        "kind": "committee",
+        "name": "THE HUNTINGTON BANCSHARES INCORPORATED PAC",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 1000000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "THE HOME DEPOT INC. PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "VANGUARD COMMITTEE FOR RESPONSIBLE GOVERNMENT",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "NETJETS ASSOCIATION OF SHARED AIRCRAFT PILOTS PAC; NJASAP PAC",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 1000000,
+        "donations": 7
+      },
+      {
+        "kind": "committee",
+        "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "CAPITAL ONE FINANCIAL CORP. ASSOC. POLITICAL FUND",
+        "city": "MCLEAN",
+        "state": "VA",
+        "amountCents": 1000000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "NEW YORK LIFE INSURANCE POLITICAL ACTION COMMITTEE",
+        "city": "NEW YORK",
+        "state": "NY",
+        "amountCents": 1000000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES-AFL-CIO",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 1000000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "KEYCORP ADVOCATES FUND",
+        "city": "CLEVELAND",
+        "state": "OH",
+        "amountCents": 950000,
+        "donations": 5
+      },
+      {
+        "kind": "committee",
+        "name": "ALLSTATE INSURANCE COMPANY",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 900000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "BRIDGE PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 800000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "STATE FARM FEDERAL PAC",
+        "city": "BLOOMINGTON",
+        "state": "IL",
+        "amountCents": 800000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "USBANCORP INC POLITICAL ACTION COMMITTEE",
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "amountCents": 800000,
+        "donations": 5
+      },
+      {
+        "kind": "committee",
+        "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+        "city": "STAMFORD",
+        "state": "CT",
+        "amountCents": 800000,
+        "donations": 5
+      },
+      {
+        "kind": "committee",
+        "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 750000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "WALMART INC. POLITICAL ACTION COMMITTEE FOR RESPONSIBLE GOVERNMENT",
+        "city": "BENTONVILLE",
+        "state": "AR",
+        "amountCents": 750000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "IBEW PAC VOLUNTARY FUND",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 750000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "TD BANK",
+        "city": "NEW YORK",
+        "state": "NY",
+        "amountCents": 750000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "CARDINAL HEALTH INC. PAC",
+        "city": "DUBLIN",
+        "state": "OH",
+        "amountCents": 750000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN SENIORS HOUSING ASSOCIATION",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 750000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICA'S CREDIT UNION PAC OF CREDIT UNION NATIONAL ASSOCIATION, INC.",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 750000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "M/I HOMES, INC. POLITICAL ACTION COMMITTEE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 710000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "FEDERAL EXPRESS POLITICAL ACTION COMMITTEE",
+        "city": "MEMPHIS",
+        "state": "TN",
+        "amountCents": 700000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "CWA - COPE PCC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 650000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "AMERIPRISE FINANCIAL INC. PAC (AMERIPRISEPAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 650000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "EXELON CORPORATION POLITICAL ACTION COMMITTEE (EXELON PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 650000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "LSEG US HOLDCO INC. PAC",
+        "city": "NEW YORK",
+        "state": "NY",
+        "amountCents": 600000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "WOOLPERT INC PAC",
+        "city": "BEAVERCREEK",
+        "state": "OH",
+        "amountCents": 600000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION PAC",
+        "city": "DUBLIN",
+        "state": "OH",
+        "amountCents": 600000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "BMO FINANCIAL CORP GOOD GOVERNANCE FUND: FEDERAL (BMO PAC)",
+        "city": "CHICAGO",
+        "state": "IL",
+        "amountCents": 600000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "AFLAC PAC",
+        "city": "COLUMBUS",
+        "state": "GA",
+        "amountCents": 600000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+        "city": "CHICAGO",
+        "state": "IL",
+        "amountCents": 600000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN ASSOCIATION FOR JUSTICE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 600000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 600000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "DEPOSITORY TRUST & CLEARING CORPORATION PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 600000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "THE NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION ACTION COMMITTEE FOR RURAL ELECTRIFICATION (ACRE)",
+        "city": "ARLINGTON",
+        "state": "VA",
+        "amountCents": 600000,
+        "donations": 6
+      },
+      {
+        "kind": "committee",
+        "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 550000,
+        "donations": 4
+      },
+      {
+        "kind": "individual",
+        "name": "JAMES, DONNA A.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 500000,
+        "date": "2025-11-14"
+      },
+      {
+        "kind": "committee",
+        "name": "PNC PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MORGAN STANLEY POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN CRYSTAL SUGAR COMPANY PAC",
+        "city": "MOORHEAD",
+        "state": "MN",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICA WORKS",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "LABORERS INTERNATIONAL UNION PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "TRUIST FINANCIAL CORPORATION FEDERAL PAC (FORMERLY SUNTRUST BANKS INC. POLITICAL ACTION CO",
+        "city": "RICHMOND",
+        "state": "VA",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MOLINA HEALTHCARE, INC. PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "FINANCIAL SERVICES INSTITUTE, INC. PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTEE",
+        "city": "NEW YORK",
+        "state": "NY",
+        "amountCents": 500000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "JPMORGAN CHASE & CO. PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "city": "ARLINGTON",
+        "state": "VA",
+        "amountCents": 500000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "PRINCIPAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+        "city": "DES MOINES",
+        "state": "IA",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENTS TRUSTS, INC. PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "ADTALEM GLOBAL EDUCATION INC POLITICAL ACTION COMMITTEE",
+        "city": "DOWNERS GROVE",
+        "state": "IL",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "UNITED SERVICES AUTOMOBILE ASSOCIATION EMPLOYEE PAC - USAA EMPLOYEE PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "ROCKET PAC",
+        "city": "LANSING",
+        "state": "MI",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "EDWARD JONES PAC",
+        "city": "SAINT LOUIS",
+        "state": "MO",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "BANK OF AMERICA CORPORATION FEDERAL PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "WESTERN ALLIANCE BANCORPORATION POLITICAL ACTION COMMITTEE (WABPAC)",
+        "city": "PHOENIX",
+        "state": "AZ",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "VERIZON WIRELESS COMMUNICATIONS INC./VERIZON WIRELESS GOOD GOVERNMENT CLUB",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONAL AIR TRAFFIC CONTROLLERS PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
+        "city": "ABBOTT PARK",
+        "state": "IL",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN LAND TITLE ASSOCIATION TITLE INDUSTRY PAC (TIPAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "CENCORA, INC. PAC",
+        "city": "CONSHOHOCKEN",
+        "state": "PA",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "H&R BLOCK INC. POLITICAL ACTION COMMITTEE (BLOCKPAC)",
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION FUND A",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONWIDE MUTUAL INSURANCE COMPANY FINANCIAL AND INVESTMENTS PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
+        "city": "BRENTWOOD",
+        "state": "TN",
+        "amountCents": 500000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONWIDE MUTUAL INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 500000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "DUKE ENERGY CORPORATION PAC",
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "amountCents": 500000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 500000,
+        "donations": 4
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONAL BEER WHOLESALERS ASSOCIATION PAC",
+        "city": "ALEXANDRIA",
+        "state": "VA",
+        "amountCents": 450000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+        "city": "DALLAS",
+        "state": "TX",
+        "amountCents": 450000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "ABBVIE PAC",
+        "city": "NORTH CHICAGO",
+        "state": "IL",
+        "amountCents": 450000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "HONEYWELL INTERNATIONAL POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 450000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "COMCAST CORPORATION & NBC UNIVERSAL PAC",
+        "city": "PHILADELPHIA",
+        "state": "PA",
+        "amountCents": 450000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 450000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "OHIOHEALTH STAR CORPORATION POLITICAL ACTION COMMITTEE DBA OHIOHEALTH PAC",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 450000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "THE PROCTER AND GAMBLE COMPANY",
+        "city": "CINCINNATI",
+        "state": "OH",
+        "amountCents": 400000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "THE OPTIONS CLEARING CORPORATION PAC",
+        "city": "CHICAGO",
+        "state": "IL",
+        "amountCents": 400000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "INDEPENDENT COMMUNITY BANKERS PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 400000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "STATE STREET BANK AND TRUST COMPANY VOLUNTARY POLITICAL ACTION COMMITTEE",
+        "city": "BOSTON",
+        "state": "MA",
+        "amountCents": 400000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 400000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "NORTHWESTERN MUTUAL FEDERAL POLITICAL ACTION COMMITTEE",
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "amountCents": 400000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "MASTERCARD INTERNATIONAL INC. EMPLOYEES' PAC",
+        "city": "PURCHASE",
+        "state": "NY",
+        "amountCents": 400000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 400000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 400000,
+        "donations": 4
+      },
+      {
+        "kind": "individual",
+        "name": "KRAMER, ANDREA",
+        "city": "HIGHLAND BEACH",
+        "state": "FL",
+        "amountCents": 350000,
+        "date": "2025-07-29"
+      },
+      {
+        "kind": "individual",
+        "name": "SCHIMPF, BRIAN",
+        "city": "VIENNA",
+        "state": "VA",
+        "amountCents": 350000,
+        "date": "2026-08-13"
+      },
+      {
+        "kind": "individual",
+        "name": "RAPAPORT, OWEN",
+        "city": "DENVER",
+        "state": "CO",
+        "amountCents": 350000,
+        "date": "2026-07-19"
+      },
+      {
+        "kind": "individual",
+        "name": "WEXNER, LESLIE H.",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 350000,
+        "date": "2025-06-27"
+      },
+      {
+        "kind": "individual",
+        "name": "WALKER, KIRT A",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 350000,
+        "date": "2026-06-12"
+      },
+      {
+        "kind": "individual",
+        "name": "EYCHANER, FRED J.",
+        "city": "CHICAGO",
+        "state": "IL",
+        "amountCents": 350000,
+        "date": "2026-03-31"
+      },
+      {
+        "kind": "individual",
+        "name": "EYCHANER, FRED J.",
+        "city": "CHICAGO",
+        "state": "IL",
+        "amountCents": 350000,
+        "date": "2026-03-31"
+      },
+      {
+        "kind": "individual",
+        "name": "WALKER, KIRT A",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 350000,
+        "date": "2025-03-14"
+      },
+      {
+        "kind": "individual",
+        "name": "SCHIMPF, BRIAN",
+        "city": "VIENNA",
+        "state": "VA",
+        "amountCents": 350000,
+        "date": "2025-03-14"
+      },
+      {
+        "kind": "individual",
+        "name": "EMERSON, WILLLIAM",
+        "city": "BLOOMFIELD HILLS",
+        "state": "MI",
+        "amountCents": 350000,
+        "date": "2025-12-04"
+      },
+      {
+        "kind": "individual",
+        "name": "EMERSON, WILLIAM",
+        "city": "BLOOMFIELD HILLS",
+        "state": "MI",
+        "amountCents": 350000,
+        "date": "2025-11-06"
+      },
+      {
+        "kind": "individual",
+        "name": "EDWARDS, JEFFREY W.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 350000,
+        "date": "2025-11-25"
+      },
+      {
+        "kind": "committee",
+        "name": "HEALTHCARE DISTRIBUTION ALLIANCE POLITICAL ACTION COMMITTEE",
+        "city": "ARLINGTON",
+        "state": "VA",
+        "amountCents": 350000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "SAZERAC COMPANY INC PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 350000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "SANTANDER HOLDINGS USA INC. PAC (SANTANDER US PAC)",
+        "city": "WYOMISSING",
+        "state": "PA",
+        "amountCents": 350000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "INVESCO HOLDING COMPANY (US), INC. POLITICAL ACTION COMMITTEE",
+        "city": "ATLANTA",
+        "state": "GA",
+        "amountCents": 350000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "EQUITABLE HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
+        "city": "NEW YORK",
+        "state": "NY",
+        "amountCents": 350000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "AMGEN POLITICAL ACTION COMMITTEE",
+        "city": "THOUSAND OAKS",
+        "state": "CA",
+        "amountCents": 350000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "WELLS FARGO AND COMPANY EMPLOYEE PAC (AKA WELLS FARGO EMPLOYEE PAC)",
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "amountCents": 350000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "ENTERGY CORPORATION POLITICAL ACTION COMMITTEE (ENPAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 350000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "BARCLAYS GROUP US INC. POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 350000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "ICE MILLER PAC",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 350000,
+        "donations": 3
+      },
+      {
+        "kind": "individual",
+        "name": "BANFIELD, WILLIAM",
+        "city": "ROCHESTER HILLS",
+        "state": "MI",
+        "amountCents": 300000,
+        "date": "2025-09-11"
+      },
+      {
+        "kind": "individual",
+        "name": "TROTTER, LLOYD",
+        "city": "JUPITER",
+        "state": "FL",
+        "amountCents": 300000,
+        "date": "2026-07-17"
+      },
+      {
+        "kind": "committee",
+        "name": "BOILERMAKER-BLACKSMITHS LEGISLATIVE LEAP CAMPAIGN ASSISTANCE FUND",
+        "city": "KANSAS CITY",
+        "state": "KS",
+        "amountCents": 300000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN SUGAR CANE LEAGUE OF USA INC POLITICAL ACTION COMMITTEE",
+        "city": "THIBODAUX",
+        "state": "LA",
+        "amountCents": 300000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 300000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "CROWE PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 300000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "LOCKHEED MARTIN EMPLOYEES' POLITICAL ACTION COMMITTEE",
+        "city": "ARLINGTON",
+        "state": "VA",
+        "amountCents": 300000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GDC PAC)",
+        "city": "FALLS CHURCH",
+        "state": "VA",
+        "amountCents": 300000,
+        "donations": 3
+      },
+      {
+        "kind": "committee",
+        "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 300000,
+        "donations": 3
+      },
+      {
+        "kind": "individual",
+        "name": "SCHOTTENSTEIN, ROBERT H.",
+        "city": "GAHANNA",
+        "state": "OH",
+        "amountCents": 290000,
+        "date": "2025-11-03"
+      },
+      {
+        "kind": "individual",
+        "name": "SCANTLAND, MATTHEW A.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 290000,
+        "date": "2025-11-14"
+      },
+      {
+        "kind": "individual",
+        "name": "HASLAM, JAMES",
+        "city": "KNOXVILLE",
+        "state": "TN",
+        "amountCents": 290000,
+        "date": "2025-10-27"
+      },
+      {
+        "kind": "committee",
+        "name": "FRANKLIN COUNTY DEMOCRATIC PARTY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 280000,
+        "donations": 2
+      },
+      {
+        "kind": "individual",
+        "name": "GARRETT, EULICE",
+        "city": "MIAMI",
+        "state": "FL",
+        "amountCents": 250000,
+        "date": "2026-09-10"
+      },
+      {
+        "kind": "individual",
+        "name": "SMITH BAKES, JUSTIN",
+        "city": "NEEDHAM",
+        "state": "MA",
+        "amountCents": 250000,
+        "date": "2026-09-10"
+      },
+      {
+        "kind": "individual",
+        "name": "BAKES, DANIELA",
+        "city": "NEEDHAM",
+        "state": "MA",
+        "amountCents": 250000,
+        "date": "2026-09-10"
+      },
+      {
+        "kind": "individual",
+        "name": "BRONTE, LANETTA",
+        "city": "PEMBROKE PINES",
+        "state": "FL",
+        "amountCents": 250000,
+        "date": "2026-06-19"
+      },
+      {
+        "kind": "individual",
+        "name": "SPULAK, THOMAS",
+        "city": "MCLEAN",
+        "state": "VA",
+        "amountCents": 250000,
+        "date": "2026-03-13"
+      },
+      {
+        "kind": "individual",
+        "name": "SIDDIQUI, ARSHI",
+        "city": "MIAMI BEACH",
+        "state": "FL",
+        "amountCents": 250000,
+        "date": "2026-03-13"
+      },
+      {
+        "kind": "individual",
+        "name": "JACKSON, YOLANDA",
+        "city": "HIALEAH",
+        "state": "FL",
+        "amountCents": 250000,
+        "date": "2026-03-15"
+      },
+      {
+        "kind": "individual",
+        "name": "EZELL, ANTOINE",
+        "city": "FISHERS",
+        "state": "IN",
+        "amountCents": 250000,
+        "date": "2026-03-13"
+      },
+      {
+        "kind": "individual",
+        "name": "HIGHSMITH, QUITA",
+        "city": "BRISBANE",
+        "state": "CA",
+        "amountCents": 250000,
+        "date": "2026-02-11"
+      },
+      {
+        "kind": "individual",
+        "name": "LOVE, REGINALD",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "date": "2026-02-05"
+      },
+      {
+        "kind": "individual",
+        "name": "RYAN, TIM",
+        "city": "PLAIN CITY",
+        "state": "OH",
+        "amountCents": 250000,
+        "date": "2025-03-31"
+      },
+      {
+        "kind": "individual",
+        "name": "MEEK, KENDRICK",
+        "city": "MIAMI",
+        "state": "FL",
+        "amountCents": 250000,
+        "date": "2025-03-31"
+      },
+      {
+        "kind": "individual",
+        "name": "JACKSON, YOLANDA",
+        "city": "HIALEAH",
+        "state": "FL",
+        "amountCents": 250000,
+        "date": "2025-03-14"
+      },
+      {
+        "kind": "individual",
+        "name": "DYSON, MICHAEL ERIC",
+        "city": "NASHVILLE",
+        "state": "TN",
+        "amountCents": 250000,
+        "date": "2025-03-20"
+      },
+      {
+        "kind": "individual",
+        "name": "BRONTE, LANETTA",
+        "city": "HOLLYWOOD",
+        "state": "FL",
+        "amountCents": 250000,
+        "date": "2025-03-31"
+      },
+      {
+        "kind": "individual",
+        "name": "WEILER SR., ROBERT J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 250000,
+        "date": "2025-12-04"
+      },
+      {
+        "kind": "individual",
+        "name": "STOKES, ALFRED",
+        "city": "BEXLEY",
+        "state": "OH",
+        "amountCents": 250000,
+        "date": "2025-11-08"
+      },
+      {
+        "kind": "individual",
+        "name": "SHACKELFORD, LEE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 250000,
+        "date": "2025-11-18"
+      },
+      {
+        "kind": "individual",
+        "name": "GREGORY, PAMELA",
+        "city": "REYNOLDSBURG",
+        "state": "OH",
+        "amountCents": 250000,
+        "date": "2025-11-10"
+      },
+      {
+        "kind": "individual",
+        "name": "FRIENDS OF ERICA CRAWLEY, FRIENDS OF ERICA CRA",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 250000,
+        "date": "2025-12-18"
+      },
+      {
+        "kind": "individual",
+        "name": "BARTZ, ELIZABETH",
+        "city": "AKRON",
+        "state": "OH",
+        "amountCents": 250000,
+        "date": "2025-12-31"
+      },
+      {
+        "kind": "committee",
+        "name": "THE WILLIAMS COMPANIES, INC. PAC",
+        "city": "TULSA",
+        "state": "OK",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN FEDERATION OF TEACHERS COPE- VOLUNTARY A/C",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "NAMA-PAC",
+        "city": "CHICAGO",
+        "state": "IL",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "CITIGROUP INC. POLITICAL ACTION COMMITTEE - FEDERAL (CITIGROUP PAC-FEDERAL)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN AIRLINES",
+        "city": "FORT WORTH",
+        "state": "TX",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "DMFI PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MCGUIREWOODS",
+        "city": "RICHMOND",
+        "state": "VA",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "BRICKER GRAYDON FEDERAL PAC",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "WALGREEN CO PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES ACEC PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONAL ASSOCIATION OF MANUFACTURERS PAC (NAM-PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MANAGED FUNDS ASSOCIATION PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "SMUCKERS PAC",
+        "city": "ORRVILLE",
+        "state": "OH",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "POLITICAL ACTION COMMITTEE/THE BANK OF NEW YORK MELLON CORPORATION-FEDERAL(BNY MELLON-FED)",
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MCKESSON CORPORATION EMPLOYEES POLITICAL FUND",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "EXPERIAN NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (EXPERIAN PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "UNUM GROUP POLITICAL ACTION COMMITTEE (UNUMPAC)",
+        "city": "CHATTANOOGA",
+        "state": "TN",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "TWDC ENTERPRISES 18 CORP. EMPLOYEES PAC AKA 'THE WALT DISNEY COMPANY EMPLOYEES PAC' OR 'DISNEY PAC'",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "PARAMOUNT GLOBAL POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MOTION PICTURE ASSOCIATION INC POLITICAL ACTION COMMITTEE (MPAAMERICA PAC)",
+        "city": "SHERMAN OAKS",
+        "state": "CA",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+        "city": "SPRINGFIELD",
+        "state": "MA",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "LINCOLN NATIONAL CORPORATION POLITICAL ACTION COMMITTEE (AKA LINCOLN FINANCIAL GROUP POLIT",
+        "city": "FORT WAYNE",
+        "state": "IN",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "THE AMERICAN SOCIETY OF PENSION PROFESSIONALS AND ACTUARIES POLITICAL ACTION COMMITTEE (ASPPA-NAPA PAC) A/K/A AMERICAN RETIREMENT ASSOCIATION POLITICAL ACTION COMMITTEE (ARA PAC)",
+        "city": "ARLINGTON",
+        "state": "VA",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "ARNOLD & PORTER KAYE SCHOLER LLP (APKS) PARTNERS POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "city": "ALEXANDRIA",
+        "state": "VA",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "UPSPAC",
+        "city": "GAHANNA",
+        "state": "OH",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "LIBERTY MUTUAL INSURANCE COMPANY - PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "KING & SPALDING NONPARTISAN COMMITTEE FOR GOOD GOVERNMENT",
+        "city": "ATLANTA",
+        "state": "GA",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)",
+        "city": "SOUTH SAN FRANCISCO",
+        "state": "CA",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "FIRST CITIZENS BANCSHARES INC POLITICAL ACTION COMMITTEE (FIRST CITIZENS BANCSHARES PAC)",
+        "city": "RALEIGH",
+        "state": "NC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "CVS HEALTH PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "CONGRESSIONAL BLACK CAUCUS PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "THE WENDY'S COMPANY PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "TAFT STETTINIUS & HOLLISTER LLP POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "NUCOR CORPORATION POLITICAL ACTION COMMITTEE",
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "IRONWORKERS POLITICAL ACTION LEAGUE MULTI CANDIDATE COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "INSPIRE BRANDS INC. POLITICAL ACTION COMMITTEE",
+        "city": "ATLANTA",
+        "state": "GA",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "GRANGE MUTUAL CASUALTY COMPANY PAC",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "DELOITTE POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AXON ENTERPRISE INC POLITICAL ACTION COMMITTEE",
+        "city": "SCOTTSDALE",
+        "state": "AZ",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "ATOMIC CREDIT UNION POLITICAL ACTION COMMITTEE (ACU PAC)",
+        "city": "PIKETON",
+        "state": "OH",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN INVESTMENT COUNCIL POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "ADVANCED DRAINAGE SYSTEMS, INC. PAC",
+        "city": "HILLIARD",
+        "state": "OH",
+        "amountCents": 250000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "city": "FORT WORTH",
+        "state": "TX",
+        "amountCents": 250000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "CUNA MUTUAL HOLDING COMPANY POLITICAL ACTION COMMITTEE/TRUSTAGE PAC",
+        "city": "MADISON",
+        "state": "WI",
+        "amountCents": 250000,
+        "donations": 3
+      },
+      {
+        "kind": "individual",
+        "name": "WELSH, GERALD DUANE",
+        "city": "POWELL",
+        "state": "OH",
+        "amountCents": 200000,
+        "date": "2025-09-03"
+      },
+      {
+        "kind": "individual",
+        "name": "SHUMATE, ALEX",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 200000,
+        "date": "2026-04-16"
+      },
+      {
+        "kind": "individual",
+        "name": "NG, LAURI",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "date": "2025-02-26"
+      },
+      {
+        "kind": "individual",
+        "name": "CRANE COX, SARAH W.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 200000,
+        "date": "2025-03-18"
+      },
+      {
+        "kind": "individual",
+        "name": "SOLL, BRUCE A.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 200000,
+        "date": "2025-10-29"
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "TARGET CORPORATION CITIZENS POLITICAL FORUM (TARGETCITIZENS POLITICAL FORUM)",
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "amountCents": 200000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "SCHWAN'S COMPANY POLITICAL ACTION COMMITTEE",
+        "city": "MARSHALL",
+        "state": "MN",
+        "amountCents": 200000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "FLIGHTSAFETY INTERNATIONAL INC. PAC",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 200000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN EXPRESS COMPANY POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "SONY PICTURES ENTERTAINMENT, INC. PAC",
+        "city": "CULVER CITY",
+        "state": "CA",
+        "amountCents": 200000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMAZON.COM SERVICES, INC. SEPARATE SEGREGATED FUND (AMAZON PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "POWERPAC OF THE EDISON ELECTRIC INSTITUTE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "GOOGLE INC. NETPAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "FRATERNITY AND SORORITY PAC",
+        "city": "ALEXANDRIA",
+        "state": "VA",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION POLITICAL ACTION COM (NARFE-PAC)",
+        "city": "ALEXANDRIA",
+        "state": "VA",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "ZURICH HOLDING COMPANY OF AMERICA INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "UNITED MINE WORKERS OF AMERICA",
+        "city": "TRIANGLE",
+        "state": "VA",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "GREATER OPPORTUNITIES FOR LEADERSHIP DEVELOPMENT (GOLD PAC)",
+        "city": "GAITHERSBURG",
+        "state": "MD",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN HOSPITAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "T-MOBILE USA, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "JOHNSON & JOHNSON PAC",
+        "city": "NEW BRUNSWICK",
+        "state": "NJ",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "FINANCIAL SERVICES FORUM POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "NETJETS INC. PAC",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "committee",
+        "name": "PRIMERICA INC POLITICAL ACTION COMMITTEE (PRIMERICA PAC)",
+        "city": "DULUTH",
+        "state": "GA",
+        "amountCents": 200000,
+        "donations": 2
+      },
+      {
+        "kind": "individual",
+        "name": "HYTER, TISHA",
+        "city": "BETHESDA",
+        "state": "MD",
+        "amountCents": 150000,
+        "date": "2025-07-22"
+      },
+      {
+        "kind": "individual",
+        "name": "GERMAIN, PAUL",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 150000,
+        "date": "2025-08-10"
+      },
+      {
+        "kind": "individual",
+        "name": "WRIGHT, MO",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 150000,
+        "date": "2026-09-28"
+      },
+      {
+        "kind": "individual",
+        "name": "STEWART, JENNIFER",
+        "city": "ARLINGTON",
+        "state": "VA",
+        "amountCents": 150000,
+        "date": "2026-09-17"
+      },
+      {
+        "kind": "individual",
+        "name": "SISTRUNK, RANDALL",
+        "city": "CANAL WINCHESTER",
+        "state": "OH",
+        "amountCents": 150000,
+        "date": "2026-07-14"
+      },
+      {
+        "kind": "individual",
+        "name": "ROSS, JENELL",
+        "city": "CENTERVILLE",
+        "state": "OH",
+        "amountCents": 150000,
+        "date": "2026-08-12"
+      },
+      {
+        "kind": "individual",
+        "name": "PETERSON, THERESA",
+        "city": "ALEXANDRIA",
+        "state": "VA",
+        "amountCents": 150000,
+        "date": "2026-08-10"
+      },
+      {
+        "kind": "individual",
+        "name": "NDU, ADORA",
+        "city": "CLARKSVILLE",
+        "state": "MD",
+        "amountCents": 150000,
+        "date": "2026-07-21"
+      },
+      {
+        "kind": "individual",
+        "name": "GARRETT, EULICE",
+        "city": "MIAMI",
+        "state": "FL",
+        "amountCents": 150000,
+        "date": "2026-09-10"
+      },
+      {
+        "kind": "individual",
+        "name": "DUFFY, ROSEMARY",
+        "city": "GAHANNA",
+        "state": "OH",
+        "amountCents": 150000,
+        "date": "2026-09-17"
+      },
+      {
+        "kind": "individual",
+        "name": "BRAYBOY, JOYCE M.",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "date": "2026-09-30"
+      },
+      {
+        "kind": "individual",
+        "name": "ANGEL, CHRISTIE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 150000,
+        "date": "2026-09-21"
+      },
+      {
+        "kind": "individual",
+        "name": "BURGESS, CHAKA",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "date": "2025-04-02"
+      },
+      {
+        "kind": "individual",
+        "name": "BRONTE, LANETTA",
+        "city": "PEMBROKE PINES",
+        "state": "FL",
+        "amountCents": 150000,
+        "date": "2026-06-19"
+      },
+      {
+        "kind": "individual",
+        "name": "JOHNSON, LACY",
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "amountCents": 150000,
+        "date": "2026-06-04"
+      },
+      {
+        "kind": "individual",
+        "name": "DUFFY, ROSEMARY",
+        "city": "GAHANNA",
+        "state": "OH",
+        "amountCents": 150000,
+        "date": "2026-05-26"
+      },
+      {
+        "kind": "individual",
+        "name": "DIJAMES, JENNY",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "date": "2026-03-26"
+      },
+      {
+        "kind": "individual",
+        "name": "JACKSON BUCKNER, TAMI",
+        "city": "UPPER MARLBORO",
+        "state": "MD",
+        "amountCents": 150000,
+        "date": "2026-03-12"
+      },
+      {
+        "kind": "individual",
+        "name": "VAUGHAN, JOSEPH",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "date": "2026-02-20"
+      },
+      {
+        "kind": "individual",
+        "name": "RODRIGUEZ, ALVARO",
+        "city": "WESTERVILLE",
+        "state": "OH",
+        "amountCents": 150000,
+        "date": "2026-02-20"
+      },
+      {
+        "kind": "individual",
+        "name": "BRONTE, LANETTA",
+        "city": "PEMBROKE PINES",
+        "state": "FL",
+        "amountCents": 150000,
+        "date": "2026-02-18"
+      },
+      {
+        "kind": "individual",
+        "name": "WILLIAMS, TIFFANI",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "date": "2025-03-16"
+      },
+      {
+        "kind": "individual",
+        "name": "WALLACE, PHILLIP",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "date": "2025-03-30"
+      },
+      {
+        "kind": "individual",
+        "name": "MASON, JOHN",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "date": "2025-03-18"
+      },
+      {
+        "kind": "individual",
+        "name": "GARRETT, BRANDON",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "date": "2025-03-25"
+      },
+      {
+        "kind": "individual",
+        "name": "DIJAMES, JENNY",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "date": "2025-02-28"
+      },
+      {
+        "kind": "individual",
+        "name": "DUFFY, ROSEMARY",
+        "city": "GAHANNA",
+        "state": "OH",
+        "amountCents": 150000,
+        "date": "2025-12-01"
+      },
+      {
+        "kind": "individual",
+        "name": "BARTLEY, TRUDY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 150000,
+        "date": "2025-11-10"
+      },
+      {
+        "kind": "committee",
+        "name": "STEAM FORWARD PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
+        "city": "BAY CITY",
+        "state": "MI",
+        "amountCents": 150000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MAXIMUS, INC. POLITICAL ACTION COMMITTEE",
+        "city": "MC LEAN",
+        "state": "VA",
+        "amountCents": 150000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "WASTE MANAGEMENT EMPLOYEES BETTER GOVERNMENT FUND",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "ROBIN KELLY FOR SENATE",
+        "city": "CHICAGO",
+        "state": "IL",
+        "amountCents": 150000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "DOW INC. POLITICAL ACTION COMMITTEE",
+        "city": "MIDLAND",
+        "state": "MI",
+        "amountCents": 150000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "NORTHERN TRUST CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (NORTHERN TRUST FEDERAL PAC)",
+        "city": "CHICAGO",
+        "state": "IL",
+        "amountCents": 150000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "DICKINSON WRIGHT PLLC PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 150000,
+        "donations": 3
+      },
+      {
+        "kind": "individual",
+        "name": "MERCER, PAUL L",
+        "city": "HILLIARD",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-09-19"
+      },
+      {
+        "kind": "individual",
+        "name": "MASON, THERESA",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-09-03"
+      },
+      {
+        "kind": "individual",
+        "name": "LOOSE, KURT R",
+        "city": "DUBLIN",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-09-03"
+      },
+      {
+        "kind": "individual",
+        "name": "KELLY, JENNIFER",
+        "city": "MORRISTOWN",
+        "state": "NY",
+        "amountCents": 100000,
+        "date": "2025-08-21"
+      },
+      {
+        "kind": "individual",
+        "name": "GRABILL, PATRICK M.",
+        "city": "LONDON",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-09-10"
+      },
+      {
+        "kind": "individual",
+        "name": "CLAY, WILLIAM",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "date": "2025-08-19"
+      },
+      {
+        "kind": "individual",
+        "name": "BRADLEY, DENISE",
+        "city": "SAN FRANCISCO",
+        "state": "CA",
+        "amountCents": 100000,
+        "date": "2025-08-19"
+      },
+      {
+        "kind": "individual",
+        "name": "STEVENS, ELIZABETH",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "date": "2026-09-17"
+      },
+      {
+        "kind": "individual",
+        "name": "RUPPERT, JEFFREY A.",
+        "city": "FRANKLIN",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-09-30"
+      },
+      {
+        "kind": "individual",
+        "name": "ROLFE, CATHRYN",
+        "city": "NASHVILLE",
+        "state": "TN",
+        "amountCents": 100000,
+        "date": "2026-09-17"
+      },
+      {
+        "kind": "individual",
+        "name": "MOORE, SANDRA",
+        "city": "SAINT LOUIS",
+        "state": "MO",
+        "amountCents": 100000,
+        "date": "2026-08-10"
+      },
+      {
+        "kind": "individual",
+        "name": "KRAMER, ROBERT",
+        "city": "HIGHLAND BEACH",
+        "state": "FL",
+        "amountCents": 100000,
+        "date": "2026-08-11"
+      },
+      {
+        "kind": "individual",
+        "name": "KING, GALE V",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-08-04"
+      },
+      {
+        "kind": "individual",
+        "name": "HYTER, MICHAEL",
+        "city": "BETHESDA",
+        "state": "MD",
+        "amountCents": 100000,
+        "date": "2026-07-09"
+      },
+      {
+        "kind": "individual",
+        "name": "ESTES, MAIA",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "date": "2026-08-28"
+      },
+      {
+        "kind": "individual",
+        "name": "DOYLE-AHERN, SANDRA C.",
+        "city": "BLACKLICK",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-09-15"
+      },
+      {
+        "kind": "individual",
+        "name": "CRANE COX, SARAH W.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-09-12"
+      },
+      {
+        "kind": "individual",
+        "name": "CLEMENTS, VINITA",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-08-03"
+      },
+      {
+        "kind": "individual",
+        "name": "BENNETT, MARIKO",
+        "city": "DAVIDSONVILLE",
+        "state": "MD",
+        "amountCents": 100000,
+        "date": "2026-09-10"
+      },
+      {
+        "kind": "individual",
+        "name": "EISENSHTADT, JEFFREY",
+        "city": "BLOOMFIELD HILLS",
+        "state": "MI",
+        "amountCents": 100000,
+        "date": "2026-09-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ROBERTS, WILLIAM",
+        "city": "WORTHINGTON",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-08-10"
+      },
+      {
+        "kind": "individual",
+        "name": "WOLFENBARGER, CAROL J",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-07-28"
+      },
+      {
+        "kind": "individual",
+        "name": "RUPPERT, JEFFREY A.",
+        "city": "FRANKLIN",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "PRICE, LARRY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-06-11"
+      },
+      {
+        "kind": "individual",
+        "name": "LAWSON, GARY",
+        "city": "DALLAS",
+        "state": "TX",
+        "amountCents": 100000,
+        "date": "2025-06-05"
+      },
+      {
+        "kind": "individual",
+        "name": "COOPER, ROBERT W.",
+        "city": "GAHANNA",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-06-11"
+      },
+      {
+        "kind": "individual",
+        "name": "ELNAGGAR, SUZANNE",
+        "city": "CHICAGO",
+        "state": "IL",
+        "amountCents": 100000,
+        "date": "2026-06-15"
+      },
+      {
+        "kind": "individual",
+        "name": "MCKENNA, ANNE",
+        "city": "NEW HOPE",
+        "state": "PA",
+        "amountCents": 100000,
+        "date": "2026-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "MILGROM, VALERIE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-06-11"
+      },
+      {
+        "kind": "individual",
+        "name": "K&M KLEENING SERVICE INC",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "HOLSTON, TIM L.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "DUNN, MARTY",
+        "city": "MASON",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-06-01"
+      },
+      {
+        "kind": "individual",
+        "name": "GALEANO, MICHAEL",
+        "city": "DUBLIN",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-05-28"
+      },
+      {
+        "kind": "individual",
+        "name": "WODA, JEFFREY J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-05-29"
+      },
+      {
+        "kind": "individual",
+        "name": "ROSS, JENELL",
+        "city": "CENTERVILLE",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-05-22"
+      },
+      {
+        "kind": "individual",
+        "name": "BARTLEY, TRUDY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-05-15"
+      },
+      {
+        "kind": "individual",
+        "name": "KING, GALE V",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-05-07"
+      },
+      {
+        "kind": "individual",
+        "name": "ROBERTS, WILLIAM",
+        "city": "WORTHINGTON",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-05-05"
+      },
+      {
+        "kind": "individual",
+        "name": "JAMES, LARRY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-05-05"
+      },
+      {
+        "kind": "individual",
+        "name": "MEEK, KENDRICK",
+        "city": "MIAMI",
+        "state": "FL",
+        "amountCents": 100000,
+        "date": "2026-03-30"
+      },
+      {
+        "kind": "individual",
+        "name": "MCKAY, MIKE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "date": "2026-03-30"
+      },
+      {
+        "kind": "individual",
+        "name": "GRAY, JUSTIN",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "date": "2026-03-30"
+      },
+      {
+        "kind": "individual",
+        "name": "BENNETT, MARIKO",
+        "city": "DAVIDSONVILLE",
+        "state": "MD",
+        "amountCents": 100000,
+        "date": "2026-03-31"
+      },
+      {
+        "kind": "individual",
+        "name": "LETTS, RICHARD",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-03-24"
+      },
+      {
+        "kind": "individual",
+        "name": "HARDEMON, BILLY",
+        "city": "WEST PARK",
+        "state": "FL",
+        "amountCents": 100000,
+        "date": "2026-03-13"
+      },
+      {
+        "kind": "individual",
+        "name": "DOTSON, ALBERT",
+        "city": "MIAMI",
+        "state": "FL",
+        "amountCents": 100000,
+        "date": "2026-03-12"
+      },
+      {
+        "kind": "individual",
+        "name": "CROWLEY, JOSEPH",
+        "city": "ARLINGTON",
+        "state": "VA",
+        "amountCents": 100000,
+        "date": "2026-03-03"
+      },
+      {
+        "kind": "individual",
+        "name": "WOLFENBARGER, CAROL J",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2026-02-11"
+      },
+      {
+        "kind": "individual",
+        "name": "WAGAR, KIRK",
+        "city": "MIAMI SHORES",
+        "state": "FL",
+        "amountCents": 100000,
+        "date": "2025-03-16"
+      },
+      {
+        "kind": "individual",
+        "name": "SHACKELFORD, LEE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-02-07"
+      },
+      {
+        "kind": "individual",
+        "name": "MOORE, MEGAN",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "date": "2025-03-14"
+      },
+      {
+        "kind": "individual",
+        "name": "MCGEE BROWN, YVETTE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-03-14"
+      },
+      {
+        "kind": "individual",
+        "name": "MCCRAY, KIM",
+        "city": "MIRAMAR",
+        "state": "FL",
+        "amountCents": 100000,
+        "date": "2025-03-16"
+      },
+      {
+        "kind": "individual",
+        "name": "LAZARUS, MARY K.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-03-14"
+      },
+      {
+        "kind": "individual",
+        "name": "KEY, KEITH B.",
+        "city": "POWELL",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-03-12"
+      },
+      {
+        "kind": "individual",
+        "name": "GETTMAN, LUCY C.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-03-06"
+      },
+      {
+        "kind": "individual",
+        "name": "FRAZIER, ROSALYN",
+        "city": "MIRAMAR",
+        "state": "FL",
+        "amountCents": 100000,
+        "date": "2025-03-26"
+      },
+      {
+        "kind": "individual",
+        "name": "EMERSON, LANGSTON",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "date": "2025-02-26"
+      },
+      {
+        "kind": "individual",
+        "name": "DUFFY, ROSEMARY",
+        "city": "GAHANNA",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-03-25"
+      },
+      {
+        "kind": "individual",
+        "name": "BURNS, KHEPHRA",
+        "city": "NEW YORK",
+        "state": "NY",
+        "amountCents": 100000,
+        "date": "2025-03-15"
+      },
+      {
+        "kind": "individual",
+        "name": "BRAYNON, OSCAR",
+        "city": "MIAMI",
+        "state": "FL",
+        "amountCents": 100000,
+        "date": "2025-03-27"
+      },
+      {
+        "kind": "individual",
+        "name": "BARTLEY, TRUDY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-03-17"
+      },
+      {
+        "kind": "individual",
+        "name": "ALUTTO, JOSEPH A.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-03-18"
+      },
+      {
+        "kind": "individual",
+        "name": "STRICKLAND, FRANCES SMITH PH.D.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-12-09"
+      },
+      {
+        "kind": "individual",
+        "name": "STEWART, BRYAN G",
+        "city": "ATLANTA",
+        "state": "GA",
+        "amountCents": 100000,
+        "date": "2025-10-27"
+      },
+      {
+        "kind": "individual",
+        "name": "ROBINSON, TIM",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-11-10"
+      },
+      {
+        "kind": "individual",
+        "name": "MITCHELL, MOLLY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-10-27"
+      },
+      {
+        "kind": "individual",
+        "name": "MCDONALD, TAUANA F",
+        "city": "ANN ARBOR",
+        "state": "MI",
+        "amountCents": 100000,
+        "date": "2025-11-14"
+      },
+      {
+        "kind": "individual",
+        "name": "GETTMAN, LUCY C.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-12-01"
+      },
+      {
+        "kind": "individual",
+        "name": "DOYLE-AHERN, SANDRA C.",
+        "city": "BLACKLICK",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-12-06"
+      },
+      {
+        "kind": "individual",
+        "name": "DIJAMES, JENNY",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "date": "2025-12-12"
+      },
+      {
+        "kind": "individual",
+        "name": "BRETHETON, STACIA",
+        "city": "WORTHINGTON",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-12-01"
+      },
+      {
+        "kind": "individual",
+        "name": "BRANDT, BARBARA K.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "date": "2025-12-02"
+      },
+      {
+        "kind": "committee",
+        "name": "SEAFARERS POLITICAL ACTIVITY DONATION - SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
+        "city": "CAMP SPRINGS",
+        "state": "MD",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "FRIENDS OF FAVOR",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS SEPARATE SEGREGATED FUND (CRNA-PAC)",
+        "city": "PARK RIDGE",
+        "state": "IL",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "SAREPTA PAC",
+        "city": "SAUSALITO",
+        "state": "CA",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "DELTA  AIR LINES INC POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "WESTFIELD EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE",
+        "city": "WESTFIELD CENTER",
+        "state": "OH",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "TRANSPORT WORKERS UNION POLITICAL CONTRIBUTIONS COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "THE TRAVELERS COMPANIES, INC. POLITICAL ACTION COMMITTEE (T-PAC)",
+        "city": "HARTFORD",
+        "state": "CT",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "PRUDENTIAL FINANCIAL INC. FEDERAL POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "NELSON MULLINS RILEY AND SCARBOROUGH",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MARSH & MCLENNAN COMPANIES, INC. PAC (MMCPAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "FRIENDS OF ERICA CRAWLEY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
+        "city": "PHILADELPHIA",
+        "state": "PA",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "COMMERCIAL REAL ESTATE FINANCE COUNCIL PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MORTGAGE GUARANTY INSURANCE CORPORATION POLITICAL ACTION COMMITTEE ('MGIC-PAC')",
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "FLORIDA SUGAR CANE LEAGUE PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+        "city": "BOISE",
+        "state": "ID",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "NAIOP-PAC",
+        "city": "HERNDON",
+        "state": "VA",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "ELECTRONIC TRANSACTIONS ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "DEMOCRATS WIN FUND",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "WORTHINGTON INDUSTRIES PAC",
+        "city": "WORTHINGTON",
+        "state": "OH",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "NASDAQ, INC. PAC (NASDAQ PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "INTERNATIONAL COUNCIL OF SHOPPING CENTERS, INC PAC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "SIDECAR HEALTH INC. POLITICAL ACTION COMMITTEE",
+        "city": "EL SEGUNDO",
+        "state": "CA",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "COMMUNITY BANKERS ASSOCIATION OF OHIO FEDERAL PAC (CBAO FED PAC)",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "PROTECTIVE LIFE CORPORATION FEDERAL POLITICAL ACTION COMMITTEE ('PROTECTPAC')",
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "DISCOVERY COMMUNICATIONS, LLC PAC (WBD PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
+        "city": "BOSTON",
+        "state": "MA",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "K&L GATES LLP POLITICAL ACTION COMMITTEE (DC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "JOHN HANCOCK LIFE INSURANCE COMPANY (USA) FEDERAL POLITICAL ACTION COMMITTEE",
+        "city": "BOSTON",
+        "state": "MA",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "SAMMONS ENTERPRISES INC. POLITICAL ACTION COMMITTEE",
+        "city": "DALLAS",
+        "state": "TX",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MUTUAL OF OMAHA COMPANIES PAC (IMPAC)",
+        "city": "OMAHA",
+        "state": "NE",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "CIGNA CORPORATION POLITICAL ACTION COMMITTEE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
+        "city": "SAINT LOUIS",
+        "state": "MO",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "AMERICAN FAMILY MUTUAL INSURANCE COMPANY, S.I. FEDERAL PAC (AMFAM PAC)",
+        "city": "MADISON",
+        "state": "WI",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "SOUTHWEST AIRLINES PILOTS' ASSOCIATION POLITICAL ACTION COMMITTEE (SWAPA PAC)",
+        "city": "DALLAS",
+        "state": "TX",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "OHIO FARM BUREAU FEDERATION INC-AGRICULTURE FOR GOOD GOVERNMENT PAC (OFBF-AGGPAC)",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 100000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "GREATER COLUMBUS CHAMBER OF COMMERCE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 80000,
+        "donations": 2
+      },
+      {
+        "kind": "individual",
+        "name": "RANSIER, FREDERICK L. III",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 75000,
+        "date": "2025-03-25"
+      },
+      {
+        "kind": "individual",
+        "name": "KEVIN HIGHTOWER",
+        "city": "REYNOLDSBURG",
+        "state": "OH",
+        "amountCents": 60000,
+        "date": "2026-03-24"
+      },
+      {
+        "kind": "individual",
+        "name": "ANGEL, CHRISTIE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-08-06"
+      },
+      {
+        "kind": "individual",
+        "name": "WHITTAKER, TIFFANI",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-07-11"
+      },
+      {
+        "kind": "individual",
+        "name": "WATLEY, SHAWNA",
+        "city": "BOWIE",
+        "state": "MD",
+        "amountCents": 50000,
+        "date": "2026-09-16"
+      },
+      {
+        "kind": "individual",
+        "name": "SIEGEL, NAOMI",
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "amountCents": 50000,
+        "date": "2026-09-17"
+      },
+      {
+        "kind": "individual",
+        "name": "SHORR, PATTI",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-09-13"
+      },
+      {
+        "kind": "individual",
+        "name": "PACE, CINDY",
+        "city": "ATLANTA",
+        "state": "GA",
+        "amountCents": 50000,
+        "date": "2026-08-04"
+      },
+      {
+        "kind": "individual",
+        "name": "O'BRIEN, SHEILA",
+        "city": "SOUTH BEND",
+        "state": "IN",
+        "amountCents": 50000,
+        "date": "2026-09-16"
+      },
+      {
+        "kind": "individual",
+        "name": "MCCOY, MOYER",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-08-11"
+      },
+      {
+        "kind": "individual",
+        "name": "KLINE, KELTON",
+        "city": "CIRCLEVILLE",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-08-03"
+      },
+      {
+        "kind": "individual",
+        "name": "JACKSON, ALETHIA",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-09-23"
+      },
+      {
+        "kind": "individual",
+        "name": "ISAACSON, KENDRA",
+        "city": "ALEXANDRIA",
+        "state": "VA",
+        "amountCents": 50000,
+        "date": "2026-07-13"
+      },
+      {
+        "kind": "individual",
+        "name": "HOWARD, MARK",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-08-03"
+      },
+      {
+        "kind": "individual",
+        "name": "HONORABLE, COLETTE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-07-27"
+      },
+      {
+        "kind": "individual",
+        "name": "HOLMES, ELSIE",
+        "city": "PLANO",
+        "state": "TX",
+        "amountCents": 50000,
+        "date": "2026-08-11"
+      },
+      {
+        "kind": "individual",
+        "name": "HILTEBRAND, DAVID J",
+        "city": "HENRICO",
+        "state": "VA",
+        "amountCents": 50000,
+        "date": "2026-09-16"
+      },
+      {
+        "kind": "individual",
+        "name": "HAWLEY, CRAIG",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-08-03"
+      },
+      {
+        "kind": "individual",
+        "name": "GUZMAN LOWREY, CARMEN",
+        "city": "MCLEAN",
+        "state": "VA",
+        "amountCents": 50000,
+        "date": "2026-08-11"
+      },
+      {
+        "kind": "individual",
+        "name": "GAMBLE, MELANIE",
+        "city": "UPPER MARLBORO",
+        "state": "MD",
+        "amountCents": 50000,
+        "date": "2026-09-16"
+      },
+      {
+        "kind": "individual",
+        "name": "FURNISS, NATALIE",
+        "city": "LANCASTER",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-07-17"
+      },
+      {
+        "kind": "individual",
+        "name": "FROMMEYER, TIM",
+        "city": "DUBLIN",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-08-03"
+      },
+      {
+        "kind": "individual",
+        "name": "ENGLISH, STEVEN M.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-07-22"
+      },
+      {
+        "kind": "individual",
+        "name": "DOW, DEANA H.",
+        "city": "GAITHERSBURG",
+        "state": "MD",
+        "amountCents": 50000,
+        "date": "2026-07-12"
+      },
+      {
+        "kind": "individual",
+        "name": "CARP, BERT",
+        "city": "ANNAPOLIS",
+        "state": "MD",
+        "amountCents": 50000,
+        "date": "2026-09-12"
+      },
+      {
+        "kind": "individual",
+        "name": "BENNETT, MARIKO",
+        "city": "DAVIDSONVILLE",
+        "state": "MD",
+        "amountCents": 50000,
+        "date": "2026-08-11"
+      },
+      {
+        "kind": "individual",
+        "name": "DOW, AYANA",
+        "city": "GAITHERSBURG",
+        "state": "MD",
+        "amountCents": 50000,
+        "date": "2026-07-23"
+      },
+      {
+        "kind": "individual",
+        "name": "SHACKELFORD, LEE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-07-04"
+      },
+      {
+        "kind": "individual",
+        "name": "TERRY, SYD",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-06-15"
+      },
+      {
+        "kind": "individual",
+        "name": "MOORE, MEGAN",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-06-15"
+      },
+      {
+        "kind": "individual",
+        "name": "KAZMI, REYAHD D.",
+        "city": "CHICAGO",
+        "state": "IL",
+        "amountCents": 50000,
+        "date": "2026-06-15"
+      },
+      {
+        "kind": "individual",
+        "name": "DAVISON, CASEY",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-06-08"
+      },
+      {
+        "kind": "individual",
+        "name": "CHATAS, GEOFFREY",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-06-13"
+      },
+      {
+        "kind": "individual",
+        "name": "THOMAS, ANDREW M.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "NOBLE, CHARLES",
+        "city": "PICKERINGTON",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "WILLIAMS, CURTISS",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-06-02"
+      },
+      {
+        "kind": "individual",
+        "name": "TYLER LEE, DAWN R",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-06-07"
+      },
+      {
+        "kind": "individual",
+        "name": "L WALTON, SEAN",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-06-01"
+      },
+      {
+        "kind": "individual",
+        "name": "BEATTY, OTTO B. JR.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-06-07"
+      },
+      {
+        "kind": "individual",
+        "name": "BROWN, SUSAN",
+        "city": "DOYLESTOWN",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-05-26"
+      },
+      {
+        "kind": "individual",
+        "name": "DOW, DEANA H.",
+        "city": "GAITHERSBURG",
+        "state": "MD",
+        "amountCents": 50000,
+        "date": "2026-05-19"
+      },
+      {
+        "kind": "individual",
+        "name": "CHARLES, TARA",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-05-22"
+      },
+      {
+        "kind": "individual",
+        "name": "KING, GALE V",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-05-07"
+      },
+      {
+        "kind": "individual",
+        "name": "MARTIN, KENNETH",
+        "city": "SAINT PAUL",
+        "state": "MN",
+        "amountCents": 50000,
+        "date": "2026-04-20"
+      },
+      {
+        "kind": "individual",
+        "name": "THORNELL, PAUL",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-03-30"
+      },
+      {
+        "kind": "individual",
+        "name": "SANDERS, KEITH",
+        "city": "LONG GROVE",
+        "state": "IL",
+        "amountCents": 50000,
+        "date": "2026-03-29"
+      },
+      {
+        "kind": "individual",
+        "name": "TIBBLES, LANCE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-03-24"
+      },
+      {
+        "kind": "individual",
+        "name": "STRICKLAND, FRANCES SMITH PH.D.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-03-24"
+      },
+      {
+        "kind": "individual",
+        "name": "KATZENMEYER, THOMAS J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-03-24"
+      },
+      {
+        "kind": "individual",
+        "name": "CLYBURN, WILLIAM JR.",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-03-18"
+      },
+      {
+        "kind": "individual",
+        "name": "SAUNDERS, GAYLE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2026-03-10"
+      },
+      {
+        "kind": "individual",
+        "name": "MAKONNEN, MAHLET",
+        "city": "MANASSAS",
+        "state": "VA",
+        "amountCents": 50000,
+        "date": "2026-03-13"
+      },
+      {
+        "kind": "individual",
+        "name": "HONORABLE, COLETTE",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-03-15"
+      },
+      {
+        "kind": "individual",
+        "name": "CROOKS, ENRIQUE",
+        "city": "KEY BISCAYNE",
+        "state": "FL",
+        "amountCents": 50000,
+        "date": "2026-03-13"
+      },
+      {
+        "kind": "individual",
+        "name": "JONES, MICHAEL",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2023-03-16"
+      },
+      {
+        "kind": "individual",
+        "name": "DAVISON, CASEY",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2026-01-23"
+      },
+      {
+        "kind": "individual",
+        "name": "VAN SANT, CAITLIN",
+        "city": "ALEXANDRIA",
+        "state": "VA",
+        "amountCents": 50000,
+        "date": "2025-02-25"
+      },
+      {
+        "kind": "individual",
+        "name": "STRICKLAND, FRANCES SMITH PH.D.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-03-21"
+      },
+      {
+        "kind": "individual",
+        "name": "SAUNDERS SR., JERRY",
+        "city": "PICKERINGTON",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-03-25"
+      },
+      {
+        "kind": "individual",
+        "name": "ROSS, JENELL",
+        "city": "CENTERVILLE",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-03-20"
+      },
+      {
+        "kind": "individual",
+        "name": "MILGROM, VALERIE AND JEFF",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-03-12"
+      },
+      {
+        "kind": "individual",
+        "name": "JACKSON, ALETHIA",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2025-03-16"
+      },
+      {
+        "kind": "individual",
+        "name": "ESTES, MAIA",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2025-03-18"
+      },
+      {
+        "kind": "individual",
+        "name": "DOW, DEANA H.",
+        "city": "GAITHERSBURG",
+        "state": "MD",
+        "amountCents": 50000,
+        "date": "2025-03-10"
+      },
+      {
+        "kind": "individual",
+        "name": "DAVIS, CHRISTOPHER",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2025-03-28"
+      },
+      {
+        "kind": "individual",
+        "name": "COLEMAN, MICHAEL B",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-03-25"
+      },
+      {
+        "kind": "individual",
+        "name": "BRANDT, BARBARA K.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-03-19"
+      },
+      {
+        "kind": "individual",
+        "name": "BENTON, FRED",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-03-25"
+      },
+      {
+        "kind": "individual",
+        "name": "TIBERI, DENICE",
+        "city": "GALENA",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-11-21"
+      },
+      {
+        "kind": "individual",
+        "name": "TEACH, DONNA",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-11-10"
+      },
+      {
+        "kind": "individual",
+        "name": "SHORR, PATTI",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-11-24"
+      },
+      {
+        "kind": "individual",
+        "name": "RAMSEY, STEPHEN",
+        "city": "PORT LUDLOW",
+        "state": "WA",
+        "amountCents": 50000,
+        "date": "2025-12-23"
+      },
+      {
+        "kind": "individual",
+        "name": "MILLER, RICHARD",
+        "city": "UPPER ARLINGTON",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-11-10"
+      },
+      {
+        "kind": "individual",
+        "name": "MCCLIMON, PATRICIA J.",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-11-14"
+      },
+      {
+        "kind": "individual",
+        "name": "KLEIN, ISRAEL",
+        "city": "CHEVY CHASE",
+        "state": "MD",
+        "amountCents": 50000,
+        "date": "2025-11-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ENGLISH, STEVEN M.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-11-03"
+      },
+      {
+        "kind": "individual",
+        "name": "DOW, DEANA H.",
+        "city": "GAITHERSBURG",
+        "state": "MD",
+        "amountCents": 50000,
+        "date": "2025-12-09"
+      },
+      {
+        "kind": "individual",
+        "name": "DIJAMES, JENNY",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "date": "2025-11-21"
+      },
+      {
+        "kind": "individual",
+        "name": "DEHAYS, BRAD",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-11-14"
+      },
+      {
+        "kind": "individual",
+        "name": "CRANE, ANN",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 50000,
+        "date": "2025-11-14"
+      },
+      {
+        "kind": "committee",
+        "name": "FRIENDS OF SHANNON HARDIN",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MILLER FOR AMEIRCA",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 50000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "BGR GOVERNMENT AFFAIRS, LLC",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
+        "city": "BELLE GLADE",
+        "state": "FL",
+        "amountCents": 50000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
+        "city": "WAHPETON",
+        "state": "ND",
+        "amountCents": 50000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION POLITICAL ACTION COMMITTEE (PCMA PAC)",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 50000,
+        "donations": 1
+      },
+      {
+        "kind": "individual",
+        "name": "IBEL, REBECCA",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 45000,
+        "date": "2025-11-18"
+      },
+      {
+        "kind": "committee",
+        "name": "CHERYL BROOKS SULLIVAN COMMITTEE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 35000,
+        "donations": 2
+      },
+      {
+        "kind": "individual",
+        "name": "SINHA, NIRMAL K.",
+        "city": "WORTHINGTON",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2025-06-11"
+      },
+      {
+        "kind": "individual",
+        "name": "SHAW, JOSEPH H.",
+        "city": "DAYTON",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2025-06-11"
+      },
+      {
+        "kind": "individual",
+        "name": "JONES, TERRY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2025-06-11"
+      },
+      {
+        "kind": "individual",
+        "name": "BEARD, KAREN L.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2025-06-11"
+      },
+      {
+        "kind": "individual",
+        "name": "SINHA, NIRMAL K.",
+        "city": "WORTHINGTON",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2026-06-05"
+      },
+      {
+        "kind": "individual",
+        "name": "NOBLE, CHERYL",
+        "city": "POINCIANA",
+        "state": "FL",
+        "amountCents": 30000,
+        "date": "2026-06-07"
+      },
+      {
+        "kind": "individual",
+        "name": "HICKS II, WILLIAM",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2026-06-05"
+      },
+      {
+        "kind": "individual",
+        "name": "GEHRING, CHARLES W",
+        "city": "WORTHINGTON",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2026-06-05"
+      },
+      {
+        "kind": "individual",
+        "name": "BROWN, LINDA N.",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2026-06-01"
+      },
+      {
+        "kind": "individual",
+        "name": "STEPHENS, DEIDRE",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2026-05-30"
+      },
+      {
+        "kind": "individual",
+        "name": "CAGE-WOODWARD, MELANIE",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2026-05-30"
+      },
+      {
+        "kind": "individual",
+        "name": "BRYANT, KRISTIN J.",
+        "city": "REYNOLDSBURG",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2026-05-22"
+      },
+      {
+        "kind": "individual",
+        "name": "BEARD, KAREN L.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2026-05-22"
+      },
+      {
+        "kind": "individual",
+        "name": "MCDANIEL, WILLIAM",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2026-05-14"
+      },
+      {
+        "kind": "individual",
+        "name": "MINOR, MARC",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2026-05-08"
+      },
+      {
+        "kind": "individual",
+        "name": "GOLDBERG, LYNDA",
+        "city": "MORGANTOWN",
+        "state": "WV",
+        "amountCents": 30000,
+        "date": "2026-05-07"
+      },
+      {
+        "kind": "individual",
+        "name": "GABBE, PATRICIA TEMPLE M.D.",
+        "city": "BEXLEY",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2025-03-18"
+      },
+      {
+        "kind": "individual",
+        "name": "MISER, DEDE",
+        "city": "BLACKLICK",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2025-11-21"
+      },
+      {
+        "kind": "individual",
+        "name": "GIBSON, SALLIE D",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2025-11-19"
+      },
+      {
+        "kind": "individual",
+        "name": "FENLON, MARY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2025-11-30"
+      },
+      {
+        "kind": "individual",
+        "name": "FENLON, MARY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2025-11-30"
+      },
+      {
+        "kind": "individual",
+        "name": "BURNS, KEITH",
+        "city": "NEW YORK",
+        "state": "NY",
+        "amountCents": 30000,
+        "date": "2025-11-26"
+      },
+      {
+        "kind": "individual",
+        "name": "ANGEL, CHRISTIE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2025-11-30"
+      },
+      {
+        "kind": "individual",
+        "name": "ALLISON RUSSO, CITIZENS TO ELECT",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 30000,
+        "date": "2025-11-18"
+      },
+      {
+        "kind": "individual",
+        "name": "WEISNER, TOM",
+        "city": "LOS ANGELES",
+        "state": "CA",
+        "amountCents": 25000,
+        "date": "2026-09-17"
+      },
+      {
+        "kind": "individual",
+        "name": "STROHM, ANNE",
+        "city": "LA GRANGE",
+        "state": "IL",
+        "amountCents": 25000,
+        "date": "2026-09-07"
+      },
+      {
+        "kind": "individual",
+        "name": "SMOOT, BARB",
+        "city": "WESTERVILLE",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-09-12"
+      },
+      {
+        "kind": "individual",
+        "name": "POWELL, AQUILA",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 25000,
+        "date": "2026-07-02"
+      },
+      {
+        "kind": "individual",
+        "name": "O'BRIEN, KEVIN",
+        "city": "WESTERVILLE",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-07-28"
+      },
+      {
+        "kind": "individual",
+        "name": "MCMILLAN, TRACY",
+        "city": "FAIRFIELD",
+        "state": "CT",
+        "amountCents": 25000,
+        "date": "2026-08-11"
+      },
+      {
+        "kind": "individual",
+        "name": "MARSHALL, NICHOLE B",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-09-28"
+      },
+      {
+        "kind": "individual",
+        "name": "HUGGINS, KITO",
+        "city": "BROOKLYN",
+        "state": "NY",
+        "amountCents": 25000,
+        "date": "2026-09-16"
+      },
+      {
+        "kind": "individual",
+        "name": "HARDENBROOK, JENNIFER K.",
+        "city": "LEBANON",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-09-20"
+      },
+      {
+        "kind": "individual",
+        "name": "GELBMAN, SCOTT",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 25000,
+        "date": "2026-07-13"
+      },
+      {
+        "kind": "individual",
+        "name": "FISHER, KENNETH",
+        "city": "PLANO",
+        "state": "TX",
+        "amountCents": 25000,
+        "date": "2026-09-29"
+      },
+      {
+        "kind": "individual",
+        "name": "FEIST, GENA",
+        "city": "NEW YORK",
+        "state": "NY",
+        "amountCents": 25000,
+        "date": "2026-09-18"
+      },
+      {
+        "kind": "individual",
+        "name": "BOYER, KATE",
+        "city": "FLAGSTAFF",
+        "state": "AZ",
+        "amountCents": 25000,
+        "date": "2026-09-15"
+      },
+      {
+        "kind": "individual",
+        "name": "ALKIRE, WILLIAM",
+        "city": "ASHBURN",
+        "state": "VA",
+        "amountCents": 25000,
+        "date": "2026-09-18"
+      },
+      {
+        "kind": "individual",
+        "name": "ADU, SANDERS L.",
+        "city": "LAUREL",
+        "state": "MD",
+        "amountCents": 25000,
+        "date": "2026-09-30"
+      },
+      {
+        "kind": "individual",
+        "name": "HELD, THOMAS",
+        "city": "OAKWOOD",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-09-01"
+      },
+      {
+        "kind": "individual",
+        "name": "WOODARD, RAMONE D.",
+        "city": "UPPER ARLINGTON",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-06-11"
+      },
+      {
+        "kind": "individual",
+        "name": "TYLER LEE, DAWN R",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-06-11"
+      },
+      {
+        "kind": "individual",
+        "name": "PRICE, HOMER W.",
+        "city": "ENGLEWOOD",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-06-11"
+      },
+      {
+        "kind": "individual",
+        "name": "HILSON, DANIEL G. ESQ.",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-05-27"
+      },
+      {
+        "kind": "individual",
+        "name": "FRIENDMAN, LAWRENCE",
+        "city": "SKOKIE",
+        "state": "IL",
+        "amountCents": 25000,
+        "date": "2025-05-04"
+      },
+      {
+        "kind": "individual",
+        "name": "BARBER, JACKIE",
+        "city": "MEQUON",
+        "state": "WI",
+        "amountCents": 25000,
+        "date": "2026-06-30"
+      },
+      {
+        "kind": "individual",
+        "name": "BRATT, CAROL",
+        "city": "BRIER",
+        "state": "WA",
+        "amountCents": 25000,
+        "date": "2026-06-25"
+      },
+      {
+        "kind": "individual",
+        "name": "SHAW, JOSEPH H.",
+        "city": "DAYTON",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-06-08"
+      },
+      {
+        "kind": "individual",
+        "name": "LIEBMAN, THOMAS",
+        "city": "LAKE BARRINGTON",
+        "state": "IL",
+        "amountCents": 25000,
+        "date": "2026-06-13"
+      },
+      {
+        "kind": "individual",
+        "name": "JACOB, GILLIAN",
+        "city": "ASHBURN",
+        "state": "VA",
+        "amountCents": 25000,
+        "date": "2026-06-13"
+      },
+      {
+        "kind": "individual",
+        "name": "HENRIQUES, FABIAN",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-06-08"
+      },
+      {
+        "kind": "individual",
+        "name": "GUALCO, JEFFREY",
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "amountCents": 25000,
+        "date": "2026-06-13"
+      },
+      {
+        "kind": "individual",
+        "name": "NEELY, DEMETRIES J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "COLEMAN, MICHAEL B",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "CLYDE, KATHLEEN M.",
+        "city": "KENT",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "PRICE, HOMER W.",
+        "city": "ENGLEWOOD",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-06-02"
+      },
+      {
+        "kind": "individual",
+        "name": "HINTON, OZIE",
+        "city": "DAYTON",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-06-03"
+      },
+      {
+        "kind": "individual",
+        "name": "GRAHAM, SHARI HICKS",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-06-06"
+      },
+      {
+        "kind": "individual",
+        "name": "FOWLER, JAMES G",
+        "city": "DAYTON",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-06-05"
+      },
+      {
+        "kind": "individual",
+        "name": "DOUGLAS, STEPHAN",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-05-31"
+      },
+      {
+        "kind": "individual",
+        "name": "SMOOT, BARBARA",
+        "city": "WESTERVILLE",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-05-22"
+      },
+      {
+        "kind": "individual",
+        "name": "WOODARD, JACLYN H.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-05-11"
+      },
+      {
+        "kind": "individual",
+        "name": "WILLIAMS, AMBER",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-05-15"
+      },
+      {
+        "kind": "individual",
+        "name": "LATNEY, CYNTHIA",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-05-08"
+      },
+      {
+        "kind": "individual",
+        "name": "HARCHA, MICHELLE D.V.M",
+        "city": "GROVE CITY",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-05-05"
+      },
+      {
+        "kind": "individual",
+        "name": "JACKSON, ALETHIA",
+        "city": "WASHINGTON",
+        "state": "DC",
+        "amountCents": 25000,
+        "date": "2026-03-31"
+      },
+      {
+        "kind": "individual",
+        "name": "WILLIAMS, SABRINA",
+        "city": "MIAMI LAKES",
+        "state": "FL",
+        "amountCents": 25000,
+        "date": "2026-03-13"
+      },
+      {
+        "kind": "individual",
+        "name": "TILLMAN, SAMARA",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-03-10"
+      },
+      {
+        "kind": "individual",
+        "name": "MINTO, BROOKE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-03-10"
+      },
+      {
+        "kind": "individual",
+        "name": "KING, JULIET",
+        "city": "MIAMI",
+        "state": "FL",
+        "amountCents": 25000,
+        "date": "2026-03-14"
+      },
+      {
+        "kind": "individual",
+        "name": "KING, JANETTA",
+        "city": "WATERFORD",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-03-10"
+      },
+      {
+        "kind": "individual",
+        "name": "HOLLAND, ROBERT",
+        "city": "MIAMI",
+        "state": "FL",
+        "amountCents": 25000,
+        "date": "2026-03-14"
+      },
+      {
+        "kind": "individual",
+        "name": "HAMLER, ELSIE",
+        "city": "MIAMI",
+        "state": "FL",
+        "amountCents": 25000,
+        "date": "2026-03-14"
+      },
+      {
+        "kind": "individual",
+        "name": "GEHRING, CHARLES W",
+        "city": "WORTHINGTON",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-03-09"
+      },
+      {
+        "kind": "individual",
+        "name": "FLOWERS, MICHAEL",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-03-09"
+      },
+      {
+        "kind": "individual",
+        "name": "WEIKER, MARK",
+        "city": "BEXLEY",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-03-06"
+      },
+      {
+        "kind": "individual",
+        "name": "MILGROM, VALERIE AND JEFF",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-03-05"
+      },
+      {
+        "kind": "individual",
+        "name": "MALONE, MARGARET",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2026-03-04"
+      },
+      {
+        "kind": "individual",
+        "name": "SMITH, KEENA MCDOWELL",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-03-07"
+      },
+      {
+        "kind": "individual",
+        "name": "MINOR, KIMBERLY",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-03-18"
+      },
+      {
+        "kind": "individual",
+        "name": "MARTN, C. SUNNY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-03-18"
+      },
+      {
+        "kind": "individual",
+        "name": "GEHRING, CHARLES W",
+        "city": "WORTHINGTON",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-03-18"
+      },
+      {
+        "kind": "individual",
+        "name": "BISHOP, JOHN",
+        "city": "MARCO ISLAND",
+        "state": "FL",
+        "amountCents": 25000,
+        "date": "2025-03-04"
+      },
+      {
+        "kind": "individual",
+        "name": "ANGEL, CHRISTIE L.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-03-20"
+      },
+      {
+        "kind": "individual",
+        "name": "SMOOT, BARBARA",
+        "city": "WESTERVILLE",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-11-12"
+      },
+      {
+        "kind": "individual",
+        "name": "SMOOT, BARBARA",
+        "city": "WESTERVILLE",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-11-05"
+      },
+      {
+        "kind": "individual",
+        "name": "HILL, GALE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "date": "2025-10-06"
+      },
+      {
+        "kind": "committee",
+        "name": "FRIENDS FOR BANKSTON",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 25000,
+        "donations": 1
+      },
+      {
+        "kind": "individual",
+        "name": "NEELY, DEMETRIES J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 20000,
+        "date": "2025-12-05"
+      },
+      {
+        "kind": "individual",
+        "name": "RADD, TOMMIE R",
+        "city": "GAHANNA",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-09-12"
+      },
+      {
+        "kind": "individual",
+        "name": "PERFECT, KIMBER M.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-09-12"
+      },
+      {
+        "kind": "individual",
+        "name": "LAWSON-ROWE, MEREDITH R.",
+        "city": "REYNOLDSBURG",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-09-18"
+      },
+      {
+        "kind": "individual",
+        "name": "JOSEPH, REVERSA R",
+        "city": "POWELL",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-09-16"
+      },
+      {
+        "kind": "individual",
+        "name": "HUNTINGTON, LESLIE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-09-30"
+      },
+      {
+        "kind": "individual",
+        "name": "GIBSON, SALLIE D",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-09-12"
+      },
+      {
+        "kind": "individual",
+        "name": "EVANS, RHONDA",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-09-16"
+      },
+      {
+        "kind": "individual",
+        "name": "CONRAD, PAMELA J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-09-17"
+      },
+      {
+        "kind": "individual",
+        "name": "CONRAD, PAMELA J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-09-15"
+      },
+      {
+        "kind": "individual",
+        "name": "COLLINS, JULIE MARIA",
+        "city": "NEWARK",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-09-12"
+      },
+      {
+        "kind": "individual",
+        "name": "SILBERSTEIN, MICHAEL L.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "PALEY, EILEEN",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "WOLFE, LUCY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-06-03"
+      },
+      {
+        "kind": "individual",
+        "name": "TUCKER, ALLEN",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-06-04"
+      },
+      {
+        "kind": "individual",
+        "name": "ROBERTS, MYSHEIKA WILLIAMS",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-06-01"
+      },
+      {
+        "kind": "individual",
+        "name": "BRYANT, PAULINE",
+        "city": "CANAL WINCHESTER",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-06-07"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSON, DEREK",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-06-03"
+      },
+      {
+        "kind": "individual",
+        "name": "MARTIN-KING, CHARITY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-05-26"
+      },
+      {
+        "kind": "individual",
+        "name": "LAWSON-ROWE, MEREDITH R.",
+        "city": "REYNOLDSBURG",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-05-29"
+      },
+      {
+        "kind": "individual",
+        "name": "JURIST, NIEL",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-05-31"
+      },
+      {
+        "kind": "individual",
+        "name": "COLLINS, JULIE MARIA",
+        "city": "NEWARK",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-05-29"
+      },
+      {
+        "kind": "individual",
+        "name": "GIBSON, SALLIE D",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-05-07"
+      },
+      {
+        "kind": "individual",
+        "name": "EVANS, RHONDA",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-04-16"
+      },
+      {
+        "kind": "individual",
+        "name": "WOLFE, LUCY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-03-09"
+      },
+      {
+        "kind": "individual",
+        "name": "SWISHER, DR. STEPHEN",
+        "city": "ETNA",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2026-03-10"
+      },
+      {
+        "kind": "individual",
+        "name": "WOLFE, LUCY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2025-12-05"
+      },
+      {
+        "kind": "individual",
+        "name": "MINOR, KIMBERLY",
+        "city": "NEW ALBANY",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2025-11-20"
+      },
+      {
+        "kind": "individual",
+        "name": "MARTIN-KING, CHARITY",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2025-12-06"
+      },
+      {
+        "kind": "individual",
+        "name": "LAWSON-ROWE, MEREDITH R.",
+        "city": "REYNOLDSBURG",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2025-12-01"
+      },
+      {
+        "kind": "individual",
+        "name": "LAWSON, RUTH",
+        "city": "SPRINGFIELD",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2025-12-01"
+      },
+      {
+        "kind": "individual",
+        "name": "JONES, ERIKA CLARK",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2025-12-01"
+      },
+      {
+        "kind": "individual",
+        "name": "JACKSON, JANET E.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2025-11-24"
+      },
+      {
+        "kind": "individual",
+        "name": "GEHRING, CHARLES W",
+        "city": "WORTHINGTON",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2025-11-19"
+      },
+      {
+        "kind": "individual",
+        "name": "GARRETT, SYLVIA A",
+        "city": "WESTERVILLE",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2025-11-10"
+      },
+      {
+        "kind": "individual",
+        "name": "EVANS, RHONDA",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2025-11-10"
+      },
+      {
+        "kind": "individual",
+        "name": "COLLINS, JULIE MARIA",
+        "city": "NEWARK",
+        "state": "OH",
+        "amountCents": 15000,
+        "date": "2025-12-02"
+      },
+      {
+        "kind": "committee",
+        "name": "FRIENDS OF MEREDITH LAWSON-ROWE",
+        "city": "REYNOLDSBURG",
+        "state": "OH",
+        "amountCents": 15000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "CHIPPS FOR MADISON TOWNSHIP",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "FRIENDS OF HEARCEL CRAIG",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 15000,
+        "donations": 1
+      },
+      {
+        "kind": "individual",
+        "name": "KLOPFER, KENNETH",
+        "city": "LONGMEADOW",
+        "state": "MA",
+        "amountCents": 10000,
+        "date": "2026-09-20"
+      },
+      {
+        "kind": "individual",
+        "name": "CONRAD, PAMELA J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 10000,
+        "date": "2026-07-01"
+      },
+      {
+        "kind": "individual",
+        "name": "RAMOS FIELDS, ANGELA",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 10000,
+        "date": "2025-04-04"
+      },
+      {
+        "kind": "individual",
+        "name": "KLECKLEY, TONI L",
+        "city": "BRICE",
+        "state": "OH",
+        "amountCents": 10000,
+        "date": "2026-06-09"
+      },
+      {
+        "kind": "individual",
+        "name": "TUCKER, ALLEN",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 10000,
+        "date": "2026-06-04"
+      },
+      {
+        "kind": "individual",
+        "name": "LAWSON, RUTH",
+        "city": "SPRINGFIELD",
+        "state": "OH",
+        "amountCents": 10000,
+        "date": "2026-05-21"
+      },
+      {
+        "kind": "individual",
+        "name": "GREEN, YAZ",
+        "city": "POWELL",
+        "state": "OH",
+        "amountCents": 10000,
+        "date": "2026-05-07"
+      },
+      {
+        "kind": "individual",
+        "name": "PALEY, EILEEN",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 10000,
+        "date": "2026-03-09"
+      },
+      {
+        "kind": "individual",
+        "name": "HUNTINGTON, LESLIE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 10000,
+        "date": "2026-03-10"
+      },
+      {
+        "kind": "individual",
+        "name": "COLE, PHIL",
+        "city": "UPPER ARLINGTON",
+        "state": "OH",
+        "amountCents": 10000,
+        "date": "2025-02-15"
+      },
+      {
+        "kind": "individual",
+        "name": "COLE, PHIL",
+        "city": "UPPER ARLINGTON",
+        "state": "OH",
+        "amountCents": 10000,
+        "date": "2025-01-15"
+      },
+      {
+        "kind": "committee",
+        "name": "FRIENDS OF LUCY MCBATH INC.",
+        "city": "MARIETTA",
+        "state": "GA",
+        "amountCents": 10000,
+        "donations": 1
+      },
+      {
+        "kind": "committee",
+        "name": "CLARKE FOR CONGRESS",
+        "city": "BROOKLYN",
+        "state": "NY",
+        "amountCents": 8333,
+        "donations": 1
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSON, DEREK",
+        "city": "REYNOLDSBURG",
+        "state": "OH",
+        "amountCents": 7500,
+        "date": "2026-03-10"
+      },
+      {
+        "kind": "individual",
+        "name": "HUNTINGTON, LESLIE",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 5000,
+        "date": "2026-03-24"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2025-09-15"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2025-07-15"
+      },
+      {
+        "kind": "individual",
+        "name": "GREENE, JOEL",
+        "city": "LOUISVILLE",
+        "state": "CO",
+        "amountCents": 2500,
+        "date": "2025-07-31"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2026-09-15"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2026-08-15"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2026-07-15"
+      },
+      {
+        "kind": "individual",
+        "name": "KLOPFER, KENNETH",
+        "city": "LONGMEADOW",
+        "state": "MA",
+        "amountCents": 2500,
+        "date": "2026-09-06"
+      },
+      {
+        "kind": "individual",
+        "name": "KLOPFER, KENNETH",
+        "city": "LONGMEADOW",
+        "state": "MA",
+        "amountCents": 2500,
+        "date": "2026-08-06"
+      },
+      {
+        "kind": "individual",
+        "name": "KLOPFER, KENNETH",
+        "city": "LONGMEADOW",
+        "state": "MA",
+        "amountCents": 2500,
+        "date": "2026-07-06"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2026-06-15"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2026-05-15"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2026-04-15"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2026-03-15"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2026-02-15"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2026-01-15"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2025-12-15"
+      },
+      {
+        "kind": "individual",
+        "name": "LEONARD, EDWARD J.",
+        "city": "COLUMBUS",
+        "state": "OH",
+        "amountCents": 2500,
+        "date": "2025-11-15"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2025-09-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2025-08-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2025-07-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2026-09-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2026-08-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2026-07-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2026-06-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2026-05-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2026-04-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2026-03-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2026-02-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2026-01-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2025-12-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2025-11-10"
+      },
+      {
+        "kind": "individual",
+        "name": "ANDERSEN, CHRISTOPHER",
+        "city": "THE PLAINS",
+        "state": "OH",
+        "amountCents": 2000,
+        "date": "2025-10-10"
+      },
+      {
+        "kind": "individual",
+        "name": "WEISS, PHYLISS",
+        "city": "ENGLEWOOD",
+        "state": "NJ",
+        "amountCents": 1000,
+        "date": "2025-08-17"
+      },
+      {
+        "kind": "individual",
+        "name": "WEISS, PHYLISS",
+        "city": "ENGLEWOOD",
+        "state": "NJ",
+        "amountCents": 1000,
+        "date": "2025-08-17"
+      },
+      {
+        "kind": "individual",
+        "name": "ZEMEN, MICHAEL",
+        "city": "BONITA SPRINGS",
+        "state": "FL",
+        "amountCents": 199,
+        "date": "2025-07-05"
+      }
+    ],
+    "itemizedThrough": "2026-09-30",
+    "contributorsSource": {
+      "url": "https://www.fec.gov/data/receipts/?committee_id=C00507368&two_year_transaction_period=2026",
+      "retrieved": "2026-12-18"
+    }
+  },
+  {
+    "status": "no-reports",
+    "fecCandidateId": "H0OH03137",
+    "source": {
+      "url": "https://www.fec.gov/data/candidate/H0OH03137/",
+      "retrieved": "2026-12-18"
+    }
+  }
+]
