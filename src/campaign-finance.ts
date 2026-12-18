@@ -1,3 +1,13 @@
+import {
+  fail,
+  readList,
+  readNumber,
+  readObject,
+  readString,
+  readStringOrNull,
+  readWholeNumber,
+} from "./parse.js";
+
 // Campaign finance for one candidate, as fetched from the FEC (ADR-0002, ADR-0003).
 // Money is stored as whole cents: JavaScript numbers are floating point, and summing
 // dollar amounts like 188855.85 drifts by fractions of a cent.
@@ -79,6 +89,22 @@ export type FecReceipt = {
   line_number: string; // the line of the FEC form the receipt is reported on
 };
 
+// Checks one row from the API before it's trusted as an FecReceipt.
+export function parseFecReceipt(value: unknown, path: string): FecReceipt {
+  const object = readObject(value, path);
+  return {
+    contributor_name: readString(object, "contributor_name", path),
+    contributor_city: readStringOrNull(object, "contributor_city", path),
+    contributor_state: readStringOrNull(object, "contributor_state", path),
+    contributor_id: readStringOrNull(object, "contributor_id", path),
+    contribution_receipt_amount: readNumber(object, "contribution_receipt_amount", path),
+    contribution_receipt_date: readString(object, "contribution_receipt_date", path),
+    election_type: readStringOrNull(object, "election_type", path),
+    memo_code: readStringOrNull(object, "memo_code", path),
+    line_number: readString(object, "line_number", path),
+  };
+}
+
 // The FEC sends dollars; we store whole cents. Rounding removes floating point error
 // (188855.85 * 100 is 18885584.999999998).
 function toCents(dollars: number): number {
@@ -138,6 +164,22 @@ export type FecReport = {
   pdf_url: string;
 };
 
+// Checks one row from the API before it's trusted as an FecReport.
+export function parseFecReport(value: unknown, path: string): FecReport {
+  const object = readObject(value, path);
+  return {
+    report_type: readString(object, "report_type", path),
+    coverage_start_date: readString(object, "coverage_start_date", path),
+    coverage_end_date: readString(object, "coverage_end_date", path),
+    file_number: readWholeNumber(object, "file_number", path),
+    total_receipts_period: readNumber(object, "total_receipts_period", path),
+    total_disbursements_period: readNumber(object, "total_disbursements_period", path),
+    cash_on_hand_end_period: readNumber(object, "cash_on_hand_end_period", path),
+    individual_unitemized_contributions_period: readString(object, "individual_unitemized_contributions_period", path),
+    pdf_url: readString(object, "pdf_url", path),
+  };
+}
+
 // An amended report is listed once per version. Keep the newest version of each report:
 // the one with the highest file number, as the FEC numbers filings in the order received.
 // Returned oldest period first.
@@ -194,44 +236,8 @@ export function summarizeReports(
 
 // --- Reading the committed JSON back in ---
 // A JSON import is only loosely typed (`status` is just a string), so the file is treated
-// as `unknown` and checked field by field. A wrong shape fails loudly at startup instead
-// of rendering nonsense. `path` names the field in errors, e.g. "[0].totals[1].raisedCents".
-
-function fail(path: string, expected: string): never {
-  throw new Error(`campaign-finance.json: ${path} should be ${expected}`);
-}
-
-function isObject(value: unknown): value is Record<string, unknown> {
-  return typeof value === "object" && value !== null && !Array.isArray(value);
-}
-
-function readObject(value: unknown, path: string): Record<string, unknown> {
-  if (!isObject(value)) fail(path, "an object");
-  return value;
-}
-
-function readString(object: Record<string, unknown>, key: string, path: string): string {
-  const value = object[key];
-  if (typeof value !== "string") fail(`${path}.${key}`, "text");
-  return value;
-}
-
-function readWholeNumber(object: Record<string, unknown>, key: string, path: string): number {
-  const value = object[key];
-  if (typeof value !== "number" || !Number.isInteger(value)) fail(`${path}.${key}`, "a whole number");
-  return value;
-}
-
-function readList<T>(
-  object: Record<string, unknown>,
-  key: string,
-  path: string,
-  parseItem: (item: unknown, itemPath: string) => T,
-): T[] {
-  const value = object[key];
-  if (!Array.isArray(value)) fail(`${path}.${key}`, "a list");
-  return value.map((item, index) => parseItem(item, `${path}.${key}[${index}]`));
-}
+// as `unknown` and checked field by field with the helpers in parse.ts. A wrong shape
+// fails loudly at startup instead of rendering nonsense.
 
 function parseSource(value: unknown, path: string): Source {
   const object = readObject(value, path);
@@ -305,8 +311,8 @@ export function parseCampaignFinance(value: unknown, path: string): CampaignFina
 
 // The whole file: a list with one entry per candidate.
 export function parseCampaignFinanceFile(json: unknown): CampaignFinance[] {
-  if (!Array.isArray(json)) fail("the file", "a list");
-  return json.map((entry, index) => parseCampaignFinance(entry, `[${index}]`));
+  if (!Array.isArray(json)) fail("campaign-finance.json", "a list");
+  return json.map((entry, index) => parseCampaignFinance(entry, `campaign-finance.json[${index}]`));
 }
 
 // The `count` largest contributors, plus anyone tied with the last of them.

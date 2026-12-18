@@ -1,3 +1,5 @@
+import { isObject } from "../parse.js";
+
 // A small client for the FEC's API (api.open.fec.gov). The API takes the key as a URL
 // parameter, so URLs are never put in error messages or logs.
 
@@ -28,10 +30,6 @@ type Page = {
   count: number; // total results across all pages
   lastIndexes: Record<string, string> | null; // where the next page starts, on some endpoints
 };
-
-function isObject(value: unknown): value is Record<string, unknown> {
-  return typeof value === "object" && value !== null && !Array.isArray(value);
-}
 
 function isStringRecord(value: unknown): value is Record<string, string> {
   return isObject(value) && Object.values(value).every((item) => typeof item === "string");

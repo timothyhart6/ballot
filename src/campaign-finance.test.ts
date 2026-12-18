@@ -7,6 +7,8 @@ import {
   latestVersions,
   parseCampaignFinance,
   parseCampaignFinanceFile,
+  parseFecReceipt,
+  parseFecReport,
   rankContributors,
   summarizeReports,
   topWithTies,
@@ -335,7 +337,7 @@ describe("parseCampaignFinance", () => {
     const bad = asJson({ ...noReports, status: "pending" });
 
     expect(() => parseCampaignFinance(bad, "[0]")).toThrow(
-      'campaign-finance.json: [0].status should be "reported" or "no-reports"',
+      '[0].status should be "reported" or "no-reports"',
     );
   });
 
@@ -375,10 +377,73 @@ describe("parseCampaignFinance", () => {
 
   test("reads a whole file, naming each entry by its position", () => {
     expect(parseCampaignFinanceFile(asJson([reported, noReports]))).toEqual([reported, noReports]);
-    expect(() => parseCampaignFinanceFile(asJson([reported, { status: "x" }]))).toThrow("[1].fecCandidateId");
+    expect(() => parseCampaignFinanceFile(asJson([reported, { status: "x" }]))).toThrow("campaign-finance.json[1].fecCandidateId should be text");
   });
 
   test("rejects a file that is not a list", () => {
-    expect(() => parseCampaignFinanceFile({})).toThrow("the file should be a list");
+    expect(() => parseCampaignFinanceFile({})).toThrow("campaign-finance.json should be a list");
+  });
+});
+
+describe("parseFecReceipt", () => {
+  // Shaped like a real row from /schedules/schedule_a/, which has many more fields.
+  const row = {
+    contributor_name: "PNC PAC", contributor_city: "WASHINGTON", contributor_state: "DC",
+    contributor_id: "C00035519", contribution_receipt_amount: 5000, contribution_receipt_date: "2025-09-11",
+    election_type: "P2026", memo_code: null, line_number: "11C",
+    sub_id: "4080720251215632335", contributor_employer: null, pdf_url: "https://docquery.fec.gov/x.pdf",
+  };
+
+  test("keeps the fields we use and drops the rest", () => {
+    expect(parseFecReceipt(row, "row")).toEqual({
+      contributor_name: "PNC PAC", contributor_city: "WASHINGTON", contributor_state: "DC",
+      contributor_id: "C00035519", contribution_receipt_amount: 5000, contribution_receipt_date: "2025-09-11",
+      election_type: "P2026", memo_code: null, line_number: "11C",
+    });
+  });
+
+  test("accepts null where the API leaves a field empty", () => {
+    const sparse = { ...row, contributor_city: null, contributor_state: null, contributor_id: null, election_type: null };
+
+    expect(parseFecReceipt(sparse, "row")).toMatchObject({ contributor_city: null, election_type: null });
+  });
+
+  test("rejects an amount sent as text", () => {
+    expect(() => parseFecReceipt({ ...row, contribution_receipt_amount: "5000" }, "row")).toThrow(
+      "row.contribution_receipt_amount should be a number",
+    );
+  });
+
+  test("rejects a row with no date", () => {
+    expect(() => parseFecReceipt({ ...row, contribution_receipt_date: null }, "row")).toThrow(
+      "row.contribution_receipt_date should be text",
+    );
+  });
+});
+
+describe("parseFecReport", () => {
+  // Shaped like a real row from /committee/{id}/reports/.
+  const row = {
+    report_type: "30G", coverage_start_date: "2026-10-15T00:00:00", coverage_end_date: "2026-11-23T00:00:00",
+    file_number: 2051925, total_receipts_period: 183117.43, total_disbursements_period: 332972.69,
+    cash_on_hand_end_period: 2581904.6, individual_unitemized_contributions_period: "9362.43",
+    pdf_url: "https://docquery.fec.gov/pdf/203/202612019945630203/202612019945630203.pdf",
+    most_recent: true, total_receipts_ytd: "1587889.89",
+  };
+
+  test("keeps the fields we use, including the unitemized amount the API sends as text", () => {
+    const { most_recent, total_receipts_ytd, ...expected } = row;
+
+    expect(parseFecReport(row, "report")).toEqual(expected);
+  });
+
+  test("rejects a file number that is not a whole number", () => {
+    expect(() => parseFecReport({ ...row, file_number: "2051925" }, "report")).toThrow(
+      "report.file_number should be a whole number",
+    );
+  });
+
+  test("rejects a report with no PDF link", () => {
+    expect(() => parseFecReport({ ...row, pdf_url: null }, "report")).toThrow("report.pdf_url should be text");
   });
 });
