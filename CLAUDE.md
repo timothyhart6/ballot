@@ -50,6 +50,16 @@ Concepts already covered (build on these; don't re-explain from scratch):
   `key` on list items, conditional rendering, and `Array.find` returning `T | undefined`.
   React Testing Library queries (`getBy` throws, `queryBy` returns `null`, `getAllBy`),
   and the per-file `// @vitest-environment jsdom` directive.
+- Discriminated unions (a `kind`/`status` field picks the shape; narrowing on it, in code
+  and JSX), exhaustive `switch`, indexed access types (`T["field"]`), `Partial<T>`, and
+  `never`. `unknown` vs `any`; checking external data at runtime with type predicates
+  (`value is T`) instead of casting (`src/parse.ts`). Generic functions (`readList<T>`).
+- `Map` for grouping, `reduce`, `??`, template literals, array/rest destructuring, sort
+  mutating in place. Money as integer cents (no `BigDecimal`); `Intl` number and date
+  formatting, and the UTC trap with `Date`.
+- `async`/`await` and Promises (like `CompletableFuture`), `fetch` injected for testing,
+  `typeof x` as a type. Node scripts: `process.env`, `--env-file`, `import.meta.url`,
+  `node:fs/promises`, top-level `await`. JSON imports with `with { type: "json" }`.
 
 ## Stack
 
@@ -57,6 +67,9 @@ Concepts already covered (build on these; don't re-explain from scratch):
 - **React + Vite** for the frontend, in `src/web/`. Tested with Vitest, jsdom, and React
   Testing Library. Built to `dist-site/` (gitignored).
 - **No backend server and no database.** See the architecture note below.
+- **Data pipeline:** scripts in `src/pipeline/` fetch from public APIs and write JSON to
+  `src/data/fetched/` (generated; never edit by hand, ADR-0003). For now they're run
+  locally and the JSON is committed; the site imports it and checks its shape at startup.
 - **Hosting** ([ADR-0008](docs/adr/0008-host-on-s3-and-cloudfront.md)): a private S3 bucket
   behind CloudFront on the flat-rate Free plan, defined in Terraform in `infra/` (see
   `infra/README.md`). Live at https://d254uued53adzu.cloudfront.net.
@@ -209,9 +222,17 @@ a deployed page, and each is taken through QRSPI on its own branch.
 1. **Done: the thinnest live slice.** Joyce Beatty's race (Representative to Congress,
    3rd District) as printed on the ballot, listing its candidates without party, on a
    React page hosted on S3 + CloudFront, deployed by GitHub Actions.
-2. **Next: depth on that candidate**, one field per slice, until it feels exhausted: campaign
-   finance, social media, voting record, endorsements. Each slice measures how much of
-   that field has to be sourced by hand. Verify any API is live before relying on it.
+2. **Depth on that candidate**, one field per slice, until it feels exhausted. Each slice
+   measures how much of that field has to be sourced by hand. Verify any API is live
+   before relying on it.
+   - **Done: campaign finance, prototype.** Totals as of the pre- and post-general
+     reports, and the top 5 contributors (ties shown), for both candidates in the race,
+     fetched from OpenFEC. Nothing was hand-sourced. Dulaney shows "No campaign finance
+     reports" (FEC status "not yet a statutory candidate").
+   - **Next: the all-contributors page.** A second page listing every contributor; needs
+     client-side routing and a CloudFront change so deep URLs work, and an ADR for the
+     URL scheme. The data is already in `campaign-finance.json`.
+   - Then social media, voting record, endorsements.
 3. **Then the next candidate**, and so on. A judge is the worst case for available data
    and a useful contrast to a federal incumbent.
 
@@ -250,6 +271,32 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
   JSON file at a predictable URL and have the page fetch it, so data can update without
   rebuilding the app and others can reuse it. Only the data-loading code should change;
   components already take typed data and don't know its source.
+- **Refresh fetched data automatically.** Slice 2 fetches campaign finance locally and
+  commits the JSON. Goal: check daily or more often (e.g. a scheduled GitHub Actions run
+  with the API key as a secret) so the site stays current, while staying under each
+  API's rate limit (fetch only what changed since the last run where the API allows).
+- **Campaign finance: simplifications to revisit** (slice 2 shipped the simplest version):
+  - *Mislabeled designations.* Only donations designated `P2026`/`G2026` count. Beatty's
+    data has 153 labeled `P2025` ($41.7k, March–July 2025; there was no 2025 election)
+    plus single `G2025` and `P2020` entries, almost certainly 2026 primary money.
+  - *Election-to-election totals.* Totals run from Jan 1, 2025 (the FEC cycle). "Since the
+    last election" would add the 2024 year-end report and Nov 6–25, 2024 from the 2024
+    post-general report, which spans election day; unitemized money can't be split by date.
+    The campaign's own "cycle to date" column uses that definition but disagrees with the
+    sum of its reports (-$51k at post-general).
+  - *Oct–Nov itemized donations.* The processed data ends Sept 30, 2026. Later donations
+    exist only in raw e-filings (`/schedules/schedule_a/efile/`): no PAC committee IDs,
+    names with stray commas, designation in `pgo`, and every amended filing's versions
+    listed side by side. Post-election donations there are designated `P2028`.
+  - *Refunds.* Refunds to donors are reported as spending (Schedule B), so a committee's
+    combined total may overstate what the campaign kept (some show $12,500 against a
+    $10,000 primary-plus-general limit).
+  - *Small-donor scope.* The small-donors entry is the whole cycle, every designation,
+    while the rest of the list is 2026-designated itemized donations. Labeled, not fixed.
+  - *Scaling to big races.* Fetching every itemized donation works for Beatty (1,383 rows,
+    14 calls) but not Sherrod Brown (651,090 rows, ~6,500 calls). The key's rate-limit
+    header says 60; api.data.gov's documented default is 1,000/hour. The top 5 only needs
+    the first pages sorted by amount; a full list needs FEC bulk files or a cutoff.
 - **Protect `main` with a ruleset.** In the repo, go to Settings → Rules → Rulesets. Require a pull
   request and the `Type check, test, build` status check (source: GitHub Actions), so a
   PR can't be merged until its checks pass. Tim's setting to make on GitHub; not code.
@@ -282,7 +329,9 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
    below is imported from there; without it, the workflow rules don't load.
 3. Copy `CLAUDE.local.md` over by hand. It's gitignored on purpose (personal info).
 4. Run `npm run check` to confirm everything passes.
-5. Only to change infrastructure: install Terraform and the AWS CLI, set up the `ballot`
+5. Only to fetch data: create `.env.local` with `API_DATA_GOV_KEY=...` (one api.data.gov
+   key covers OpenFEC and Congress.gov).
+6. Only to change infrastructure: install Terraform and the AWS CLI, set up the `ballot`
    AWS CLI profile, then `terraform init` in `infra/`.
 
 ## Commands
@@ -297,6 +346,8 @@ npm run test:watch # vitest — re-runs tests on file save
 npm run check      # typecheck, then tests only if types pass
 npm run dev:web    # vite — local dev server for the site, reloads on save
 npm run build:web  # vite build — production build to dist-site/
+npm run fetch:finance # fetch FEC campaign finance for the 3rd District race into
+                      # src/data/fetched/campaign-finance.json (~20 API calls); commit it
 npm run preview:web # vite preview — serves dist-site/ locally, as it will be deployed
 ```
 

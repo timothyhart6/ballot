@@ -1,3 +1,5 @@
+import type { CampaignFinance } from "./campaign-finance.js";
+
 // Each source's ID for the same Candidate
 export type CandidateIds = {
   bioguide?: string;
@@ -10,6 +12,7 @@ export type Candidate = {
   name: string;
   office: string;
   ids?: CandidateIds;
+  finance?: CampaignFinance; // absent means no data: not fetched, or no FEC ID
 };
 
 export function attachIds(
@@ -19,6 +22,17 @@ export function attachIds(
   return candidates.map((candidate) => {
     const ids: CandidateIds | undefined = idsByName[candidate.name];
     return ids ? { ...candidate, ids } : candidate;
+  });
+}
+
+// Gives each candidate their fetched campaign finance, matched by FEC candidate ID.
+// Run after attachIds: a candidate without FEC IDs is left as is.
+export function attachFinance(candidates: Candidate[], finance: CampaignFinance[]): Candidate[] {
+  const byFecId = new Map(finance.map((entry) => [entry.fecCandidateId, entry]));
+  return candidates.map((candidate) => {
+    const fecIds = candidate.ids?.fec ?? [];
+    const match = fecIds.map((id) => byFecId.get(id)).find((entry) => entry !== undefined);
+    return match ? { ...candidate, finance: match } : candidate;
   });
 }
 

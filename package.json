@@ -14,7 +14,8 @@
     "start": "node dist/index.js",
     "test": "vitest run",
     "test:watch": "vitest",
-    "check": "npm run typecheck && npm test"
+    "check": "npm run typecheck && npm test",
+    "fetch:finance": "tsx --env-file=.env.local src/pipeline/fetch-campaign-finance.ts"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.2",
