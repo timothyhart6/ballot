@@ -3,7 +3,10 @@ import {
   type Contributor,
   type FecReceipt,
   type FecReport,
+  type CampaignFinance,
   latestVersions,
+  parseCampaignFinance,
+  parseCampaignFinanceFile,
   rankContributors,
   summarizeReports,
   topWithTies,
@@ -291,5 +294,91 @@ describe("topWithTies", () => {
     topWithTies(list, 5);
 
     expect(list.map((c) => c.amountCents)).toEqual([1, 2]);
+  });
+});
+
+describe("parseCampaignFinance", () => {
+  const source = { url: "https://www.fec.gov/data/", retrieved: "2026-12-18" };
+  const reported: CampaignFinance = {
+    status: "reported",
+    fecCandidateId: "H2OH03125",
+    totals: [
+      {
+        report: "pre-general", periodStart: "2025-01-01", periodEnd: "2026-10-14",
+        raisedCents: 100, spentCents: 50, cashOnHandCents: 900, source,
+      },
+    ],
+    contributors: [
+      { kind: "small-donors", amountCents: 500 },
+      { kind: "committee", name: "SOME PAC", city: "WASHINGTON", state: "DC", amountCents: 400, donations: 2 },
+      { kind: "individual", name: "SMITH, JANE", city: "COLUMBUS", state: "OH", amountCents: 300, date: "2026-05-01" },
+    ],
+    itemizedThrough: "2026-09-30",
+    contributorsSource: source,
+  };
+  const noReports: CampaignFinance = { status: "no-reports", fecCandidateId: "H0OH03137", source };
+
+  // What reading the JSON file gives back: plain data the type system knows nothing about.
+  function asJson(value: unknown): unknown {
+    return JSON.parse(JSON.stringify(value));
+  }
+
+  test("accepts a candidate with reports, including every kind of contributor", () => {
+    expect(parseCampaignFinance(asJson(reported), "[0]")).toEqual(reported);
+  });
+
+  test("accepts a candidate with no reports", () => {
+    expect(parseCampaignFinance(asJson(noReports), "[0]")).toEqual(noReports);
+  });
+
+  test("rejects an unknown status, naming the field and the allowed values", () => {
+    const bad = asJson({ ...noReports, status: "pending" });
+
+    expect(() => parseCampaignFinance(bad, "[0]")).toThrow(
+      'campaign-finance.json: [0].status should be "reported" or "no-reports"',
+    );
+  });
+
+  test("rejects a missing field", () => {
+    const bad = asJson({ status: "no-reports", source });
+
+    expect(() => parseCampaignFinance(bad, "[0]")).toThrow("[0].fecCandidateId should be text");
+  });
+
+  test("rejects an amount sent as text", () => {
+    const bad = asJson({ ...reported, totals: [{ ...reported.totals[0], raisedCents: "100" }] });
+
+    expect(() => parseCampaignFinance(bad, "[0]")).toThrow("[0].totals[0].raisedCents should be a whole number");
+  });
+
+  test("rejects an amount that is not whole cents", () => {
+    const bad = asJson({ ...reported, contributors: [{ kind: "small-donors", amountCents: 12.5 }] });
+
+    expect(() => parseCampaignFinance(bad, "[0]")).toThrow("[0].contributors[0].amountCents should be a whole number");
+  });
+
+  test("rejects an unknown kind of contributor", () => {
+    const bad = asJson({ ...reported, contributors: [{ kind: "corporation", amountCents: 1 }] });
+
+    expect(() => parseCampaignFinance(bad, "[0]")).toThrow("[0].contributors[0].kind should be");
+  });
+
+  test("rejects a report other than pre-general or post-general", () => {
+    const bad = asJson({ ...reported, totals: [{ ...reported.totals[0], report: "Q3" }] });
+
+    expect(() => parseCampaignFinance(bad, "[0]")).toThrow("[0].totals[0].report should be");
+  });
+
+  test("rejects an entry that is not an object", () => {
+    expect(() => parseCampaignFinance(null, "[0]")).toThrow("[0] should be an object");
+  });
+
+  test("reads a whole file, naming each entry by its position", () => {
+    expect(parseCampaignFinanceFile(asJson([reported, noReports]))).toEqual([reported, noReports]);
+    expect(() => parseCampaignFinanceFile(asJson([reported, { status: "x" }]))).toThrow("[1].fecCandidateId");
+  });
+
+  test("rejects a file that is not a list", () => {
+    expect(() => parseCampaignFinanceFile({})).toThrow("the file should be a list");
   });
 });

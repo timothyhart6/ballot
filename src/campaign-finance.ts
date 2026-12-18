@@ -192,6 +192,123 @@ export function summarizeReports(
   return { totals, smallDonorsCents };
 }
 
+// --- Reading the committed JSON back in ---
+// A JSON import is only loosely typed (`status` is just a string), so the file is treated
+// as `unknown` and checked field by field. A wrong shape fails loudly at startup instead
+// of rendering nonsense. `path` names the field in errors, e.g. "[0].totals[1].raisedCents".
+
+function fail(path: string, expected: string): never {
+  throw new Error(`campaign-finance.json: ${path} should be ${expected}`);
+}
+
+function isObject(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+function readObject(value: unknown, path: string): Record<string, unknown> {
+  if (!isObject(value)) fail(path, "an object");
+  return value;
+}
+
+function readString(object: Record<string, unknown>, key: string, path: string): string {
+  const value = object[key];
+  if (typeof value !== "string") fail(`${path}.${key}`, "text");
+  return value;
+}
+
+function readWholeNumber(object: Record<string, unknown>, key: string, path: string): number {
+  const value = object[key];
+  if (typeof value !== "number" || !Number.isInteger(value)) fail(`${path}.${key}`, "a whole number");
+  return value;
+}
+
+function readList<T>(
+  object: Record<string, unknown>,
+  key: string,
+  path: string,
+  parseItem: (item: unknown, itemPath: string) => T,
+): T[] {
+  const value = object[key];
+  if (!Array.isArray(value)) fail(`${path}.${key}`, "a list");
+  return value.map((item, index) => parseItem(item, `${path}.${key}[${index}]`));
+}
+
+function parseSource(value: unknown, path: string): Source {
+  const object = readObject(value, path);
+  return { url: readString(object, "url", path), retrieved: readString(object, "retrieved", path) };
+}
+
+function parseContributor(value: unknown, path: string): Contributor {
+  const object = readObject(value, path);
+  switch (object.kind) {
+    case "individual":
+      return {
+        kind: "individual",
+        name: readString(object, "name", path),
+        city: readString(object, "city", path),
+        state: readString(object, "state", path),
+        amountCents: readWholeNumber(object, "amountCents", path),
+        date: readString(object, "date", path),
+      };
+    case "committee":
+      return {
+        kind: "committee",
+        name: readString(object, "name", path),
+        city: readString(object, "city", path),
+        state: readString(object, "state", path),
+        amountCents: readWholeNumber(object, "amountCents", path),
+        donations: readWholeNumber(object, "donations", path),
+      };
+    case "small-donors":
+      return { kind: "small-donors", amountCents: readWholeNumber(object, "amountCents", path) };
+    default:
+      return fail(`${path}.kind`, `"individual", "committee", or "small-donors"`);
+  }
+}
+
+function parseReportTotals(value: unknown, path: string): ReportTotals {
+  const object = readObject(value, path);
+  const report = object.report;
+  if (report !== "pre-general" && report !== "post-general") {
+    fail(`${path}.report`, `"pre-general" or "post-general"`);
+  }
+  return {
+    report,
+    periodStart: readString(object, "periodStart", path),
+    periodEnd: readString(object, "periodEnd", path),
+    raisedCents: readWholeNumber(object, "raisedCents", path),
+    spentCents: readWholeNumber(object, "spentCents", path),
+    cashOnHandCents: readWholeNumber(object, "cashOnHandCents", path),
+    source: parseSource(object.source, `${path}.source`),
+  };
+}
+
+export function parseCampaignFinance(value: unknown, path: string): CampaignFinance {
+  const object = readObject(value, path);
+  const fecCandidateId = readString(object, "fecCandidateId", path);
+  switch (object.status) {
+    case "reported":
+      return {
+        status: "reported",
+        fecCandidateId,
+        totals: readList(object, "totals", path, parseReportTotals),
+        contributors: readList(object, "contributors", path, parseContributor),
+        itemizedThrough: readString(object, "itemizedThrough", path),
+        contributorsSource: parseSource(object.contributorsSource, `${path}.contributorsSource`),
+      };
+    case "no-reports":
+      return { status: "no-reports", fecCandidateId, source: parseSource(object.source, `${path}.source`) };
+    default:
+      return fail(`${path}.status`, `"reported" or "no-reports"`);
+  }
+}
+
+// The whole file: a list with one entry per candidate.
+export function parseCampaignFinanceFile(json: unknown): CampaignFinance[] {
+  if (!Array.isArray(json)) fail("the file", "a list");
+  return json.map((entry, index) => parseCampaignFinance(entry, `[${index}]`));
+}
+
 // The `count` largest contributors, plus anyone tied with the last of them.
 export function topWithTies(contributors: Contributor[], count: number): Contributor[] {
   if (count <= 0) return [];
