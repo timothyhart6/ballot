@@ -1,5 +1,122 @@
 import { describe, expect, test } from "vitest";
-import { type Contributor, type FecReceipt, rankContributors, topWithTies } from "./campaign-finance.js";
+import {
+  type Contributor,
+  type FecReceipt,
+  type FecReport,
+  latestVersions,
+  rankContributors,
+  summarizeReports,
+  topWithTies,
+} from "./campaign-finance.js";
+
+// One filed report; tests override the period, type, and amounts they are about.
+function report(overrides: Partial<FecReport>): FecReport {
+  return {
+    report_type: "Q1",
+    coverage_start_date: "2025-01-01T00:00:00",
+    coverage_end_date: "2025-03-31T00:00:00",
+    file_number: 100,
+    total_receipts_period: 0,
+    total_disbursements_period: 0,
+    cash_on_hand_end_period: 0,
+    individual_unitemized_contributions_period: "0",
+    pdf_url: "https://docquery.fec.gov/pdf/report.pdf",
+    ...overrides,
+  };
+}
+
+// A cycle of three reports: April quarterly, pre-general, post-general.
+const q1 = report({ total_receipts_period: 100, total_disbursements_period: 10, cash_on_hand_end_period: 1000, individual_unitemized_contributions_period: "1.50" });
+const preGeneral = report({
+  report_type: "12G", coverage_start_date: "2026-10-01T00:00:00", coverage_end_date: "2026-10-14T00:00:00",
+  file_number: 200, total_receipts_period: 20, total_disbursements_period: 5, cash_on_hand_end_period: 1015,
+  individual_unitemized_contributions_period: "2.25", pdf_url: "https://docquery.fec.gov/pdf/pre.pdf",
+});
+const postGeneral = report({
+  report_type: "30G", coverage_start_date: "2026-10-15T00:00:00", coverage_end_date: "2026-11-23T00:00:00",
+  file_number: 300, total_receipts_period: 7, total_disbursements_period: 50, cash_on_hand_end_period: 972,
+  individual_unitemized_contributions_period: "0.25", pdf_url: "https://docquery.fec.gov/pdf/post.pdf",
+});
+
+describe("latestVersions", () => {
+  test("keeps only the version of a report with the highest file number", () => {
+    const amended = { ...preGeneral, file_number: 250, total_receipts_period: 99 };
+
+    expect(latestVersions([amended, preGeneral])).toEqual([amended]);
+  });
+
+  test("keeps reports of the same type for different periods", () => {
+    const q3of2025 = report({ report_type: "Q3", coverage_start_date: "2025-07-01T00:00:00" });
+    const q3of2026 = report({ report_type: "Q3", coverage_start_date: "2026-07-01T00:00:00" });
+
+    expect(latestVersions([q3of2025, q3of2026])).toHaveLength(2);
+  });
+
+  test("returns reports oldest period first", () => {
+    expect(latestVersions([postGeneral, q1, preGeneral])).toEqual([q1, preGeneral, postGeneral]);
+  });
+});
+
+describe("summarizeReports", () => {
+  test("totals at the pre-general report count every report up to it", () => {
+    const { totals } = summarizeReports([q1, preGeneral, postGeneral], "2026-12-18");
+
+    expect(totals[0]).toEqual({
+      report: "pre-general",
+      periodStart: "2025-01-01",
+      periodEnd: "2026-10-14",
+      raisedCents: 12000,
+      spentCents: 1500,
+      cashOnHandCents: 101500,
+      source: { url: "https://docquery.fec.gov/pdf/pre.pdf", retrieved: "2026-12-18" },
+    });
+  });
+
+  test("totals at the post-general report keep counting past the pre-general one", () => {
+    const { totals } = summarizeReports([q1, preGeneral, postGeneral], "2026-12-18");
+
+    expect(totals[1]).toMatchObject({
+      report: "post-general",
+      periodStart: "2025-01-01",
+      periodEnd: "2026-11-23",
+      raisedCents: 12700,
+      spentCents: 6500,
+      cashOnHandCents: 97200,
+    });
+  });
+
+  test("counts only the newest version of an amended report", () => {
+    const original = { ...q1, file_number: 50, total_receipts_period: 5000 };
+
+    const { totals } = summarizeReports([original, q1, preGeneral], "2026-12-18");
+
+    expect(totals[0].raisedCents).toBe(12000);
+  });
+
+  test("gives only pre-general totals before the post-general report is filed", () => {
+    const { totals } = summarizeReports([q1, preGeneral], "2026-12-18");
+
+    expect(totals.map((t) => t.report)).toEqual(["pre-general"]);
+  });
+
+  test("gives no totals before the pre-general report is filed", () => {
+    expect(summarizeReports([q1], "2026-12-18").totals).toEqual([]);
+  });
+
+  test("adds up small donors across every report, from the API's text amounts", () => {
+    const { smallDonorsCents } = summarizeReports([q1, preGeneral, postGeneral], "2026-12-18");
+
+    expect(smallDonorsCents).toBe(400);
+  });
+
+  test("adds amounts in whole cents, without floating point drift", () => {
+    const a = report({ total_receipts_period: 0.1, coverage_start_date: "2025-01-01T00:00:00" });
+    const b = report({ total_receipts_period: 0.2, coverage_start_date: "2025-04-01T00:00:00" });
+    const pre = { ...preGeneral, total_receipts_period: 0 };
+
+    expect(summarizeReports([a, b, pre], "2026-12-18").totals[0].raisedCents).toBe(30);
+  });
+});
 
 // A valid 2026 PAC donation; each test overrides only the fields it is about.
 function receipt(overrides: Partial<FecReceipt>): FecReceipt {

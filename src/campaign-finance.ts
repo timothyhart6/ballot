@@ -79,6 +79,12 @@ export type FecReceipt = {
   line_number: string; // the line of the FEC form the receipt is reported on
 };
 
+// The FEC sends dollars; we store whole cents. Rounding removes floating point error
+// (188855.85 * 100 is 18885584.999999998).
+function toCents(dollars: number): number {
+  return Math.round(dollars * 100);
+}
+
 const INDIVIDUAL_LINE = "11AI";
 const COMMITTEE_LINES = new Set(["11B", "11C"]); // party committees; PACs and other committees
 const ELECTIONS = new Set(["P2026", "G2026"]);
@@ -93,7 +99,7 @@ export function rankContributors(receipts: FecReceipt[], smallDonorsCents: numbe
     if (receipt.memo_code === "X") continue;
     if (receipt.election_type === null || !ELECTIONS.has(receipt.election_type)) continue;
 
-    const amountCents = Math.round(receipt.contribution_receipt_amount * 100);
+    const amountCents = toCents(receipt.contribution_receipt_amount);
     const name = receipt.contributor_name;
     const city = receipt.contributor_city ?? "";
     const state = receipt.contributor_state ?? "";
@@ -116,6 +122,74 @@ export function rankContributors(receipts: FecReceipt[], smallDonorsCents: numbe
   const ranked: Contributor[] = [...individuals, ...committees.values()];
   if (smallDonorsCents > 0) ranked.push({ kind: "small-donors", amountCents: smallDonorsCents });
   return ranked.sort((a, b) => b.amountCents - a.amountCents);
+}
+
+// One report from the FEC's /committee/{id}/reports/ endpoint, narrowed to the fields we
+// use. Each report covers a period; amounts are for that period only.
+export type FecReport = {
+  report_type: string; // "12G" pre-general, "30G" post-general, "Q1" April quarterly, ...
+  coverage_start_date: string; // "2026-10-01T00:00:00"
+  coverage_end_date: string;
+  file_number: number;
+  total_receipts_period: number;
+  total_disbursements_period: number;
+  cash_on_hand_end_period: number;
+  individual_unitemized_contributions_period: string; // the API sends this one as text
+  pdf_url: string;
+};
+
+// An amended report is listed once per version. Keep the newest version of each report:
+// the one with the highest file number, as the FEC numbers filings in the order received.
+// Returned oldest period first.
+export function latestVersions(reports: FecReport[]): FecReport[] {
+  const newest = new Map<string, FecReport>();
+  for (const report of reports) {
+    const key = `${report.report_type} ${report.coverage_start_date}`;
+    const current = newest.get(key);
+    if (!current || report.file_number > current.file_number) newest.set(key, report);
+  }
+  return [...newest.values()].sort((a, b) => a.coverage_start_date.localeCompare(b.coverage_start_date));
+}
+
+function snapshotName(reportType: string): ReportTotals["report"] | undefined {
+  if (reportType === "12G") return "pre-general";
+  if (reportType === "30G") return "post-general";
+  return undefined;
+}
+
+// Totals as of the pre-general and post-general reports, each counting from the start of
+// the cycle, plus small donors over every report so far. Raised and spent are sums of each
+// report's period; cash on hand is the balance the report itself ends with.
+export function summarizeReports(
+  reports: FecReport[],
+  retrieved: string,
+): { totals: ReportTotals[]; smallDonorsCents: number } {
+  const versions = latestVersions(reports);
+  const totals: ReportTotals[] = [];
+  let raisedCents = 0;
+  let spentCents = 0;
+  let smallDonorsCents = 0;
+
+  for (const report of versions) {
+    raisedCents += toCents(report.total_receipts_period);
+    spentCents += toCents(report.total_disbursements_period);
+    smallDonorsCents += toCents(Number(report.individual_unitemized_contributions_period));
+
+    const snapshot = snapshotName(report.report_type);
+    if (snapshot) {
+      totals.push({
+        report: snapshot,
+        periodStart: versions[0].coverage_start_date.slice(0, 10),
+        periodEnd: report.coverage_end_date.slice(0, 10),
+        raisedCents,
+        spentCents,
+        cashOnHandCents: toCents(report.cash_on_hand_end_period),
+        source: { url: report.pdf_url, retrieved },
+      });
+    }
+  }
+
+  return { totals, smallDonorsCents };
 }
 
 // The `count` largest contributors, plus anyone tied with the last of them.
