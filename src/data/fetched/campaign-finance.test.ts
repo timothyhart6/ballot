@@ -1,6 +1,9 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, test } from "vitest";
+import { attachFinance, attachIds } from "../../ballot.js";
 import { type CampaignFinance, type Source, parseCampaignFinanceFile } from "../../campaign-finance.js";
+import { idsByName } from "../candidate-ids.js";
+import { candidates } from "../oh/franklin/2026-11-03.js";
 
 // Checks the committed output of `npm run fetch:finance`, so a bad fetch can't reach the site.
 const json: unknown = JSON.parse(readFileSync(new URL("./campaign-finance.json", import.meta.url), "utf8"));
@@ -39,5 +42,16 @@ describe("fetched campaign finance", () => {
 
   test("contains no API key", () => {
     expect(JSON.stringify(json)).not.toContain("api_key");
+  });
+});
+
+describe("fetched campaign finance on the ballot", () => {
+  test("every entry reaches a candidate on the ballot through the ID crosswalk", () => {
+    const entries = parseCampaignFinanceFile(json);
+    const withData = attachFinance(attachIds(candidates, idsByName), entries);
+
+    const matched = withData.flatMap((candidate) => (candidate.finance ? [candidate.finance.fecCandidateId] : []));
+
+    expect(matched.sort()).toEqual(entries.map((entry) => entry.fecCandidateId).sort());
   });
 });

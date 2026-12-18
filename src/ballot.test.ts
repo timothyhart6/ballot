@@ -1,5 +1,6 @@
 import { describe, expect, test } from "vitest";
 import {
+  attachFinance,
   attachIds,
   buildBallot,
   findRace,
@@ -9,6 +10,7 @@ import {
   type Issue,
   unmatchedNames,
 } from "./ballot.js";
+import type { CampaignFinance } from "./campaign-finance.js";
 
 describe("groupByRace", () => {
   test("puts candidates running for the same office into one race", () => {
@@ -194,5 +196,38 @@ describe("findRace", () => {
 
   test("returns undefined when no race has that office", () => {
     expect(findRace(ballot, "Governor")).toBeUndefined();
+  });
+});
+
+describe("attachFinance", () => {
+  const source = { url: "https://www.fec.gov/data/candidate/H0OH03137/", retrieved: "2026-12-18" };
+  const dulaneyFinance: CampaignFinance = { status: "no-reports", fecCandidateId: "H0OH03137", source };
+  const dulaney: Candidate = {
+    name: "Cleophus Dulaney",
+    office: "US House District 3",
+    ids: { fec: ["H0OH03137"] },
+  };
+
+  test("gives a candidate the entry with their FEC ID", () => {
+    expect(attachFinance([dulaney], [dulaneyFinance])).toEqual([{ ...dulaney, finance: dulaneyFinance }]);
+  });
+
+  test("matches any of a candidate's FEC IDs, since the FEC issues one per office", () => {
+    const brown: Candidate = { name: "Sherrod Brown", office: "US Senator", ids: { fec: ["H2OH13033", "S6OH00163"] } };
+    const brownFinance: CampaignFinance = { status: "no-reports", fecCandidateId: "S6OH00163", source };
+
+    expect(attachFinance([brown], [brownFinance])[0].finance).toBe(brownFinance);
+  });
+
+  test("leaves a candidate untouched when no entry matches", () => {
+    const [result] = attachFinance([{ ...dulaney, ids: { fec: ["H9XX00000"] } }], [dulaneyFinance]);
+
+    expect(result).toStrictEqual({ ...dulaney, ids: { fec: ["H9XX00000"] } });
+  });
+
+  test("leaves a candidate without FEC IDs untouched", () => {
+    const noIds: Candidate = { name: "Someone", office: "US House District 3" };
+
+    expect(attachFinance([noIds], [dulaneyFinance])[0]).toStrictEqual(noIds);
   });
 });
