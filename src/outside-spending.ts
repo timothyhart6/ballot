@@ -1,5 +1,6 @@
 // Outside spending: independent expenditures for or against a candidate, by spenders other
 // than the candidate's own campaign (FEC Schedule E). See CLAUDE.md for what is left out.
+import { toCents } from "./money.js";
 import { readBoolean, readNumber, readObject, readString, readStringOrNull } from "./parse.js";
 
 // What kind of spender made an independent expenditure. Qualified and nonqualified PACs (and
@@ -68,4 +69,60 @@ export function parseFecIndependentExpenditure(value: unknown, path: string): Fe
     most_recent: readBoolean(object, "most_recent", path),
     memo_code: readStringOrNull(object, "memo_code", path),
   };
+}
+
+// One spender's independent expenditures on one side (for, or against), combined.
+export type OutsideSpender = {
+  name: string;
+  spenderType: SpenderType;
+  amountCents: number;
+  expenditures: number;
+};
+
+// Everything spent on one side, with every spender, largest first.
+export type SpendingSide = {
+  totalCents: number;
+  spenders: OutsideSpender[];
+};
+
+const ELECTIONS = new Set(["P2026", "G2026"]); // the same elections the contributor list counts
+
+// Outside spending for and against a candidate, from their Schedule E rows. Counts only
+// regular reports: a 24/48-hour notice is reported again later, often at a different amount
+// (see CLAUDE.md). A spender on both sides appears in both.
+export function summarizeOutsideSpending(rows: FecIndependentExpenditure[]): {
+  support: SpendingSide;
+  oppose: SpendingSide;
+} {
+  const bySide = { S: new Map<string, OutsideSpender>(), O: new Map<string, OutsideSpender>() };
+
+  for (const row of rows) {
+    if (row.is_notice || !row.most_recent || row.memo_code === "X") continue;
+    if (row.election_type === null || !ELECTIONS.has(row.election_type)) continue;
+    const side = row.support_oppose_indicator;
+    if (side !== "S" && side !== "O") continue;
+
+    const spenders = bySide[side];
+    const amountCents = toCents(row.expenditure_amount);
+    const existing = spenders.get(row.committee_id);
+    if (existing) {
+      existing.amountCents += amountCents;
+      existing.expenditures += 1;
+    } else {
+      spenders.set(row.committee_id, {
+        name: row.committee.name,
+        spenderType: spenderType(row.committee.committee_type),
+        amountCents,
+        expenditures: 1,
+      });
+    }
+  }
+
+  return { support: toSide(bySide.S), oppose: toSide(bySide.O) };
+}
+
+function toSide(spenders: Map<string, OutsideSpender>): SpendingSide {
+  const ranked = [...spenders.values()].sort((a, b) => b.amountCents - a.amountCents);
+  const totalCents = ranked.reduce((sum, spender) => sum + spender.amountCents, 0);
+  return { totalCents, spenders: ranked };
 }

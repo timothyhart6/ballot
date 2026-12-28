@@ -7,6 +7,7 @@ import {
   readStringOrNull,
   readWholeNumber,
 } from "./parse.js";
+import { toCents } from "./money.js";
 
 // Campaign finance for one candidate, as fetched from the FEC (ADR-0002, ADR-0003).
 // Money is stored as whole cents: JavaScript numbers are floating point, and summing
@@ -114,12 +115,6 @@ export function parseFecReceipt(value: unknown, path: string): FecReceipt {
     memo_code: readStringOrNull(object, "memo_code", path),
     line_number: readString(object, "line_number", path),
   };
-}
-
-// The FEC sends dollars; we store whole cents. Rounding removes floating point error
-// (188855.85 * 100 is 18885584.999999998).
-function toCents(dollars: number): number {
-  return Math.round(dollars * 100);
 }
 
 const INDIVIDUAL_LINE = "11AI";
