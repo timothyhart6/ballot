@@ -310,6 +310,9 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
     receipts, before the joint committee's expenses: in Brown's 2026 data the memo rows run
     7-29% above their transfer. Showing them means reconciling gross with net (e.g. a
     "fundraising costs" line per committee) and merging a donor's direct and indirect gifts.
+  - *Undesignated transfers.* A line-12 transfer without a `P2026`/`G2026` designation is
+    dropped, like any other receipt, with no warning. All 32 of Brown's 2026 transfers were
+    designated, but other committees may leave it blank, which could hide a large source.
   - *Joint fundraising committees' own spending.* Only the principal committee (P) is
     fetched. Money a joint fundraising committee (J) transfers to P is counted there, but J
     can also pay "fundraising costs" itself, including ads that ask for donations while
