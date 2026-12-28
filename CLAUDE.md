@@ -229,7 +229,17 @@ a deployed page, and each is taken through QRSPI on its own branch.
      reports, and the top 5 contributors (ties shown), for both candidates in the race,
      fetched from OpenFEC. Nothing was hand-sourced. Dulaney shows "No campaign finance
      reports" (FEC status "not yet a statutory candidate").
-   - **Next: the all-contributors page.** A second page listing every contributor; needs
+   - **Done: transfers as contributors.** A transfer from another committee (Schedule A
+     line 12, mostly joint fundraising) is listed as one contributor per sending committee,
+     at the net amount received. Only the principal committee's filings are used. The 3rd
+     District race has no transfers, so its page is unchanged; the shape was checked
+     against Sherrod Brown's 2026 data.
+   - **Next: outside spending.** Independent expenditures (super PACs and others) for or
+     against each candidate, as a figure separate from money raised. Open questions from
+     the transfers slice: which spenders, support vs oppose, how much detail, Dulaney (no
+     committee), filing lag, and leaving out electioneering communications and party
+     coordinated spending.
+   - **Then: the all-contributors page.** A second page listing every contributor; needs
      client-side routing and a CloudFront change so deep URLs work, and an ADR for the
      URL scheme. The data is already in `campaign-finance.json`.
    - Then social media, voting record, endorsements.
@@ -293,6 +303,18 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
     $10,000 primary-plus-general limit).
   - *Small-donor scope.* The small-donors entry is the whole cycle, every designation,
     while the rest of the list is 2026-designated itemized donations. Labeled, not fixed.
+  - *Donors behind transfers.* A transfer from another committee (Schedule A line 12, mostly
+    joint fundraising) is listed as one contributor at its net amount. The receiving
+    committee also itemizes the original donors as memo rows (`memo_code` "X", linked by
+    `back_reference_transaction_id`), but those amounts are each donor's share of *gross*
+    receipts, before the joint committee's expenses: in Brown's 2026 data the memo rows run
+    7-29% above their transfer. Showing them means reconciling gross with net (e.g. a
+    "fundraising costs" line per committee) and merging a donor's direct and indirect gifts.
+  - *Joint fundraising committees' own spending.* Only the principal committee (P) is
+    fetched. Money a joint fundraising committee (J) transfers to P is counted there, but J
+    can also pay "fundraising costs" itself, including ads that ask for donations while
+    promoting the candidate. That spending is in J's reports only. Left out: hard to
+    attribute, and likely small next to P's own receipts.
   - *Scaling to big races.* Fetching every itemized donation works for Beatty (1,383 rows,
     14 calls) but not Sherrod Brown (651,090 rows, ~6,500 calls). The key's rate-limit
     header says 60; api.data.gov's documented default is 1,000/hour. The top 5 only needs
