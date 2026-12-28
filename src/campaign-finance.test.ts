@@ -313,6 +313,7 @@ describe("parseCampaignFinance", () => {
     contributors: [
       { kind: "small-donors", amountCents: 500 },
       { kind: "committee", name: "SOME PAC", city: "WASHINGTON", state: "DC", amountCents: 400, donations: 2 },
+      { kind: "transfer", name: "SOME VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 350, transfers: 3 },
       { kind: "individual", name: "SMITH, JANE", city: "COLUMBUS", state: "OH", amountCents: 300, date: "2026-05-01" },
     ],
     itemizedThrough: "2026-09-30",
@@ -362,7 +363,16 @@ describe("parseCampaignFinance", () => {
   test("rejects an unknown kind of contributor", () => {
     const bad = asJson({ ...reported, contributors: [{ kind: "corporation", amountCents: 1 }] });
 
-    expect(() => parseCampaignFinance(bad, "[0]")).toThrow("[0].contributors[0].kind should be");
+    expect(() => parseCampaignFinance(bad, "[0]")).toThrow(
+      '[0].contributors[0].kind should be "individual", "committee", "transfer", or "small-donors"',
+    );
+  });
+
+  test("rejects a transfer without a count of transfers", () => {
+    const transfer = { kind: "transfer", name: "SOME VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 350 };
+    const bad = asJson({ ...reported, contributors: [transfer] });
+
+    expect(() => parseCampaignFinance(bad, "[0]")).toThrow("[0].contributors[0].transfers should be a whole number");
   });
 
   test("rejects a report other than pre-general or post-general", () => {

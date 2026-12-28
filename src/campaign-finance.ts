@@ -38,6 +38,17 @@ export type CommitteeContributor = {
   donations: number;
 };
 
+// Money moved in from another committee, such as a joint fundraising committee, with all
+// its transfers combined. The amount is net of that committee's costs, as received.
+export type TransferContributor = {
+  kind: "transfer";
+  name: string;
+  city: string;
+  state: string;
+  amountCents: number;
+  transfers: number;
+};
+
 // Everyone who gave $200 or less, which the FEC reports only as a total.
 export type SmallDonors = {
   kind: "small-donors";
@@ -45,7 +56,7 @@ export type SmallDonors = {
 };
 
 // One entry in the contributor list. Each kind carries only the fields it has.
-export type Contributor = IndividualDonation | CommitteeContributor | SmallDonors;
+export type Contributor = IndividualDonation | CommitteeContributor | TransferContributor | SmallDonors;
 
 // Raised, spent, and cash on hand as of one FEC report.
 export type ReportTotals = {
@@ -265,10 +276,19 @@ function parseContributor(value: unknown, path: string): Contributor {
         amountCents: readWholeNumber(object, "amountCents", path),
         donations: readWholeNumber(object, "donations", path),
       };
+    case "transfer":
+      return {
+        kind: "transfer",
+        name: readString(object, "name", path),
+        city: readString(object, "city", path),
+        state: readString(object, "state", path),
+        amountCents: readWholeNumber(object, "amountCents", path),
+        transfers: readWholeNumber(object, "transfers", path),
+      };
     case "small-donors":
       return { kind: "small-donors", amountCents: readWholeNumber(object, "amountCents", path) };
     default:
-      return fail(`${path}.kind`, `"individual", "committee", or "small-donors"`);
+      return fail(`${path}.kind`, `"individual", "committee", "transfer", or "small-donors"`);
   }
 }
 

@@ -88,6 +88,14 @@ function ContributorLine({ contributor }: { contributor: Contributor }) {
           {contributor.donations === 1 ? "1 donation" : `${contributor.donations} donations`})
         </>
       );
+    case "transfer":
+      return (
+        <>
+          {contributor.name}, {contributor.city}, {contributor.state}: {formatDollars(contributor.amountCents)}{" "}
+          (transferred from another committee,{" "}
+          {contributor.transfers === 1 ? "1 transfer" : `${contributor.transfers} transfers`})
+        </>
+      );
     case "individual":
       return (
         <>
