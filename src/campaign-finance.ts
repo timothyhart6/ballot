@@ -124,13 +124,17 @@ function toCents(dollars: number): number {
 
 const INDIVIDUAL_LINE = "11AI";
 const COMMITTEE_LINES = new Set(["11B", "11C"]); // party committees; PACs and other committees
+const TRANSFER_LINE = "12"; // transfers from other authorized committees, mostly joint fundraising
 const ELECTIONS = new Set(["P2026", "G2026"]);
 
 // Every contribution for the 2026 elections, largest first. Each individual donation is its
-// own entry; each committee's donations are combined; small donors are one entry.
+// own entry; each committee's donations are combined, and so are each committee's transfers;
+// small donors are one entry.
 export function rankContributors(receipts: FecReceipt[], smallDonorsCents: number): Contributor[] {
   const individuals: IndividualDonation[] = [];
   const committees = new Map<string, CommitteeContributor>();
+  // Kept apart from `committees`, so a committee that both donates and transfers is two entries.
+  const transfers = new Map<string, TransferContributor>();
 
   for (const receipt of receipts) {
     if (receipt.memo_code === "X") continue;
@@ -152,11 +156,22 @@ export function rankContributors(receipts: FecReceipt[], smallDonorsCents: numbe
       } else {
         committees.set(key, { kind: "committee", name, city, state, amountCents, donations: 1 });
       }
+    } else if (receipt.line_number === TRANSFER_LINE) {
+      // The transfer itself, at its net amount. The original donors listed under it are memo
+      // entries, already skipped above, so the money is counted once.
+      const key = receipt.contributor_id ?? name;
+      const existing = transfers.get(key);
+      if (existing) {
+        existing.amountCents += amountCents;
+        existing.transfers += 1;
+      } else {
+        transfers.set(key, { kind: "transfer", name, city, state, amountCents, transfers: 1 });
+      }
     }
     // Any other line (refunds received, interest, ...) is money in, but not a contribution.
   }
 
-  const ranked: Contributor[] = [...individuals, ...committees.values()];
+  const ranked: Contributor[] = [...individuals, ...committees.values(), ...transfers.values()];
   if (smallDonorsCents > 0) ranked.push({ kind: "small-donors", amountCents: smallDonorsCents });
   return ranked.sort((a, b) => b.amountCents - a.amountCents);
 }
