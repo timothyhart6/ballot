@@ -3,6 +3,7 @@ import {
   attachFinance,
   attachIds,
   buildBallot,
+  findByFecId,
   findRace,
   groupByRace,
   type Candidate,
@@ -196,6 +197,31 @@ describe("findRace", () => {
 
   test("returns undefined when no race has that office", () => {
     expect(findRace(ballot, "Governor")).toBeUndefined();
+  });
+});
+
+describe("findByFecId", () => {
+  // Any data keyed by FEC candidate ID will do; this one is not campaign finance.
+  const entries = [
+    { fecCandidateId: "H2OH13033", note: "House run" },
+    { fecCandidateId: "S6OH00163", note: "Senate run" },
+  ];
+
+  test("finds the entry for a candidate's FEC ID, returning it unchanged", () => {
+    const candidate: Candidate = { name: "Sherrod Brown", office: "US Senator", ids: { fec: ["S6OH00163"] } };
+
+    expect(findByFecId(candidate, entries)).toBe(entries[1]);
+  });
+
+  test("tries the candidate's FEC IDs in their order, not the entries' order", () => {
+    const candidate: Candidate = { name: "Sherrod Brown", office: "US Senator", ids: { fec: ["S6OH00163", "H2OH13033"] } };
+
+    expect(findByFecId(candidate, entries)?.note).toBe("Senate run");
+  });
+
+  test("returns undefined for a candidate with no matching or no FEC IDs", () => {
+    expect(findByFecId({ name: "A", office: "X", ids: { fec: ["H9XX00000"] } }, entries)).toBeUndefined();
+    expect(findByFecId({ name: "B", office: "X" }, entries)).toBeUndefined();
   });
 });
 

@@ -25,14 +25,19 @@ export function attachIds(
   });
 }
 
+// The entry for one of the candidate's FEC IDs, trying them in order, or undefined. Works on
+// any fetched data keyed by FEC candidate ID (campaign finance, outside spending, ...).
+export function findByFecId<T extends { fecCandidateId: string }>(candidate: Candidate, entries: T[]): T | undefined {
+  const fecIds = candidate.ids?.fec ?? [];
+  return fecIds.map((id) => entries.find((entry) => entry.fecCandidateId === id)).find((entry) => entry !== undefined);
+}
+
 // Gives each candidate their fetched campaign finance, matched by FEC candidate ID.
 // Run after attachIds: a candidate without FEC IDs is left as is.
-export function attachFinance(candidates: Candidate[], finance: CampaignFinance[]): Candidate[] {
-  const byFecId = new Map(finance.map((entry) => [entry.fecCandidateId, entry]));
+export function attachFinance(candidates: Candidate[], entries: CampaignFinance[]): Candidate[] {
   return candidates.map((candidate) => {
-    const fecIds = candidate.ids?.fec ?? [];
-    const match = fecIds.map((id) => byFecId.get(id)).find((entry) => entry !== undefined);
-    return match ? { ...candidate, finance: match } : candidate;
+    const finance = findByFecId(candidate, entries);
+    return finance ? { ...candidate, finance } : candidate;
   });
 }
 
