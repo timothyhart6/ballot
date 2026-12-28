@@ -241,6 +241,79 @@ describe("rankContributors", () => {
   });
 });
 
+// A valid 2026 transfer from a joint fundraising committee, shaped like Brown's real rows.
+function transfer(overrides: Partial<FecReceipt>): FecReceipt {
+  return receipt({
+    contributor_name: "OHIO GRASSROOTS VICTORY FUND",
+    contributor_city: "COLUMBUS",
+    contributor_state: "OH",
+    contributor_id: "C00916296",
+    line_number: "12",
+    ...overrides,
+  });
+}
+
+describe("rankContributors, transfers", () => {
+  test("lists a transfer from another committee at its amount", () => {
+    const ranked = rankContributors([transfer({ contribution_receipt_amount: 450000 })], 0);
+
+    expect(ranked).toEqual([
+      { kind: "transfer", name: "OHIO GRASSROOTS VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 45000000, transfers: 1 },
+    ]);
+  });
+
+  test("combines a committee's transfers by its committee ID, counting them", () => {
+    const ranked = rankContributors(
+      [transfer({ contribution_receipt_amount: 450000 }), transfer({ contribution_receipt_amount: 9067.11 })],
+      0,
+    );
+
+    expect(ranked).toEqual([
+      { kind: "transfer", name: "OHIO GRASSROOTS VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 45906711, transfers: 2 },
+    ]);
+  });
+
+  test("combines transfers from a committee with no ID by its exact name", () => {
+    const noId = { contributor_id: null };
+
+    const ranked = rankContributors(
+      [transfer(noId), transfer(noId), transfer({ ...noId, contributor_name: "THE LIFTOFF FUND" })],
+      0,
+    );
+
+    expect(ranked.map((c) => c.amountCents)).toEqual([200000, 100000]);
+  });
+
+  test("leaves out the donors listed under a transfer, so the money is counted once", () => {
+    const ranked = rankContributors(
+      [
+        transfer({ contribution_receipt_amount: 9067.11 }),
+        // Memo entries: an original donor's share, and the unitemized small donors' share.
+        transfer({ memo_code: "X", contributor_name: "KALISH, GILBERT", contributor_id: null, contribution_receipt_amount: 2.5 }),
+        transfer({ memo_code: "X", contributor_name: "OHIO GRASSROOTS VICTORY FUND - UNITEMIZED", contribution_receipt_amount: 9692 }),
+      ],
+      0,
+    );
+
+    expect(ranked).toHaveLength(1);
+    expect(ranked[0]).toMatchObject({ kind: "transfer", amountCents: 906711, transfers: 1 });
+  });
+
+  test("leaves out a transfer not designated for the 2026 primary or general", () => {
+    const ranked = rankContributors([transfer({ election_type: "P2028" }), transfer({ election_type: null })], 0);
+
+    expect(ranked).toEqual([]);
+  });
+
+  test("lists a committee that both donates and transfers as two entries", () => {
+    const sameCommittee = { contributor_id: "C00000001", contributor_name: "SOME PAC" };
+
+    const ranked = rankContributors([receipt(sameCommittee), transfer(sameCommittee)], 0);
+
+    expect(ranked.map((c) => c.kind).sort()).toEqual(["committee", "transfer"]);
+  });
+});
+
 function committee(name: string, amountCents: number): Contributor {
   return { kind: "committee", name, city: "COLUMBUS", state: "OH", amountCents, donations: 1 };
 }
@@ -313,6 +386,7 @@ describe("parseCampaignFinance", () => {
     contributors: [
       { kind: "small-donors", amountCents: 500 },
       { kind: "committee", name: "SOME PAC", city: "WASHINGTON", state: "DC", amountCents: 400, donations: 2 },
+      { kind: "transfer", name: "SOME VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 350, transfers: 3 },
       { kind: "individual", name: "SMITH, JANE", city: "COLUMBUS", state: "OH", amountCents: 300, date: "2026-05-01" },
     ],
     itemizedThrough: "2026-09-30",
@@ -362,7 +436,16 @@ describe("parseCampaignFinance", () => {
   test("rejects an unknown kind of contributor", () => {
     const bad = asJson({ ...reported, contributors: [{ kind: "corporation", amountCents: 1 }] });
 
-    expect(() => parseCampaignFinance(bad, "[0]")).toThrow("[0].contributors[0].kind should be");
+    expect(() => parseCampaignFinance(bad, "[0]")).toThrow(
+      '[0].contributors[0].kind should be "individual", "committee", "transfer", or "small-donors"',
+    );
+  });
+
+  test("rejects a transfer without a count of transfers", () => {
+    const transfer = { kind: "transfer", name: "SOME VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 350 };
+    const bad = asJson({ ...reported, contributors: [transfer] });
+
+    expect(() => parseCampaignFinance(bad, "[0]")).toThrow("[0].contributors[0].transfers should be a whole number");
   });
 
   test("rejects a report other than pre-general or post-general", () => {

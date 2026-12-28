@@ -38,6 +38,17 @@ export type CommitteeContributor = {
   donations: number;
 };
 
+// Money moved in from another committee, such as a joint fundraising committee, with all
+// its transfers combined. The amount is net of that committee's costs, as received.
+export type TransferContributor = {
+  kind: "transfer";
+  name: string;
+  city: string;
+  state: string;
+  amountCents: number;
+  transfers: number;
+};
+
 // Everyone who gave $200 or less, which the FEC reports only as a total.
 export type SmallDonors = {
   kind: "small-donors";
@@ -45,7 +56,7 @@ export type SmallDonors = {
 };
 
 // One entry in the contributor list. Each kind carries only the fields it has.
-export type Contributor = IndividualDonation | CommitteeContributor | SmallDonors;
+export type Contributor = IndividualDonation | CommitteeContributor | TransferContributor | SmallDonors;
 
 // Raised, spent, and cash on hand as of one FEC report.
 export type ReportTotals = {
@@ -113,13 +124,17 @@ function toCents(dollars: number): number {
 
 const INDIVIDUAL_LINE = "11AI";
 const COMMITTEE_LINES = new Set(["11B", "11C"]); // party committees; PACs and other committees
+const TRANSFER_LINE = "12"; // transfers from other authorized committees, mostly joint fundraising
 const ELECTIONS = new Set(["P2026", "G2026"]);
 
 // Every contribution for the 2026 elections, largest first. Each individual donation is its
-// own entry; each committee's donations are combined; small donors are one entry.
+// own entry; each committee's donations are combined, and so are each committee's transfers;
+// small donors are one entry.
 export function rankContributors(receipts: FecReceipt[], smallDonorsCents: number): Contributor[] {
   const individuals: IndividualDonation[] = [];
   const committees = new Map<string, CommitteeContributor>();
+  // Kept apart from `committees`, so a committee that both donates and transfers is two entries.
+  const transfers = new Map<string, TransferContributor>();
 
   for (const receipt of receipts) {
     if (receipt.memo_code === "X") continue;
@@ -141,11 +156,22 @@ export function rankContributors(receipts: FecReceipt[], smallDonorsCents: numbe
       } else {
         committees.set(key, { kind: "committee", name, city, state, amountCents, donations: 1 });
       }
+    } else if (receipt.line_number === TRANSFER_LINE) {
+      // The transfer itself, at its net amount. The original donors listed under it are memo
+      // entries, already skipped above, so the money is counted once.
+      const key = receipt.contributor_id ?? name;
+      const existing = transfers.get(key);
+      if (existing) {
+        existing.amountCents += amountCents;
+        existing.transfers += 1;
+      } else {
+        transfers.set(key, { kind: "transfer", name, city, state, amountCents, transfers: 1 });
+      }
     }
     // Any other line (refunds received, interest, ...) is money in, but not a contribution.
   }
 
-  const ranked: Contributor[] = [...individuals, ...committees.values()];
+  const ranked: Contributor[] = [...individuals, ...committees.values(), ...transfers.values()];
   if (smallDonorsCents > 0) ranked.push({ kind: "small-donors", amountCents: smallDonorsCents });
   return ranked.sort((a, b) => b.amountCents - a.amountCents);
 }
@@ -265,10 +291,19 @@ function parseContributor(value: unknown, path: string): Contributor {
         amountCents: readWholeNumber(object, "amountCents", path),
         donations: readWholeNumber(object, "donations", path),
       };
+    case "transfer":
+      return {
+        kind: "transfer",
+        name: readString(object, "name", path),
+        city: readString(object, "city", path),
+        state: readString(object, "state", path),
+        amountCents: readWholeNumber(object, "amountCents", path),
+        transfers: readWholeNumber(object, "transfers", path),
+      };
     case "small-donors":
       return { kind: "small-donors", amountCents: readWholeNumber(object, "amountCents", path) };
     default:
-      return fail(`${path}.kind`, `"individual", "committee", or "small-donors"`);
+      return fail(`${path}.kind`, `"individual", "committee", "transfer", or "small-donors"`);
   }
 }
 

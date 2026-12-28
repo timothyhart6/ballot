@@ -88,6 +88,14 @@ function ContributorLine({ contributor }: { contributor: Contributor }) {
           {contributor.donations === 1 ? "1 donation" : `${contributor.donations} donations`})
         </>
       );
+    case "transfer":
+      return (
+        <>
+          {contributor.name}, {contributor.city}, {contributor.state}: {formatDollars(contributor.amountCents)}{" "}
+          (transferred from another committee,{" "}
+          {contributor.transfers === 1 ? "1 transfer" : `${contributor.transfers} transfers`})
+        </>
+      );
     case "individual":
       return (
         <>
@@ -95,6 +103,12 @@ function ContributorLine({ contributor }: { contributor: Contributor }) {
           {formatDate(contributor.date)}
         </>
       );
+    default: {
+      // Every kind is handled above, so here `contributor` has type `never`. Adding a kind
+      // to `Contributor` without a case for it makes this assignment a type error.
+      const unhandled: never = contributor;
+      throw new Error(`Unknown contributor kind: ${JSON.stringify(unhandled)}`);
+    }
   }
 }
 

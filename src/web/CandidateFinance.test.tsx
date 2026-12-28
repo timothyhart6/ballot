@@ -94,6 +94,24 @@ describe("CandidateFinance", () => {
     expect(items[3]).toBe("PAC A, WASHINGTON, DC: $10,000.00 (1 donation)");
   });
 
+  test("describes a transfer from another committee, with how many transfers", () => {
+    const transfer = (name: string, amountCents: number, transfers: number): Contributor => ({
+      kind: "transfer", name, city: "COLUMBUS", state: "OH", amountCents, transfers,
+    });
+    const finance: CampaignFinance = {
+      ...reported,
+      contributors: [transfer("OHIO GRASSROOTS VICTORY FUND", 45000000, 3), transfer("THE LIFTOFF FUND", 1570000, 1)],
+    };
+
+    render(<CandidateFinance finance={finance} />);
+
+    const items = within(screen.getByRole("list")).getAllByRole("listitem").map((item) => item.textContent);
+    expect(items).toEqual([
+      "OHIO GRASSROOTS VICTORY FUND, COLUMBUS, OH: $450,000.00 (transferred from another committee, 3 transfers)",
+      "THE LIFTOFF FUND, COLUMBUS, OH: $15,700.00 (transferred from another committee, 1 transfer)",
+    ]);
+  });
+
   test("says what the contributor list covers and links its source", () => {
     render(<CandidateFinance finance={reported} />);
 
