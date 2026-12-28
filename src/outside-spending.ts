@@ -1,5 +1,6 @@
 // Outside spending: independent expenditures for or against a candidate, by spenders other
 // than the candidate's own campaign (FEC Schedule E). See CLAUDE.md for what is left out.
+import { readBoolean, readNumber, readObject, readString, readStringOrNull } from "./parse.js";
 
 // What kind of spender made an independent expenditure. Qualified and nonqualified PACs (and
 // parties) differ only in contribution limits, so they share one type here.
@@ -31,4 +32,40 @@ export function spenderType(code: string): SpenderType {
   const type = SPENDER_TYPES.get(code);
   if (type === undefined) throw new Error(`Unexpected FEC committee type for an outside spender: "${code}"`);
   return type;
+}
+
+// One independent expenditure from the FEC's /schedules/schedule_e/ endpoint, narrowed to
+// the fields we use. Field names are the API's own, including the nested spender.
+export type FecIndependentExpenditure = {
+  committee_id: string; // the spender
+  committee: {
+    name: string;
+    committee_type: string; // a code, e.g. "O" for a super PAC; see spenderType
+  };
+  expenditure_amount: number; // dollars
+  support_oppose_indicator: string | null; // "S" supports the candidate, "O" opposes
+  election_type: string | null; // e.g. "P2026" (primary) or "G2026" (general)
+  is_notice: boolean; // true for a 24/48-hour notice, false for a regular report
+  most_recent: boolean; // false once an amended filing has replaced this one
+  memo_code: string | null; // "X" marks a note about spending that is listed separately
+};
+
+// Checks one row from the API before it's trusted as an FecIndependentExpenditure.
+export function parseFecIndependentExpenditure(value: unknown, path: string): FecIndependentExpenditure {
+  const object = readObject(value, path);
+  const committeePath = `${path}.committee`;
+  const committee = readObject(object.committee, committeePath);
+  return {
+    committee_id: readString(object, "committee_id", path),
+    committee: {
+      name: readString(committee, "name", committeePath),
+      committee_type: readString(committee, "committee_type", committeePath),
+    },
+    expenditure_amount: readNumber(object, "expenditure_amount", path),
+    support_oppose_indicator: readStringOrNull(object, "support_oppose_indicator", path),
+    election_type: readStringOrNull(object, "election_type", path),
+    is_notice: readBoolean(object, "is_notice", path),
+    most_recent: readBoolean(object, "most_recent", path),
+    memo_code: readStringOrNull(object, "memo_code", path),
+  };
 }
