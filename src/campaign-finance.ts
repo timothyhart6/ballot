@@ -349,12 +349,3 @@ export function parseCampaignFinanceFile(json: unknown): CampaignFinance[] {
   if (!Array.isArray(json)) fail("campaign-finance.json", "a list");
   return json.map((entry, index) => parseCampaignFinance(entry, `campaign-finance.json[${index}]`));
 }
-
-// The `count` largest contributors, plus anyone tied with the last of them.
-export function topWithTies(contributors: Contributor[], count: number): Contributor[] {
-  if (count <= 0) return [];
-  const sorted = [...contributors].sort((a, b) => b.amountCents - a.amountCents);
-  if (sorted.length <= count) return sorted;
-  const cutoff = sorted[count - 1].amountCents;
-  return sorted.filter((contributor, index) => index < count || contributor.amountCents === cutoff);
-}

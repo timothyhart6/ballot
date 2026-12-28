@@ -1,4 +1,5 @@
-import { type CampaignFinance, type Contributor, type Source, topWithTies } from "../campaign-finance.js";
+import type { CampaignFinance, Contributor, Source } from "../campaign-finance.js";
+import { topWithTies } from "../ranking.js";
 import { formatDate, formatDollars } from "./format.js";
 
 type CandidateFinanceProps = {
