@@ -95,6 +95,12 @@ function ContributorLine({ contributor }: { contributor: Contributor }) {
           {formatDate(contributor.date)}
         </>
       );
+    default: {
+      // Every kind is handled above, so here `contributor` has type `never`. Adding a kind
+      // to `Contributor` without a case for it makes this assignment a type error.
+      const unhandled: never = contributor;
+      throw new Error(`Unknown contributor kind: ${JSON.stringify(unhandled)}`);
+    }
   }
 }
 
