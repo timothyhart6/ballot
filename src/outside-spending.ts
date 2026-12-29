@@ -1,7 +1,17 @@
 // Outside spending: independent expenditures for or against a candidate, by spenders other
 // than the candidate's own campaign (FEC Schedule E). See CLAUDE.md for what is left out.
 import { toCents } from "./money.js";
-import { readBoolean, readNumber, readObject, readString, readStringOrNull } from "./parse.js";
+import {
+  fail,
+  readBoolean,
+  readList,
+  readNumber,
+  readObject,
+  readString,
+  readStringOrNull,
+  readWholeNumber,
+} from "./parse.js";
+import { parseSource, type Source } from "./source.js";
 
 // What kind of spender made an independent expenditure. Qualified and nonqualified PACs (and
 // parties) differ only in contribution limits, so they share one type here.
@@ -125,4 +135,58 @@ function toSide(spenders: Map<string, OutsideSpender>): SpendingSide {
   const ranked = [...spenders.values()].sort((a, b) => b.amountCents - a.amountCents);
   const totalCents = ranked.reduce((sum, spender) => sum + spender.amountCents, 0);
   return { totalCents, spenders: ranked };
+}
+
+// Outside spending for one candidate, as written to src/data/fetched/outside-spending.json.
+// Empty sides mean none was reported; there is no separate "no data" status.
+export type OutsideSpending = {
+  fecCandidateId: string;
+  support: SpendingSide;
+  oppose: SpendingSide;
+  source: Source;
+};
+
+// --- Reading the committed JSON back in (see campaign-finance.ts for why) ---
+
+// Our spender types, every one the code mapping can produce.
+const SPENDER_TYPE_NAMES: ReadonlySet<string> = new Set(SPENDER_TYPES.values());
+
+function isSpenderType(value: string): value is SpenderType {
+  return SPENDER_TYPE_NAMES.has(value);
+}
+
+function parseSpender(value: unknown, path: string): OutsideSpender {
+  const object = readObject(value, path);
+  const type = readString(object, "spenderType", path);
+  if (!isSpenderType(type)) fail(`${path}.spenderType`, `one of ${[...SPENDER_TYPE_NAMES].join(", ")}`);
+  return {
+    name: readString(object, "name", path),
+    spenderType: type,
+    amountCents: readWholeNumber(object, "amountCents", path),
+    expenditures: readWholeNumber(object, "expenditures", path),
+  };
+}
+
+function parseSide(value: unknown, path: string): SpendingSide {
+  const object = readObject(value, path);
+  return {
+    totalCents: readWholeNumber(object, "totalCents", path),
+    spenders: readList(object, "spenders", path, parseSpender),
+  };
+}
+
+export function parseOutsideSpending(value: unknown, path: string): OutsideSpending {
+  const object = readObject(value, path);
+  return {
+    fecCandidateId: readString(object, "fecCandidateId", path),
+    support: parseSide(object.support, `${path}.support`),
+    oppose: parseSide(object.oppose, `${path}.oppose`),
+    source: parseSource(object.source, `${path}.source`),
+  };
+}
+
+// The whole file: a list with one entry per candidate.
+export function parseOutsideSpendingFile(json: unknown): OutsideSpending[] {
+  if (!Array.isArray(json)) fail("outside-spending.json", "a list");
+  return json.map((entry, index) => parseOutsideSpending(entry, `outside-spending.json[${index}]`));
 }

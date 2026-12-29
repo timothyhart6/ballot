@@ -1,10 +1,64 @@
 import { describe, expect, test } from "vitest";
 import {
   type FecIndependentExpenditure,
+  type OutsideSpending,
   parseFecIndependentExpenditure,
+  parseOutsideSpending,
+  parseOutsideSpendingFile,
   spenderType,
   summarizeOutsideSpending,
 } from "./outside-spending.js";
+
+describe("parseOutsideSpending", () => {
+  const beatty: OutsideSpending = {
+    fecCandidateId: "H2OH03125",
+    support: {
+      totalCents: 1000,
+      spenders: [{ name: "SIERRA CLUB INDEPENDENT ACTION", spenderType: "super-pac", amountCents: 1000, expenditures: 1 }],
+    },
+    oppose: { totalCents: 0, spenders: [] },
+    source: {
+      url: "https://www.fec.gov/data/independent-expenditures/?candidate_id=H2OH03125&two_year_transaction_period=2026",
+      retrieved: "2026-12-28",
+    },
+  };
+
+  // What reading the JSON file gives back: plain data the type system knows nothing about.
+  function asJson(value: unknown): unknown {
+    return JSON.parse(JSON.stringify(value));
+  }
+
+  test("accepts a candidate's outside spending, both sides and the source", () => {
+    expect(parseOutsideSpending(asJson(beatty), "[0]")).toEqual(beatty);
+  });
+
+  test("rejects an unknown spender type, listing the ones allowed", () => {
+    const spender = { ...beatty.support.spenders[0], spenderType: "corporation" };
+    const bad = asJson({ ...beatty, support: { ...beatty.support, spenders: [spender] } });
+
+    expect(() => parseOutsideSpending(bad, "[0]")).toThrow(
+      "[0].support.spenders[0].spenderType should be one of super-pac, single-candidate, hybrid-pac, pac, party, independent-expenditor",
+    );
+  });
+
+  test("rejects a missing side, naming it", () => {
+    const { oppose, ...noOppose } = beatty;
+
+    expect(() => parseOutsideSpending(asJson(noOppose), "[0]")).toThrow("[0].oppose should be an object");
+  });
+
+  test("rejects an amount that is not whole cents", () => {
+    const bad = asJson({ ...beatty, oppose: { totalCents: 12.5, spenders: [] } });
+
+    expect(() => parseOutsideSpending(bad, "[0]")).toThrow("[0].oppose.totalCents should be a whole number");
+  });
+
+  test("reads a whole file, naming each entry by its position", () => {
+    expect(parseOutsideSpendingFile(asJson([beatty]))).toEqual([beatty]);
+    expect(() => parseOutsideSpendingFile(asJson([beatty, {}]))).toThrow("outside-spending.json[1].fecCandidateId should be text");
+    expect(() => parseOutsideSpendingFile({})).toThrow("outside-spending.json should be a list");
+  });
+});
 
 // A counted row: a regular report, most recent version, supporting, for the 2026 general.
 // Each test overrides only the fields it is about.

@@ -8,16 +8,11 @@ import {
   readWholeNumber,
 } from "./parse.js";
 import { toCents } from "./money.js";
+import { parseSource, type Source } from "./source.js";
 
 // Campaign finance for one candidate, as fetched from the FEC (ADR-0002, ADR-0003).
 // Money is stored as whole cents: JavaScript numbers are floating point, and summing
 // dollar amounts like 188855.85 drifts by fractions of a cent.
-
-// Where a figure came from, and when it was fetched (ADR-0006).
-export type Source = {
-  url: string;
-  retrieved: string; // ISO date, e.g. "2026-12-18"
-};
 
 // One donation from a person. A person's donations are never summed: names aren't IDs.
 export type IndividualDonation = {
@@ -259,11 +254,6 @@ export function summarizeReports(
 // A JSON import is only loosely typed (`status` is just a string), so the file is treated
 // as `unknown` and checked field by field with the helpers in parse.ts. A wrong shape
 // fails loudly at startup instead of rendering nonsense.
-
-function parseSource(value: unknown, path: string): Source {
-  const object = readObject(value, path);
-  return { url: readString(object, "url", path), retrieved: readString(object, "retrieved", path) };
-}
 
 function parseContributor(value: unknown, path: string): Contributor {
   const object = readObject(value, path);
