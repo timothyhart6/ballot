@@ -27,6 +27,12 @@ export function readStringOrNull(object: Record<string, unknown>, key: string, p
   return value;
 }
 
+export function readBoolean(object: Record<string, unknown>, key: string, path: string): boolean {
+  const value = object[key];
+  if (typeof value !== "boolean") fail(`${path}.${key}`, "true or false");
+  return value;
+}
+
 export function readNumber(object: Record<string, unknown>, key: string, path: string): number {
   const value = object[key];
   if (typeof value !== "number" || !Number.isFinite(value)) fail(`${path}.${key}`, "a number");

@@ -1,5 +1,7 @@
-import { type CampaignFinance, type Contributor, type Source, topWithTies } from "../campaign-finance.js";
+import type { CampaignFinance, Contributor } from "../campaign-finance.js";
+import { topWithTies } from "../ranking.js";
 import { formatDate, formatDollars } from "./format.js";
+import { SourceLine } from "./SourceLine.js";
 
 type CandidateFinanceProps = {
   finance: CampaignFinance | undefined; // undefined: no data for this candidate
@@ -110,13 +112,4 @@ function ContributorLine({ contributor }: { contributor: Contributor }) {
       throw new Error(`Unknown contributor kind: ${JSON.stringify(unhandled)}`);
     }
   }
-}
-
-function SourceLine({ source, label }: { source: Source | undefined; label: string }) {
-  if (source === undefined) return null;
-  return (
-    <p>
-      Source: <a href={source.url}>{label}</a>, retrieved {formatDate(source.retrieved)}
-    </p>
-  );
 }

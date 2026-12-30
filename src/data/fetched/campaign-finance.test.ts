@@ -1,7 +1,8 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, test } from "vitest";
 import { attachFinance, attachIds } from "../../ballot.js";
-import { type CampaignFinance, type Source, parseCampaignFinanceFile } from "../../campaign-finance.js";
+import { type CampaignFinance, parseCampaignFinanceFile } from "../../campaign-finance.js";
+import type { Source } from "../../source.js";
 import { idsByName } from "../candidate-ids.js";
 import { candidates } from "../oh/franklin/2026-11-03.js";
 

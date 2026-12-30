@@ -7,16 +7,12 @@ import {
   readStringOrNull,
   readWholeNumber,
 } from "./parse.js";
+import { toCents } from "./money.js";
+import { parseSource, type Source } from "./source.js";
 
 // Campaign finance for one candidate, as fetched from the FEC (ADR-0002, ADR-0003).
 // Money is stored as whole cents: JavaScript numbers are floating point, and summing
 // dollar amounts like 188855.85 drifts by fractions of a cent.
-
-// Where a figure came from, and when it was fetched (ADR-0006).
-export type Source = {
-  url: string;
-  retrieved: string; // ISO date, e.g. "2026-12-18"
-};
 
 // One donation from a person. A person's donations are never summed: names aren't IDs.
 export type IndividualDonation = {
@@ -114,12 +110,6 @@ export function parseFecReceipt(value: unknown, path: string): FecReceipt {
     memo_code: readStringOrNull(object, "memo_code", path),
     line_number: readString(object, "line_number", path),
   };
-}
-
-// The FEC sends dollars; we store whole cents. Rounding removes floating point error
-// (188855.85 * 100 is 18885584.999999998).
-function toCents(dollars: number): number {
-  return Math.round(dollars * 100);
 }
 
 const INDIVIDUAL_LINE = "11AI";
@@ -265,11 +255,6 @@ export function summarizeReports(
 // as `unknown` and checked field by field with the helpers in parse.ts. A wrong shape
 // fails loudly at startup instead of rendering nonsense.
 
-function parseSource(value: unknown, path: string): Source {
-  const object = readObject(value, path);
-  return { url: readString(object, "url", path), retrieved: readString(object, "retrieved", path) };
-}
-
 function parseContributor(value: unknown, path: string): Contributor {
   const object = readObject(value, path);
   switch (object.kind) {
@@ -348,13 +333,4 @@ export function parseCampaignFinance(value: unknown, path: string): CampaignFina
 export function parseCampaignFinanceFile(json: unknown): CampaignFinance[] {
   if (!Array.isArray(json)) fail("campaign-finance.json", "a list");
   return json.map((entry, index) => parseCampaignFinance(entry, `campaign-finance.json[${index}]`));
-}
-
-// The `count` largest contributors, plus anyone tied with the last of them.
-export function topWithTies(contributors: Contributor[], count: number): Contributor[] {
-  if (count <= 0) return [];
-  const sorted = [...contributors].sort((a, b) => b.amountCents - a.amountCents);
-  if (sorted.length <= count) return sorted;
-  const cutoff = sorted[count - 1].amountCents;
-  return sorted.filter((contributor, index) => index < count || contributor.amountCents === cutoff);
 }

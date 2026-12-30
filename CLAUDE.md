@@ -60,6 +60,11 @@ Concepts already covered (build on these; don't re-explain from scratch):
 - `async`/`await` and Promises (like `CompletableFuture`), `fetch` injected for testing,
   `typeof x` as a type. Node scripts: `process.env`, `--env-file`, `import.meta.url`,
   `node:fs/promises`, top-level `await`. JSON imports with `with { type: "json" }`.
+- Generic constraints (`<T extends { amountCents: number }>`), `ReadonlySet`, a type
+  predicate narrowing `string` to a union, `Record<Union, V>` as an exhaustive lookup (a
+  missing key is a type error), object rest (`const { a, ...rest } = obj`), function
+  hoisting, JSX fragments (`<>...</>`), and why `x!` is a cast to avoid. Vitest's
+  `toMatchObject`, `toContainEqual`, and `expect.objectContaining`; RTL's `within`.
 
 ## Stack
 
@@ -234,12 +239,13 @@ a deployed page, and each is taken through QRSPI on its own branch.
      at the net amount received. Only the principal committee's filings are used. The 3rd
      District race has no transfers, so its page is unchanged; the shape was checked
      against Sherrod Brown's 2026 data.
-   - **Next: outside spending.** Independent expenditures (super PACs and others) for or
-     against each candidate, as a figure separate from money raised. Open questions from
-     the transfers slice: which spenders, support vs oppose, how much detail, Dulaney (no
-     committee), filing lag, and leaving out electioneering communications and party
-     coordinated spending.
-   - **Then: the all-contributors page.** A second page listing every contributor; needs
+   - **Done: outside spending.** Independent expenditures (FEC Schedule E) for and against
+     each candidate, separate from money raised: a total per side and the top 5 spenders
+     (ties shown), each labeled by type (super PAC, PAC, party, ...). Counted from regular
+     reports only, primary and general combined. Fetched from OpenFEC with the campaign
+     finance; nothing was hand-sourced. Beatty shows $10 for her (the Sierra Club's super
+     PAC); Dulaney shows none reported, since his only spending is in a 24/48-hour notice.
+   - **Next: the all-contributors page.** A second page listing every contributor; needs
      client-side routing and a CloudFront change so deep URLs work, and an ADR for the
      URL scheme. The data is already in `campaign-finance.json`.
    - Then social media, voting record, endorsements.
@@ -318,6 +324,23 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
     can also pay "fundraising costs" itself, including ads that ask for donations while
     promoting the candidate. That spending is in J's reports only. Left out: hard to
     attribute, and likely small next to P's own receipts.
+  - *Outside spending: regular reports only.* Independent expenditures (Schedule E) are
+    counted from spenders' regular reports (`is_notice: false`), as the FEC's own totals
+    are. 24/48-hour notices are left out because the same spending is reported again in
+    the next regular report, often at a different (final rather than estimated) amount, so
+    the two can't be matched reliably. The cost: regular reports are processed through
+    Oct 14, 2026 only, so the last weeks before the election are missing. In the 3rd
+    District that drops $335 of $345 (all of Dulaney's). A fix: add notices dated after
+    each spender's latest processed regular report.
+  - *Outside spending: exact repeats.* Brown's 2026 Schedule E has 22 regular-report rows
+    that repeat another row's spender, amount, and date. Counted as reported; check whether
+    they are real duplicates (e.g. by `transaction_id`) before adding a big race.
+  - *Outside spending: not counted.* Party coordinated spending (Schedule F; with the
+    campaign, support only, capped by law) and electioneering communications (name a
+    candidate without saying for or against). Both left out for now.
+  - *Special elections.* Only `P2026`/`G2026` designations count. Brown's Senate race is a
+    special election, and his Schedule E has `S2026` (and `O2026`) rows; the donor list and
+    outside spending filters would drop them. Revisit before adding that race.
   - *Scaling to big races.* Fetching every itemized donation works for Beatty (1,383 rows,
     14 calls) but not Sherrod Brown (651,090 rows, ~6,500 calls). The key's rate-limit
     header says 60; api.data.gov's documented default is 1,000/hour. The top 5 only needs
@@ -371,8 +394,9 @@ npm run test:watch # vitest — re-runs tests on file save
 npm run check      # typecheck, then tests only if types pass
 npm run dev:web    # vite — local dev server for the site, reloads on save
 npm run build:web  # vite build — production build to dist-site/
-npm run fetch:finance # fetch FEC campaign finance for the 3rd District race into
-                      # src/data/fetched/campaign-finance.json (~20 API calls); commit it
+npm run fetch:finance # fetch FEC campaign finance and outside spending for the 3rd District
+                      # race into src/data/fetched/campaign-finance.json and
+                      # outside-spending.json (~25 API calls); commit both
 npm run preview:web # vite preview — serves dist-site/ locally, as it will be deployed
 ```
 
