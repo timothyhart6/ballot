@@ -12,7 +12,7 @@
         "cashOnHandCents": 273175986,
         "source": {
           "url": "https://docquery.fec.gov/pdf/362/202612019945629362/202612019945629362.pdf",
-          "retrieved": "2026-12-18"
+          "retrieved": "2026-12-30"
         }
       },
       {
@@ -24,7 +24,7 @@
         "cashOnHandCents": 258190460,
         "source": {
           "url": "https://docquery.fec.gov/pdf/203/202612019945630203/202612019945630203.pdf",
-          "retrieved": "2026-12-18"
+          "retrieved": "2026-12-30"
         }
       }
     ],
@@ -5309,7 +5309,7 @@
     "itemizedThrough": "2026-09-30",
     "contributorsSource": {
       "url": "https://www.fec.gov/data/receipts/?committee_id=C00507368&two_year_transaction_period=2026",
-      "retrieved": "2026-12-18"
+      "retrieved": "2026-12-30"
     }
   },
   {
@@ -5317,7 +5317,7 @@
     "fecCandidateId": "H0OH03137",
     "source": {
       "url": "https://www.fec.gov/data/candidate/H0OH03137/",
-      "retrieved": "2026-12-18"
+      "retrieved": "2026-12-30"
     }
   }
 ]

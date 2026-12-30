@@ -1,0 +1,39 @@
+[
+  {
+    "fecCandidateId": "H2OH03125",
+    "support": {
+      "totalCents": 1000,
+      "spenders": [
+        {
+          "name": "SIERRA CLUB INDEPENDENT ACTION",
+          "spenderType": "super-pac",
+          "amountCents": 1000,
+          "expenditures": 1
+        }
+      ]
+    },
+    "oppose": {
+      "totalCents": 0,
+      "spenders": []
+    },
+    "source": {
+      "url": "https://www.fec.gov/data/independent-expenditures/?candidate_id=H2OH03125&two_year_transaction_period=2026",
+      "retrieved": "2026-12-30"
+    }
+  },
+  {
+    "fecCandidateId": "H0OH03137",
+    "support": {
+      "totalCents": 0,
+      "spenders": []
+    },
+    "oppose": {
+      "totalCents": 0,
+      "spenders": []
+    },
+    "source": {
+      "url": "https://www.fec.gov/data/independent-expenditures/?candidate_id=H0OH03137&two_year_transaction_period=2026",
+      "retrieved": "2026-12-30"
+    }
+  }
+]
