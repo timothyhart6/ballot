@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { describe, expect, test } from "vitest";
 import type { Race } from "../ballot.js";
 import { RaceView } from "./RaceView.js";
@@ -46,8 +46,18 @@ describe("RaceView", () => {
 
     render(<RaceView race={withFinance} />);
 
-    expect(screen.getAllByRole("heading", { name: "Campaign finance" })).toHaveLength(2);
-    expect(screen.getByText("No data")).toBeInTheDocument();
+    const financeHeadings = screen.getAllByRole("heading", { name: "Campaign finance" });
+    expect(financeHeadings).toHaveLength(2);
+    // Outside spending says "No data" too, so look only inside Beatty's finance section.
+    const beattyFinance = financeHeadings[0]?.closest("section");
+    if (!beattyFinance) throw new Error("the finance heading should be inside a section");
+    expect(within(beattyFinance).getByText("No data")).toBeInTheDocument();
     expect(screen.getByText("No campaign finance reports.")).toBeInTheDocument();
+  });
+
+  test("shows outside spending under each candidate", () => {
+    render(<RaceView race={race} />);
+
+    expect(screen.getAllByRole("heading", { name: "Outside spending" })).toHaveLength(2);
   });
 });
