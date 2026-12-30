@@ -1,4 +1,5 @@
 import type { CampaignFinance } from "./campaign-finance.js";
+import type { OutsideSpending } from "./outside-spending.js";
 
 // Each source's ID for the same Candidate
 export type CandidateIds = {
@@ -13,6 +14,7 @@ export type Candidate = {
   office: string;
   ids?: CandidateIds;
   finance?: CampaignFinance; // absent means no data: not fetched, or no FEC ID
+  outsideSpending?: OutsideSpending; // absent means no data, as for finance
 };
 
 export function attachIds(
@@ -38,6 +40,14 @@ export function attachFinance(candidates: Candidate[], entries: CampaignFinance[
   return candidates.map((candidate) => {
     const finance = findByFecId(candidate, entries);
     return finance ? { ...candidate, finance } : candidate;
+  });
+}
+
+// Gives each candidate their fetched outside spending, matched the same way.
+export function attachOutsideSpending(candidates: Candidate[], entries: OutsideSpending[]): Candidate[] {
+  return candidates.map((candidate) => {
+    const outsideSpending = findByFecId(candidate, entries);
+    return outsideSpending ? { ...candidate, outsideSpending } : candidate;
   });
 }
 

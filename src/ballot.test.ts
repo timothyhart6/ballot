@@ -2,6 +2,7 @@ import { describe, expect, test } from "vitest";
 import {
   attachFinance,
   attachIds,
+  attachOutsideSpending,
   buildBallot,
   findByFecId,
   findRace,
@@ -12,6 +13,7 @@ import {
   unmatchedNames,
 } from "./ballot.js";
 import type { CampaignFinance } from "./campaign-finance.js";
+import type { OutsideSpending } from "./outside-spending.js";
 
 describe("groupByRace", () => {
   test("puts candidates running for the same office into one race", () => {
@@ -255,5 +257,26 @@ describe("attachFinance", () => {
     const noIds: Candidate = { name: "Someone", office: "US House District 3" };
 
     expect(attachFinance([noIds], [dulaneyFinance])[0]).toStrictEqual(noIds);
+  });
+});
+
+describe("attachOutsideSpending", () => {
+  const none = { totalCents: 0, spenders: [] };
+  const dulaneySpending: OutsideSpending = {
+    fecCandidateId: "H0OH03137",
+    support: none,
+    oppose: none,
+    source: { url: "https://www.fec.gov/data/independent-expenditures/?candidate_id=H0OH03137", retrieved: "2026-12-30" },
+  };
+  const dulaney: Candidate = { name: "Cleophus Dulaney", office: "US House District 3", ids: { fec: ["H0OH03137"] } };
+
+  test("gives a candidate the entry with their FEC ID", () => {
+    expect(attachOutsideSpending([dulaney], [dulaneySpending])).toEqual([{ ...dulaney, outsideSpending: dulaneySpending }]);
+  });
+
+  test("leaves a candidate untouched when no entry matches", () => {
+    const other: Candidate = { ...dulaney, ids: { fec: ["H9XX00000"] } };
+
+    expect(attachOutsideSpending([other], [dulaneySpending])[0]).toStrictEqual(other);
   });
 });
