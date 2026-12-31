@@ -13,10 +13,17 @@ export type FecClient = {
 
 const BASE_URL = "https://api.open.fec.gov/v1";
 
+// Query parameters. A list is sent as the same name repeated (committee_id=A&committee_id=B),
+// which is how the FEC takes several values for one filter.
+export type FecParams = Record<string, string | string[]>;
+
 // One request. Resolves to the parsed JSON body, still unchecked.
-export async function fecGet(client: FecClient, path: string, params: Record<string, string>): Promise<unknown> {
+export async function fecGet(client: FecClient, path: string, params: FecParams): Promise<unknown> {
   const url = new URL(BASE_URL + path);
-  for (const [name, value] of Object.entries(params)) url.searchParams.set(name, value);
+  for (const [name, value] of Object.entries(params)) {
+    const values = Array.isArray(value) ? value : [value];
+    for (const item of values) url.searchParams.append(name, item);
+  }
   url.searchParams.set("api_key", client.apiKey);
 
   const response = await client.fetch(url);
@@ -47,7 +54,7 @@ function readPage(body: unknown, path: string): Page {
 // Every result, across as many pages as it takes. The FEC pages results two ways:
 // most endpoints by page number, and itemized donations by "last index" values that
 // say where the next page starts. The response says which; this follows either.
-export async function fecGetAll(client: FecClient, path: string, params: Record<string, string>): Promise<unknown[]> {
+export async function fecGetAll(client: FecClient, path: string, params: FecParams): Promise<unknown[]> {
   const all: unknown[] = [];
   let nextPage: Record<string, string> = {};
 
