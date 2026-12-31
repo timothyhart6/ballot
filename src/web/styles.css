@@ -36,3 +36,32 @@
   display: block;
   font-size: 0.85em;
 }
+
+/* One candidate. */
+.card {
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+  max-width: 40rem;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.money,
+.money-none {
+  margin: 0.5rem 0;
+}
+
+/* Sources, in small print at the bottom of a card. */
+.card-sources {
+  margin-top: 1rem;
+  font-size: 0.8em;
+  color: #555;
+}
+
+.card-sources p {
+  margin: 0.25rem 0;
+}
