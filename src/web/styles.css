@@ -1,0 +1,32 @@
+/* The site's only stylesheet. Components add class names; how things look lives here. */
+
+/* A money figure that opens to its top entries. */
+.money summary {
+  cursor: pointer;
+}
+
+.money-total {
+  font-weight: bold;
+}
+
+.money table {
+  border-collapse: collapse;
+}
+
+.money th,
+.money td {
+  padding: 0.25rem 0.75rem 0.25rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+/* Amounts line up on the decimal point. */
+.money .amount {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.money-left-out {
+  font-style: italic;
+}

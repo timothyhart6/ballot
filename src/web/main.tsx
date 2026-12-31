@@ -8,6 +8,7 @@ import outsideSpendingJson from "../data/fetched/outside-spending.json" with { t
 import { candidates, issues } from "../data/oh/franklin/2026-11-03.js";
 import { parseOutsideSpendingFile } from "../outside-spending.js";
 import { App } from "./App.js";
+import "./styles.css";
 
 const container = document.getElementById("root");
 if (!container) {
