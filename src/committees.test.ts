@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { type CommitteesFile, parseCommitteesFile, parseFecCommittee } from "./committees.js";
+import { type CommitteesFile, parseCommitteesFile, parseFecCommittee, shortName } from "./committees.js";
 
 // Rows shaped like the FEC's /committees/ results (unused fields left out).
 const bankpac = {
@@ -66,5 +66,38 @@ describe("parseCommitteesFile", () => {
     expect(() => parseCommitteesFile([])).toThrow("committees.json should be an object");
     const bad = { ...file, committees: [{ ...file.committees[0], organization: 5 }] };
     expect(() => parseCommitteesFile(bad)).toThrow("committees.json.committees[0].organization should be text or null");
+  });
+});
+
+// Real committee names from Beatty's 2025-26 FEC data.
+describe("shortName", () => {
+  test("uses a short form given in parentheses", () => {
+    expect(shortName("AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)")).toBe("BANKPAC");
+  });
+
+  test("drops an AKA in the parentheses", () => {
+    expect(shortName("BREAD FINANCIAL HOLDINGS, INC. PAC (AKA BREAD FINANCIAL PAC)")).toBe("BREAD FINANCIAL PAC");
+  });
+
+  test("keeps the name outside when the parentheses hold the long form", () => {
+    expect(shortName("SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)")).toBe("SEIU COPE");
+  });
+
+  test("skips a former name, even one cut off with no closing parenthesis", () => {
+    expect(shortName("TRUIST FINANCIAL CORPORATION FEDERAL PAC (FORMERLY SUNTRUST BANKS INC. POLITICAL ACTION CO")).toBe(
+      "TRUIST FINANCIAL CORPORATION FEDERAL PAC",
+    );
+  });
+
+  test("uses the full name when there are no parentheses", () => {
+    expect(shortName("NISOURCE INC. PAC")).toBe("NISOURCE INC. PAC");
+  });
+
+  test("uses the first usable parenthetical when there are several", () => {
+    expect(
+      shortName(
+        "THE AMERICAN SOCIETY OF PENSION PROFESSIONALS AND ACTUARIES POLITICAL ACTION COMMITTEE (ASPPA-NAPA PAC) A/K/A AMERICAN RETIREMENT ASSOCIATION POLITICAL ACTION COMMITTEE (ARA PAC)",
+      ),
+    ).toBe("ASPPA-NAPA PAC");
   });
 });

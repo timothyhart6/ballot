@@ -33,6 +33,32 @@ function organization(value: string | null): string | null {
   return trimmed === "" || trimmed.toUpperCase() === "NONE" ? null : trimmed;
 }
 
+// A shorter name for display. Many official names end with their short form in parentheses,
+// "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)"; some put the long form there instead,
+// "SEIU COPE (SERVICE EMPLOYEES ...)". So this takes the first usable parenthetical (an
+// "AKA" dropped, a former name skipped) and returns it or the rest of the name, whichever
+// is shorter. With no parenthetical, the full name. A stopgap until a hand-curated list of
+// short names (see CLAUDE.md).
+export function shortName(officialName: string): string {
+  // "(" then anything but parentheses, then ")" if there is one: the FEC cuts long names
+  // off, which can leave a parenthetical unclosed.
+  const PARENTHETICAL = /\(([^()]*)\)?/g;
+
+  const outside = tidy(officialName.replace(PARENTHETICAL, " "));
+  const inside = [...officialName.matchAll(PARENTHETICAL)]
+    .map((match) => tidy(match[1].replace(/^(AKA|A\/K\/A)\s+/i, "")))
+    .find((text) => text !== "" && !/^FORMERLY\b/i.test(text));
+
+  if (inside === undefined) return outside === "" ? tidy(officialName) : outside;
+  if (outside === "") return inside;
+  return inside.length < outside.length ? inside : outside;
+}
+
+// Runs of spaces become one, with none at either end.
+function tidy(text: string): string {
+  return text.replace(/\s+/g, " ").trim();
+}
+
 // --- Reading the committed JSON back in (see campaign-finance.ts for why) ---
 
 // The whole file: every committee, with one source for all of them.
