@@ -16,15 +16,21 @@ const LEADERSHIP_PAC = "D"; // the FEC's designation code for a leadership PAC
 // One committee from the FEC's /committees/ endpoint, checked and put in our shape.
 export function parseFecCommittee(value: unknown, path: string): Committee {
   const object = readObject(value, path);
+  const affiliated = organization(readStringOrNull(object, "affiliated_committee_name", path));
+  const base = { committeeId: readString(object, "committee_id", path), name: readString(object, "name", path) };
+
+  if (readStringOrNull(object, "designation", path) !== LEADERSHIP_PAC) {
+    return { ...base, organization: affiliated, leadershipPacOf: null };
+  }
+
+  // A leadership PAC puts its sponsor's surname where other committees name their
+  // organization ("CLYBURN"), and its sponsor list can hold an entry with no name. So the
+  // sponsor is the first named one, else that surname, and there is no organization.
   const sponsors = readList(object, "sponsor_candidate_list", path, (item, itemPath) =>
-    readString(readObject(item, itemPath), "sponsor_candidate_name", itemPath),
+    readStringOrNull(readObject(item, itemPath), "sponsor_candidate_name", itemPath),
   );
-  return {
-    committeeId: readString(object, "committee_id", path),
-    name: readString(object, "name", path),
-    organization: organization(readStringOrNull(object, "affiliated_committee_name", path)),
-    leadershipPacOf: readStringOrNull(object, "designation", path) === LEADERSHIP_PAC ? (sponsors[0] ?? null) : null,
-  };
+  const named = sponsors.find((name) => name !== null && name.trim() !== "");
+  return { ...base, organization: null, leadershipPacOf: named ?? affiliated };
 }
 
 // Committees with no organization behind them sometimes write "NONE" instead of leaving it blank.

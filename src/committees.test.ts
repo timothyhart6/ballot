@@ -34,8 +34,21 @@ describe("parseFecCommittee", () => {
     expect(parseFecCommittee({ ...bankpac, affiliated_committee_name: null }, "c").organization).toBeNull();
   });
 
-  test("gives a leadership PAC its sponsor's name", () => {
-    expect(parseFecCommittee(bridgePac, "c").leadershipPacOf).toBe("CLYBURN, JAMES E");
+  test("gives a leadership PAC its sponsor's name, and no organization", () => {
+    expect(parseFecCommittee(bridgePac, "c")).toMatchObject({ leadershipPacOf: "CLYBURN, JAMES E", organization: null });
+  });
+
+  test("falls back to the surname in the organization field when the sponsor has no name", () => {
+    // Sherrod Brown's leadership PAC, as the FEC lists it.
+    const americaWorks = {
+      committee_id: "C00331694",
+      name: "AMERICA WORKS FEDERAL PAC",
+      affiliated_committee_name: "BROWN",
+      designation: "D",
+      sponsor_candidate_list: [{ sponsor_candidate_id: null, sponsor_candidate_name: null }],
+    };
+
+    expect(parseFecCommittee(americaWorks, "c")).toMatchObject({ leadershipPacOf: "BROWN", organization: null });
   });
 
   test("ignores a sponsor listed on a committee that isn't a leadership PAC", () => {
@@ -46,7 +59,7 @@ describe("parseFecCommittee", () => {
     expect(() => parseFecCommittee({ ...bankpac, name: null }, "committees[3]")).toThrow(
       "committees[3].name should be text",
     );
-    expect(() => parseFecCommittee({ ...bankpac, sponsor_candidate_list: null }, "committees[3]")).toThrow(
+    expect(() => parseFecCommittee({ ...bridgePac, sponsor_candidate_list: null }, "committees[3]")).toThrow(
       "committees[3].sponsor_candidate_list should be a list",
     );
   });

@@ -1,4 +1,6 @@
+import type { CampaignFinance } from "../campaign-finance.js";
 import { type Committee, type CommitteesFile, parseFecCommittee } from "../committees.js";
+import type { OutsideSpending } from "../outside-spending.js";
 import { type FecClient, fecGetAll } from "./fec-client.js";
 
 // How many committee IDs to ask for in one request. The FEC takes a list of IDs; 50 keeps
@@ -30,4 +32,22 @@ export async function fetchCommittees(
     committees: committees.sort((a, b) => a.committeeId.localeCompare(b.committeeId)),
     source: { url: "https://www.fec.gov/data/committees/", retrieved },
   };
+}
+
+// Every committee ID in the fetched lists: committees that gave, committees that transferred
+// money in, and outside spenders on either side. A donation filed without an ID has none.
+export function committeeIdsIn(finance: CampaignFinance[], outsideSpending: OutsideSpending[]): Set<string> {
+  const ids = new Set<string>();
+  for (const entry of finance) {
+    if (entry.status !== "reported") continue;
+    for (const contributor of entry.contributors) {
+      if ((contributor.kind === "committee" || contributor.kind === "transfer") && contributor.committeeId !== null) {
+        ids.add(contributor.committeeId);
+      }
+    }
+  }
+  for (const entry of outsideSpending) {
+    for (const spender of [...entry.support.spenders, ...entry.oppose.spenders]) ids.add(spender.committeeId);
+  }
+  return ids;
 }

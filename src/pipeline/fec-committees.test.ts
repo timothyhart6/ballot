@@ -1,6 +1,8 @@
 import { describe, expect, test } from "vitest";
+import type { CampaignFinance } from "../campaign-finance.js";
+import type { OutsideSpending } from "../outside-spending.js";
 import type { Fetch, FecClient } from "./fec-client.js";
-import { fetchCommittees } from "./fec-committees.js";
+import { committeeIdsIn, fetchCommittees } from "./fec-committees.js";
 
 // A fake FEC that knows every committee: it answers each request with one row per ID asked
 // for, except the IDs in `unknown`.
@@ -71,5 +73,44 @@ describe("fetchCommittees", () => {
     const { client } = fakeFec(["C002"]);
 
     await expect(fetchCommittees(client, ids(3), "2026-12-31")).rejects.toThrow("The FEC returned no committee for C002");
+  });
+});
+
+describe("committeeIdsIn", () => {
+  const source = { url: "https://www.fec.gov/data/", retrieved: "2026-12-31" };
+  const place = { city: "WASHINGTON", state: "DC", amountCents: 100, latestDate: "2026-01-01" };
+  const finance: CampaignFinance[] = [
+    {
+      status: "reported",
+      fecCandidateId: "H1",
+      totals: [],
+      contributors: [
+        { kind: "committee", committeeId: "C-GAVE", name: "A PAC", donations: 1, ...place },
+        { kind: "committee", committeeId: null, name: "NO ID PAC", donations: 1, ...place },
+        { kind: "transfer", committeeId: "C-TRANSFERRED", name: "A FUND", transfers: 1, ...place },
+        { kind: "individual", name: "SMITH, JANE", city: "COLUMBUS", state: "OH", amountCents: 100, date: "2026-01-01" },
+        { kind: "small-donors", amountCents: 100 },
+      ],
+      itemizedThrough: "2026-09-30",
+      contributorsSource: source,
+    },
+    { status: "no-reports", fecCandidateId: "H2", source },
+  ];
+  const spender = { spenderType: "super-pac" as const, amountCents: 100, expenditures: 1, latestDate: "2026-01-01" };
+  const outsideSpending: OutsideSpending[] = [
+    {
+      fecCandidateId: "H1",
+      support: { totalCents: 100, spenders: [{ committeeId: "C-FOR", name: "FOR PAC", ...spender }] },
+      oppose: { totalCents: 200, spenders: [{ committeeId: "C-AGAINST", name: "AGAINST PAC", ...spender }, { committeeId: "C-GAVE", name: "A PAC", ...spender }] },
+      source,
+    },
+  ];
+
+  test("collects every committee that gave, transferred, or spent for or against, each once", () => {
+    expect([...committeeIdsIn(finance, outsideSpending)].sort()).toEqual(["C-AGAINST", "C-FOR", "C-GAVE", "C-TRANSFERRED"]);
+  });
+
+  test("finds nothing when there are no committees", () => {
+    expect(committeeIdsIn([{ status: "no-reports", fecCandidateId: "H2", source }], []).size).toBe(0);
   });
 });
