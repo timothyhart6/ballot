@@ -3,7 +3,7 @@ import type { Contributor } from "./campaign-finance.js";
 import { topWithTies } from "./ranking.js";
 
 function committee(name: string, amountCents: number): Contributor {
-  return { kind: "committee", name, city: "COLUMBUS", state: "OH", amountCents, donations: 1 };
+  return { kind: "committee", committeeId: null, name, city: "COLUMBUS", state: "OH", amountCents, donations: 1, latestDate: "2026-01-01" };
 }
 
 describe("topWithTies", () => {

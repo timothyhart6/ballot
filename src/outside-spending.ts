@@ -1,5 +1,6 @@
 // Outside spending: independent expenditures for or against a candidate, by spenders other
 // than the candidate's own campaign (FEC Schedule E). See CLAUDE.md for what is left out.
+import { later } from "./dates.js";
 import { toCents } from "./money.js";
 import {
   fail,
@@ -54,6 +55,7 @@ export type FecIndependentExpenditure = {
     committee_type: string; // a code, e.g. "O" for a super PAC; see spenderType
   };
   expenditure_amount: number; // dollars
+  expenditure_date: string; // "YYYY-MM-DD"
   support_oppose_indicator: string | null; // "S" supports the candidate, "O" opposes
   election_type: string | null; // e.g. "P2026" (primary) or "G2026" (general)
   is_notice: boolean; // true for a 24/48-hour notice, false for a regular report
@@ -73,6 +75,7 @@ export function parseFecIndependentExpenditure(value: unknown, path: string): Fe
       committee_type: readString(committee, "committee_type", committeePath),
     },
     expenditure_amount: readNumber(object, "expenditure_amount", path),
+    expenditure_date: readString(object, "expenditure_date", path),
     support_oppose_indicator: readStringOrNull(object, "support_oppose_indicator", path),
     election_type: readStringOrNull(object, "election_type", path),
     is_notice: readBoolean(object, "is_notice", path),
@@ -83,10 +86,12 @@ export function parseFecIndependentExpenditure(value: unknown, path: string): Fe
 
 // One spender's independent expenditures on one side (for, or against), combined.
 export type OutsideSpender = {
+  committeeId: string; // the FEC's ID for the spender
   name: string;
   spenderType: SpenderType;
   amountCents: number;
   expenditures: number;
+  latestDate: string; // the most recent of its expenditures
 };
 
 // Everything spent on one side, with every spender, largest first.
@@ -118,12 +123,15 @@ export function summarizeOutsideSpending(rows: FecIndependentExpenditure[]): {
     if (existing) {
       existing.amountCents += amountCents;
       existing.expenditures += 1;
+      existing.latestDate = later(existing.latestDate, row.expenditure_date);
     } else {
       spenders.set(row.committee_id, {
+        committeeId: row.committee_id,
         name: row.committee.name,
         spenderType: spenderType(row.committee.committee_type),
         amountCents,
         expenditures: 1,
+        latestDate: row.expenditure_date,
       });
     }
   }
@@ -160,10 +168,12 @@ function parseSpender(value: unknown, path: string): OutsideSpender {
   const type = readString(object, "spenderType", path);
   if (!isSpenderType(type)) fail(`${path}.spenderType`, `one of ${[...SPENDER_TYPE_NAMES].join(", ")}`);
   return {
+    committeeId: readString(object, "committeeId", path),
     name: readString(object, "name", path),
     spenderType: type,
     amountCents: readWholeNumber(object, "amountCents", path),
     expenditures: readWholeNumber(object, "expenditures", path),
+    latestDate: readString(object, "latestDate", path),
   };
 }
 

@@ -14,7 +14,12 @@ describe("parseOutsideSpending", () => {
     fecCandidateId: "H2OH03125",
     support: {
       totalCents: 1000,
-      spenders: [{ name: "SIERRA CLUB INDEPENDENT ACTION", spenderType: "super-pac", amountCents: 1000, expenditures: 1 }],
+      spenders: [
+        {
+          committeeId: "C00483693", name: "SIERRA CLUB INDEPENDENT ACTION", spenderType: "super-pac",
+          amountCents: 1000, expenditures: 1, latestDate: "2026-04-07",
+        },
+      ],
     },
     oppose: { totalCents: 0, spenders: [] },
     source: {
@@ -39,6 +44,13 @@ describe("parseOutsideSpending", () => {
     expect(() => parseOutsideSpending(bad, "[0]")).toThrow(
       "[0].support.spenders[0].spenderType should be one of super-pac, single-candidate, hybrid-pac, pac, party, independent-expenditor",
     );
+  });
+
+  test("rejects a spender without the date of its latest expenditure", () => {
+    const noDate = { committeeId: "C1", name: "SOME PAC", spenderType: "pac", amountCents: 1000, expenditures: 1 };
+    const bad = asJson({ ...beatty, support: { totalCents: 1000, spenders: [noDate] } });
+
+    expect(() => parseOutsideSpending(bad, "[0]")).toThrow("[0].support.spenders[0].latestDate should be text");
   });
 
   test("rejects a missing side, naming it", () => {
@@ -67,6 +79,7 @@ function expenditure(overrides: Partial<FecIndependentExpenditure>): FecIndepend
     committee_id: "C00483693",
     committee: { name: "SIERRA CLUB INDEPENDENT ACTION", committee_type: "O" },
     expenditure_amount: 10,
+    expenditure_date: "2026-04-07",
     support_oppose_indicator: "S",
     election_type: "G2026",
     is_notice: false,
@@ -91,13 +104,25 @@ describe("summarizeOutsideSpending", () => {
 
   test("combines a spender's expenditures by committee ID, counting them, with its type", () => {
     const { support } = summarizeOutsideSpending([
-      expenditure({ expenditure_amount: 10 }),
-      expenditure({ expenditure_amount: 15.5 }),
+      expenditure({ expenditure_amount: 10, expenditure_date: "2026-04-07" }),
+      expenditure({ expenditure_amount: 15.5, expenditure_date: "2026-09-20" }),
     ]);
 
     expect(support.spenders).toEqual([
-      { name: "SIERRA CLUB INDEPENDENT ACTION", spenderType: "super-pac", amountCents: 2550, expenditures: 2 },
+      {
+        committeeId: "C00483693", name: "SIERRA CLUB INDEPENDENT ACTION", spenderType: "super-pac",
+        amountCents: 2550, expenditures: 2, latestDate: "2026-09-20",
+      },
     ]);
+  });
+
+  test("keeps the date of a spender's latest expenditure, whatever order they come in", () => {
+    const { support } = summarizeOutsideSpending([
+      expenditure({ expenditure_date: "2026-10-01" }),
+      expenditure({ expenditure_date: "2026-02-14" }),
+    ]);
+
+    expect(support.spenders[0]?.latestDate).toBe("2026-10-01");
   });
 
   test("lists a spender on both sides in both", () => {
@@ -168,6 +193,7 @@ describe("parseFecIndependentExpenditure", () => {
     committee_id: "C00483693",
     committee: { committee_id: "C00483693", name: "SIERRA CLUB INDEPENDENT ACTION", committee_type: "O", state: "CA" },
     expenditure_amount: 10,
+    expenditure_date: "2026-04-07",
     support_oppose_indicator: "S",
     election_type: "P2026",
     is_notice: false,
@@ -183,6 +209,7 @@ describe("parseFecIndependentExpenditure", () => {
       committee_id: "C00483693",
       committee: { name: "SIERRA CLUB INDEPENDENT ACTION", committee_type: "O" },
       expenditure_amount: 10,
+      expenditure_date: "2026-04-07",
       support_oppose_indicator: "S",
       election_type: "P2026",
       is_notice: false,

@@ -16,6 +16,7 @@ const row = {
   committee_id: "C00135368",
   committee: { name: "SIERRA CLUB INDEPENDENT ACTION", committee_type: "O" },
   expenditure_amount: 10,
+  expenditure_date: "2026-04-07",
   support_oppose_indicator: "S",
   election_type: "G2026",
   is_notice: false,
@@ -47,11 +48,18 @@ describe("fetchOutsideSpending", () => {
       fecCandidateId: "H2OH03125",
       support: {
         totalCents: 1000,
-        spenders: [{ name: "SIERRA CLUB INDEPENDENT ACTION", spenderType: "super-pac", amountCents: 1000, expenditures: 1 }],
+        spenders: [
+          {
+            committeeId: "C00135368", name: "SIERRA CLUB INDEPENDENT ACTION", spenderType: "super-pac",
+            amountCents: 1000, expenditures: 1, latestDate: "2026-04-07",
+          },
+        ],
       },
       oppose: {
         totalCents: 1000,
-        spenders: [{ name: "SOME PAC", spenderType: "pac", amountCents: 1000, expenditures: 1 }],
+        spenders: [
+          { committeeId: "C2", name: "SOME PAC", spenderType: "pac", amountCents: 1000, expenditures: 1, latestDate: "2026-04-07" },
+        ],
       },
       source: {
         url: "https://www.fec.gov/data/independent-expenditures/?candidate_id=H2OH03125&two_year_transaction_period=2026",

@@ -7,7 +7,7 @@ import { CandidateFinance } from "./CandidateFinance.js";
 const retrieved = "2026-12-18";
 
 function committee(name: string, amountCents: number, donations = 1): Contributor {
-  return { kind: "committee", name, city: "WASHINGTON", state: "DC", amountCents, donations };
+  return { kind: "committee", committeeId: null, name, city: "WASHINGTON", state: "DC", amountCents, donations, latestDate: "2026-01-01" };
 }
 
 const reported: CampaignFinance = {
@@ -96,7 +96,7 @@ describe("CandidateFinance", () => {
 
   test("describes a transfer from another committee, with how many transfers", () => {
     const transfer = (name: string, amountCents: number, transfers: number): Contributor => ({
-      kind: "transfer", name, city: "COLUMBUS", state: "OH", amountCents, transfers,
+      kind: "transfer", committeeId: null, name, city: "COLUMBUS", state: "OH", amountCents, transfers, latestDate: "2026-01-01",
     });
     const finance: CampaignFinance = {
       ...reported,

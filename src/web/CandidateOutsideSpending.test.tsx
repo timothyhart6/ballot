@@ -5,7 +5,7 @@ import type { OutsideSpender, OutsideSpending } from "../outside-spending.js";
 import { CandidateOutsideSpending } from "./CandidateOutsideSpending.js";
 
 function superPac(name: string, amountCents: number, expenditures = 1): OutsideSpender {
-  return { name, spenderType: "super-pac", amountCents, expenditures };
+  return { committeeId: `C-${name}`, name, spenderType: "super-pac", amountCents, expenditures, latestDate: "2026-01-01" };
 }
 
 const none = { totalCents: 0, spenders: [] };
@@ -17,7 +17,7 @@ const spending: OutsideSpending = {
     totalCents: 6500000,
     spenders: [
       superPac("BIG PAC", 2000000, 4),
-      { name: "OHIO PARTY", spenderType: "party", amountCents: 1500000, expenditures: 2 },
+      { committeeId: "C2", name: "OHIO PARTY", spenderType: "party", amountCents: 1500000, expenditures: 2, latestDate: "2026-01-01" },
       superPac("PAC A", 1000000),
       superPac("PAC B", 500000),
       superPac("PAC C", 500000),
@@ -25,7 +25,7 @@ const spending: OutsideSpending = {
       superPac("SMALL PAC", 500),
     ],
   },
-  oppose: { totalCents: 1000, spenders: [{ name: "SOME GROUP", spenderType: "independent-expenditor", amountCents: 1000, expenditures: 1 }] },
+  oppose: { totalCents: 1000, spenders: [{ committeeId: "C3", name: "SOME GROUP", spenderType: "independent-expenditor", amountCents: 1000, expenditures: 1, latestDate: "2026-01-01" }] },
   source,
 };
 
