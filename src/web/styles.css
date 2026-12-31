@@ -30,3 +30,9 @@
 .money-left-out {
   font-style: italic;
 }
+
+/* A donor's name, with the organization behind it on its own smaller line. */
+.donor-detail {
+  display: block;
+  font-size: 0.85em;
+}
