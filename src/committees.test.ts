@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { type CommitteesFile, parseCommitteesFile, parseFecCommittee, shortName } from "./committees.js";
+import { type CommitteesFile, committeesById, parseCommitteesFile, parseFecCommittee, shortName } from "./committees.js";
 
 // Rows shaped like the FEC's /committees/ results (unused fields left out).
 const bankpac = {
@@ -79,6 +79,18 @@ describe("parseCommitteesFile", () => {
     expect(() => parseCommitteesFile([])).toThrow("committees.json should be an object");
     const bad = { ...file, committees: [{ ...file.committees[0], organization: 5 }] };
     expect(() => parseCommitteesFile(bad)).toThrow("committees.json.committees[0].organization should be text or null");
+  });
+});
+
+describe("committeesById", () => {
+  test("finds each committee by its ID", () => {
+    const committees = [parseFecCommittee(bankpac, "a"), parseFecCommittee(bridgePac, "b")];
+
+    const byId = committeesById(committees);
+
+    expect(byId.get("C00399196")?.leadershipPacOf).toBe("CLYBURN, JAMES E");
+    expect(byId.get("C00004275")?.name).toBe("AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)");
+    expect(byId.size).toBe(2);
   });
 });
 

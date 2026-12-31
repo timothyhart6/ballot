@@ -65,3 +65,9 @@
 .card-sources p {
   margin: 0.25rem 0;
 }
+
+/* A race's candidates: one card each, without list bullets. */
+.cards {
+  list-style: none;
+  padding: 0;
+}

@@ -11,6 +11,11 @@ export type Committee = {
   leadershipPacOf: string | null; // a leadership PAC's sponsor, as the FEC writes it ("CLYBURN, JAMES E")
 };
 
+// Committees by committee ID, for looking up the ones a list mentions.
+export function committeesById(committees: Committee[]): ReadonlyMap<string, Committee> {
+  return new Map(committees.map((committee) => [committee.committeeId, committee]));
+}
+
 const LEADERSHIP_PAC = "D"; // the FEC's designation code for a leadership PAC
 
 // One committee from the FEC's /committees/ endpoint, checked and put in our shape.
