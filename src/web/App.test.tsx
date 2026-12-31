@@ -1,10 +1,12 @@
 // @vitest-environment jsdom
-import { render, screen } from "@testing-library/react";
 import { describe, expect, test } from "vitest";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { attachFinance, attachIds, attachOutsideSpending, buildBallot, type Ballot } from "../ballot.js";
 import { parseCampaignFinanceFile } from "../campaign-finance.js";
+import { committeesById, parseCommitteesFile } from "../committees.js";
 import { idsByName } from "../data/candidate-ids.js";
 import financeJson from "../data/fetched/campaign-finance.json" with { type: "json" };
+import committeesJson from "../data/fetched/committees.json" with { type: "json" };
 import outsideSpendingJson from "../data/fetched/outside-spending.json" with { type: "json" };
 import { candidates, issues } from "../data/oh/franklin/2026-11-03.js";
 import { parseOutsideSpendingFile } from "../outside-spending.js";
@@ -12,16 +14,21 @@ import { App } from "./App.js";
 
 const realBallot = buildBallot(candidates, issues);
 const emptyBallot: Ballot = { races: [], issues: [] };
+const committees = parseCommitteesFile(committeesJson);
+
+function renderApp(ballot: Ballot) {
+  return render(<App ballot={ballot} committees={committeesById(committees.committees)} committeesSource={committees.source} />);
+}
 
 describe("App", () => {
   test("renders the page heading", () => {
-    render(<App ballot={realBallot} />);
+    renderApp(realBallot);
 
     expect(screen.getByRole("heading", { name: "Ballot" })).toBeInTheDocument();
   });
 
   test("shows the 3rd District race from the ballot data, including Joyce Beatty", () => {
-    render(<App ballot={realBallot} />);
+    renderApp(realBallot);
 
     expect(
       screen.getByRole("heading", { name: "Representative to Congress (3rd District)" }),
@@ -29,29 +36,29 @@ describe("App", () => {
     expect(screen.getByText("Joyce Beatty")).toBeInTheDocument();
   });
 
-  test("shows the fetched campaign finance for both candidates in the race", () => {
+  test("shows a card for each candidate in the race, from the fetched data", () => {
     const finance = parseCampaignFinanceFile(financeJson);
-    const ballotWithData = buildBallot(attachFinance(attachIds(candidates, idsByName), finance), issues);
-
-    render(<App ballot={ballotWithData} />);
-
-    expect(screen.getAllByRole("heading", { name: "Campaign finance" })).toHaveLength(2);
-    expect(screen.getByRole("row", { name: /Post-general report/ })).toBeInTheDocument();
-    expect(screen.getByText("No campaign finance reports.")).toBeInTheDocument();
-  });
-
-  test("shows the fetched outside spending for both candidates in the race", () => {
     const spending = parseOutsideSpendingFile(outsideSpendingJson);
-    const ballotWithData = buildBallot(attachOutsideSpending(attachIds(candidates, idsByName), spending), issues);
+    const withData = attachOutsideSpending(attachFinance(attachIds(candidates, idsByName), finance), spending);
 
-    render(<App ballot={ballotWithData} />);
+    renderApp(buildBallot(withData, issues));
 
-    expect(screen.getAllByRole("heading", { name: "Outside spending" })).toHaveLength(2);
-    expect(screen.getByText(/SIERRA CLUB INDEPENDENT ACTION \(super PAC\)/)).toBeInTheDocument();
+    const [beatty, dulaney] = screen.getAllByRole("article");
+    if (!beatty || !dulaney) throw new Error("expected a card for each candidate");
+
+    // Beatty: the total raised, opening to her donors, with BANKPAC named by its short name.
+    const raised = within(beatty).getByText("Raised");
+    expect(raised.closest("summary")).toHaveTextContent("Raised $1,639,373.70");
+    fireEvent.click(raised);
+    expect(within(beatty).getByText("BANKPAC")).toBeVisible();
+    expect(within(beatty).getByText("SIERRA CLUB INDEPENDENT ACTION", { exact: false }).closest("details")).not.toBeNull();
+
+    // Dulaney: one line.
+    expect(within(dulaney).getByText("No campaign finance reports or outside spending reported.")).toBeInTheDocument();
   });
 
   test("says so when the race isn't on the ballot", () => {
-    render(<App ballot={emptyBallot} />);
+    renderApp(emptyBallot);
 
     expect(screen.getByText("This race isn't on the ballot.")).toBeInTheDocument();
     expect(screen.queryByRole("list")).not.toBeInTheDocument();

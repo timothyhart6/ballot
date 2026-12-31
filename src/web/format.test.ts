@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { formatDate, formatDollars } from "./format.js";
+import { formatDate, formatDollars, formatPersonName } from "./format.js";
 
 describe("formatDollars", () => {
   test("shows cents as dollars with separators", () => {
@@ -19,5 +19,19 @@ describe("formatDate", () => {
   test("shows the same day whatever the visitor's time zone", () => {
     // January 1 is where a time zone slip would be most visible: it would show the previous year.
     expect(formatDate("2025-01-01")).toBe("Jan 1, 2025");
+  });
+});
+
+describe("formatPersonName", () => {
+  test("turns the FEC's LAST, FIRST MIDDLE into First Middle Last", () => {
+    expect(formatPersonName("CLYBURN, JAMES E")).toBe("James E Clyburn");
+  });
+
+  test("recases a surname given alone", () => {
+    expect(formatPersonName("BROWN")).toBe("Brown");
+  });
+
+  test("capitalizes after a hyphen or apostrophe", () => {
+    expect(formatPersonName("O'NEIL-SMITH, MARY")).toBe("Mary O'Neil-Smith");
   });
 });

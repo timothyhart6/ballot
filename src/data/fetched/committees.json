@@ -1,0 +1,1526 @@
+{
+  "committees": [
+    {
+      "committeeId": "C00000729",
+      "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "organization": "INDIANA DENTAL PAC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00000901",
+      "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+      "organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00001016",
+      "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+      "organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00001198",
+      "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
+      "organization": "AMERICAN HOTEL & LODGING ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00002089",
+      "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+      "organization": "COMMUNICATIONS WORKERS OF AMERICA",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00002469",
+      "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+      "organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00002972",
+      "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+      "organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00004036",
+      "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+      "organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00004275",
+      "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+      "organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00004325",
+      "name": "SEAFARERS POLITICAL ACTIVITY DONATION - SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
+      "organization": "SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00004812",
+      "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+      "organization": "MORTGAGE BANKERS ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00005157",
+      "name": "INTERNATIONAL BROTHERHOOD OF BOILERMAKERS CAMPAIGN ASSISTANCE FUND",
+      "organization": "INTERNATIONAL BROTHERHOOD OF BOILERMAKERS, IRON SHIP BUILDERS, BLACKSMITH, FORGERS & HELPE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00005249",
+      "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+      "organization": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00007542",
+      "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+      "organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00007880",
+      "name": "AMERICA'S CREDIT UNIONS PAC",
+      "organization": "AMERICA'S CREDIT UNIONS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00007922",
+      "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+      "organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00008268",
+      "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
+      "organization": "TRANSPORT WORKERS UNION OF AMERICA",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00008474",
+      "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
+      "organization": "CITIGROUP INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00009985",
+      "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+      "organization": "NATIONAL ASSOCIATION OF BROADCASTERS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00010868",
+      "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+      "organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00010983",
+      "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
+      "organization": "JOHNSON & JOHNSON",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00011114",
+      "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+      "organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00012245",
+      "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+      "organization": "UBS AMERICAS INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00012328",
+      "name": "FLORIDA SUGAR CANE LEAGUE PAC",
+      "organization": "FLORIDA SUGAR CANE LEAGUE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00012914",
+      "name": "AMERICAN LAND TITLE ASSOCIATION TITLE INDUSTRY PAC (TIPAC)",
+      "organization": "AMERICAN LAND TITLE ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00013342",
+      "name": "UNITED MINE WORKERS OF AMERICA - COAL MINERS POLITICAL ACTION COMMITTEE",
+      "organization": "UNITED MINE WORKERS OF AMERICA - COAL MINERS POLITICAL ACTION COMMITTEE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00022343",
+      "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+      "organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00023580",
+      "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+      "organization": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00024521",
+      "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+      "organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00024968",
+      "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "organization": "AMERICAN OPTOMETRIC ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00027342",
+      "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+      "organization": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00027359",
+      "name": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS (IPAL)",
+      "organization": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00029447",
+      "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
+      "organization": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+      "organization": "NATIONAL ASSOCIATION OF REALTORS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00032698",
+      "name": "INDEPENDENT COMMUNITY BANKERS OF AMERICA POLITICAL ACTION COMMITTEE (ICBA PAC)",
+      "organization": "INDEPENDENT COMMUNITY BANKERS OF AMERICA",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00034157",
+      "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+      "organization": "AFLAC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00034595",
+      "name": "WELLS FARGO AND COMPANY EMPLOYEE PAC (AKA WELLS FARGO EMPLOYEE PAC)",
+      "organization": "WELLS FARGO AND COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00035519",
+      "name": "BIPARTISAN VOLUNTARY PUBLIC AFFAIRS COMMITTEE OF THE PNC FINANCIAL SERVICES GROUP, INC. (PNC PAC)",
+      "organization": "FEDERAL BIPARTISAN VOLUNTARY PUBLIC AFFAIRS COMMITTEE OF THE PNC FINANCIAL SERVICES GROUP, INC. (PNC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00039578",
+      "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+      "organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00040253",
+      "name": "ALLSTATE INSURANCE COMPANY PAC",
+      "organization": "ALLSTATE INSURANCE CO.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00040279",
+      "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
+      "organization": "ABBOTT LABORATORIES",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00040394",
+      "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+      "organization": "THE WILLIAMS COMPANIES, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00040535",
+      "name": "AMERICAN EXPRESS COMPANY POLITICAL ACTION COMMITTEE (AXPPAC)",
+      "organization": "AMERICAN EXPRESS COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00040923",
+      "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A",
+      "organization": "METLIFE INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00040998",
+      "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00051979",
+      "name": "NISOURCE INC. PAC",
+      "organization": "NISOURCE INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00064766",
+      "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
+      "organization": "UNITED PARCEL SERVICE INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00065870",
+      "name": "POLITICAL EDUCATION PATTERNS POLITICAL ARM INTL UNION OPERATING ENG LOCAL 18",
+      "organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 18",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00066472",
+      "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACTION COMMITTEE (INSURING AMERICA PAC)",
+      "organization": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00067504",
+      "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION FUND A",
+      "organization": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00068692",
+      "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
+      "organization": "FEDEX CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00072751",
+      "name": "STATE STREET BANK AND TRUST COMPANY VOLUNTARY POLITICAL ACTION COMMITTEE",
+      "organization": "STATE STREET BANK AND TRUST COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00073155",
+      "name": "KEYCORP ADVOCATES FUND",
+      "organization": "KEYCORP",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00074096",
+      "name": "DOW INC. PAC (DOWPAC)",
+      "organization": "DOW INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00076133",
+      "name": "DELTA  AIR LINES INC POLITICAL ACTION COMMITTEE",
+      "organization": "DELTA AIR LINES, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00076174",
+      "name": "NATIONWIDE MUTUAL INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+      "organization": "NATIONWIDE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00076810",
+      "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
+      "organization": "GENERAL MOTORS COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00077321",
+      "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+      "organization": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00078451",
+      "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+      "organization": "GENERAL DYNAMICS CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00081414",
+      "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+      "organization": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00083535",
+      "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
+      "organization": "DUKE ENERGY CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00085316",
+      "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+      "organization": "THE CIGNA GROUP",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00091561",
+      "name": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION POLITICAL ACTION COM (NARFE-PAC)",
+      "organization": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION (NARFE)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00093054",
+      "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+      "organization": "WALMART INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00094581",
+      "name": "MUTUAL OF OMAHA COMPANIES PAC (IMPAC)",
+      "organization": "MUTUAL OF OMAHA",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00095869",
+      "name": "POWERPAC OF THE EDISON ELECTRIC INSTITUTE",
+      "organization": "EDISON ELECTRIC INSTITUTE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00096156",
+      "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+      "organization": "HONEYWELL INTERNATIONAL INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00096842",
+      "name": "THE AMERICAN ELECTRIC POWER COMMITTEE FOR RESPONSIBLE GOVERNMENT",
+      "organization": "AMERICAN ELECTRIC POWER",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00098061",
+      "name": "TARGET CORPORATION CITIZENS POLITICAL FORUM (TARGETCITIZENS POLITICAL FORUM)",
+      "organization": "TARGET CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00104299",
+      "name": "JPMORGAN CHASE & CO. FEDERAL POLITICAL ACTION COMMITTEE",
+      "organization": "JPMORGAN CHASE & CO.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00105981",
+      "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
+      "organization": "INVESTMENT COMPANY INSTITUTE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00106146",
+      "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
+      "organization": "AMERICAN HOSPITAL ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00107235",
+      "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00107300",
+      "name": "AMERICAN AIRLINES INC. POLITICAL ACTION COMMITTEE (AAPAC)",
+      "organization": "AMERICAN AIRLINES INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00108035",
+      "name": "MCKESSON CORPORATION EMPLOYEES POLITICAL FUND",
+      "organization": "MCKESSON CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00109017",
+      "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+      "organization": "AT&T INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00109926",
+      "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00110338",
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+      "organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00110577",
+      "name": "LINCOLN NATIONAL CORPORATION POLITICAL ACTION COMMITTEE (AKA LINCOLN FINANCIAL FEDERAL POLITICAL ACTION COMMITTEE, FEDERAL LFGPAC)",
+      "organization": "LINCOLN NATIONAL CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00113241",
+      "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "organization": "NATIONAL APARTMENT ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00118943",
+      "name": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+      "organization": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00119008",
+      "name": "WASTE MANAGEMENT EMPLOYEES BETTER GOVERNMENT FUND",
+      "organization": "WASTE MANAGEMENT",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00121319",
+      "name": "THRIVENT FINANCIAL FOR LUTHERANS POLITICAL ACTION COMMITTEE",
+      "organization": "THRIVENT FINANCIAL FOR LUTHERANS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00127779",
+      "name": "PRUDENTIAL FINANCIAL INC. FEDERAL POLITICAL ACTION COMMITTEE (AKA - PRUDENTIAL FEDERAL PAC)",
+      "organization": "PRUDENTIAL FINANCIAL, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00128918",
+      "name": "PRINCIPAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+      "organization": "PRINCIPAL LIFE INSURANCE COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00130773",
+      "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+      "organization": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00137265",
+      "name": "JOHN HANCOCK LIFE INSURANCE COMPANY (USA) FEDERAL POLITICAL ACTION COMMITTEE",
+      "organization": "JOHN HANCOCK LIFE INSURANCE COMPANY (USA)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00139519",
+      "name": "MOTION PICTURE ASSOCIATION INC POLITICAL ACTION COMMITTEE (MPAAMERICA PAC)",
+      "organization": "MOTION PICTURE ASSOCIATION, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00141218",
+      "name": "EXELON CORPORATION POLITICAL ACTION COMMITTEE",
+      "organization": "EXELON CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00144766",
+      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "organization": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00147066",
+      "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
+      "organization": "AMERICAN COUNCIL OF LIFE INSURERS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00147512",
+      "name": "CONGRESSIONAL BLACK CAUCUS PAC",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00157545",
+      "name": "AMERICAN FEDERATION OF TEACHERS STAFF UNION COMMITTEE ON POLITICAL EDUCATION",
+      "organization": "AMERICAN FEDERATION OF TEACHERS STAFF UNION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00158881",
+      "name": "NEW YORK LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+      "organization": "NEW YORK LIFE INSURANCE COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00160770",
+      "name": "WALGREEN CO PAC (WALGREENSPAC)",
+      "organization": "WALGREEN CO",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00161265",
+      "name": "OHIO FARM BUREAU FEDERATION INC-AGRICULTURE FOR GOOD GOVERNMENT PAC (OFBF-AGGPAC)",
+      "organization": "OHIO FARM BUREAU FEDERATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00161414",
+      "name": "PROTECTIVE LIFE CORPORATION FEDERAL POLITICAL ACTION COMMITTEE ('PROTECTIVEPAC')",
+      "organization": "PROTECTIVE LIFE CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00161901",
+      "name": "EQUITABLE HOLDINGS, INC. POLITICAL ACTION COMMITTEE (EQUITABLE PAC)",
+      "organization": "EQUITABLE HOLDING, INC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00164145",
+      "name": "UNITED SERVICES AUTOMOBILE ASSOCIATION EMPLOYEE PAC - USAA EMPLOYEE PAC",
+      "organization": "UNITED SERVICES AUTOMOBILE ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00164939",
+      "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
+      "organization": "MINN-DAK FARMERS COOPERATIVE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00165522",
+      "name": "BRICKER GRAYDON WYATT LLP FEDERAL POLITICAL ACTION COMMITTEE",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00165589",
+      "name": "HUNTINGTON BANCSHARES INC. POLITICAL ACTION COMMITTEE  (HBI-PAC)",
+      "organization": "HUNTINGTON BANCSHARES INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00167759",
+      "name": "SKYDANCE CORPORATION POLITICAL ACTION COMMITTEE (SKYCORP PAC)",
+      "organization": "SKYDANCE CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00170258",
+      "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
+      "organization": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00171843",
+      "name": "LIBERTY MUTUAL INSURANCE COMPANY - PAC",
+      "organization": "LIBERTY MUTUAL INSURANCE COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00173153",
+      "name": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS SEPARATE SEGREGATED FUND (CRNA-PAC)",
+      "organization": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00177436",
+      "name": "UNUM GROUP POLITICAL ACTION COMMITTEE (UNUMPAC)",
+      "organization": "UNUM GROUP",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00186288",
+      "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
+      "organization": "VERIZON COMMUNICATIONS INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00188177",
+      "name": "H&R BLOCK INC. POLITICAL ACTION COMMITTEE (BLOCKPAC)",
+      "organization": "H&R BLOCK INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00194746",
+      "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
+      "organization": "BLUE CROSS BLUE SHIELD ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00197095",
+      "name": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE (NMPAC)",
+      "organization": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00197228",
+      "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+      "organization": "ELEVANCE HEALTH, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00197749",
+      "name": "TWDC ENTERPRISES 18 CORP. EMPLOYEES PAC AKA 'THE WALT DISNEY COMPANY EMPLOYEES PAC' OR 'DISNEY PAC'",
+      "organization": "TWDC ENTERPRISES 18 CORP.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00198606",
+      "name": "COVISTA INC. POLITICAL ACTION COMMITTEE (COVISTA PAC)",
+      "organization": "COVISTA INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00199257",
+      "name": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)",
+      "organization": "GENENTECH INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00204453",
+      "name": "KING & SPALDING NONPARTISAN COMMITTEE FOR GOOD GOVERNMENT",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00210617",
+      "name": "OHIOHEALTH STAR CORPORATION POLITICAL ACTION COMMITTEE DBA OHIOHEALTH PAC",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00211318",
+      "name": "DELOITTE POLITICAL ACTION COMMITTEE",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00213173",
+      "name": "K&L GATES LLP POLITICAL ACTION COMMITTEE (DC)",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00216895",
+      "name": "ARNOLD & PORTER KAYE SCHOLER LLP (APKS) PARTNERS POLITICAL ACTION COMMITTEE",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00217638",
+      "name": "INTERNATIONAL COUNCIL OF SHOPPING CENTERS INC POLITICAL ACTION COMMITTEE (ICSC PAC)",
+      "organization": "INTERNATIONAL COUNCIL OF SHOPPING CENTERS INC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00225342",
+      "name": "MCGUIREWOODS FEDERAL PAC",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00227744",
+      "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00233304",
+      "name": "COMMERCIAL REAL ESTATE DEVELOPMENT PAC (CREDA PAC)",
+      "organization": "COMMERCIAL REAL ESTATE DEVELOPMENT ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00235036",
+      "name": "ZURICH HOLDING COMPANY OF AMERICA, INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
+      "organization": "ZURICH HOLDING COMPANY OF AMERICA, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00235762",
+      "name": "NATIONAL AUTOMATIC MERCHANDISING ASSOCIATION POLITICAL ACTION COMMITTEE (NAMA-PAC)",
+      "organization": "NATIONAL AUTOMATIC MERCHANDISING ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00238725",
+      "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+      "organization": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00247569",
+      "name": "HEALTHCARE DISTRIBUTION ALLIANCE POLITICAL ACTION COMMITTEE",
+      "organization": "HEALTHCARE DISTRIBUTION ALLIANCE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00248716",
+      "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+      "organization": "COMCAST CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00251876",
+      "name": "AMGEN INC. POLITICAL ACTION COMMITTEE",
+      "organization": "AMGEN INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00253369",
+      "name": "INVESCO HOLDING COMPANY (US), INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
+      "organization": "INVESCO HOLDING COMPANY (US), INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00254656",
+      "name": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
+      "organization": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00255877",
+      "name": "THE OPTIONS CLEARING CORPORATION PAC",
+      "organization": "THE OPTIONS CLEARING CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00257329",
+      "name": "THE PROCTER & GAMBLE COMPANY GOOD GOVERNMENT FUND",
+      "organization": "THE PROCTER & GAMBLE COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00267849",
+      "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "organization": "ALLIED PILOTS ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00274431",
+      "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
+      "organization": "UNITEDHEALTH GROUP INCORPORATED",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00278895",
+      "name": "NELSON MULLINS RILEY & SCARBOROUGH, LLP FEDERAL POLITICAL COMMITTEE",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00282038",
+      "name": "SONY PICTURES ENTERTAINMENT, INC. PAC",
+      "organization": "SONY PICTURES ENTERTAINMENT, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00284885",
+      "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+      "organization": "THE HOME DEPOT INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00290502",
+      "name": "FIFTH THIRD BANCORP POLITICAL ACTION COMMITTEE",
+      "organization": "MB FINANCIAL INC POLITICAL ACTION COMMITTEE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00302232",
+      "name": "COMMUNITY BANKERS ASSOCIATION OF OHIO FEDERAL PAC (CBAO FED PAC)",
+      "organization": "INDEPENDENT COMMUNITY BANKERS OF AMERICA POLITICAL ACTION COMMITTEE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00302695",
+      "name": "GRANGE MUTUAL HOLDING CO. POLITICAL ACTION COMMITTEE",
+      "organization": "GRANGE MUTUAL HOLDING CO.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00303024",
+      "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+      "organization": "LOCKHEED MARTIN CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00303339",
+      "name": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC. POLITICAL ACTION COMMITTEE",
+      "organization": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00312777",
+      "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
+      "organization": "COZEN O'CONNOR",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00320002",
+      "name": "USBANCORP INC POLITICAL ACTION COMMITTEE",
+      "organization": "USBANCORP INC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00325332",
+      "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
+      "organization": "AMERICAN SENIORS HOUSING ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00326595",
+      "name": "CAPITAL ONE FINANCIAL CORP. ASSOC. POLITICAL FUND",
+      "organization": "CAPITAL ONE FINANCIAL CORP.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00327072",
+      "name": "SANTANDER HOLDINGS USA INC. PAC (SANTANDER US PAC)",
+      "organization": "SANTANDER HOLDINGS USA INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00331694",
+      "name": "AMERICA WORKS FEDERAL PAC",
+      "organization": null,
+      "leadershipPacOf": "BROWN"
+    },
+    {
+      "committeeId": "C00332833",
+      "name": "CARDINAL HEALTH INC. PAC",
+      "organization": "CARDINAL HEALTH INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00333104",
+      "name": "THE AMERICAN SOCIETY OF PENSION PROFESSIONALS AND ACTUARIES POLITICAL ACTION COMMITTEE (ASPPA-NAPA PAC) A/K/A AMERICAN RETIREMENT ASSOCIATION POLITICAL ACTION COMMITTEE (ARA PAC)",
+      "organization": "AMERICAN SOCIETY OF PENSION PROFESSIONALS AND ACTUARIES",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00334193",
+      "name": "FIRST CITIZENS BANCSHARES INC POLITICAL ACTION COMMITTEE (FIRST CITIZENS BANCSHARES PAC)",
+      "organization": "FIRST CITIZENS BANCSHARES INC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00337626",
+      "name": "MORGAN STANLEY POLITICAL ACTION COMMITTEE",
+      "organization": "MORGAN STANLEY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00343707",
+      "name": "MAXIMUS INC. POLITICAL ACTION COMMITTEE (MAXPAC)",
+      "organization": "MAXIMUS INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00350744",
+      "name": "THE GOLDMAN SACHS GROUP, INC. POLITICAL ACTION COMMITTEE",
+      "organization": "THE GOLDMAN SACHS GROUP INC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00354290",
+      "name": "AMERICAN FAMILY MUTUAL INSURANCE COMPANY, S.I. FEDERAL PAC (AMFAM PAC)",
+      "organization": "AMERICAN FAMILY MUTUAL INSURANCE COMPANY, S.I.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00354639",
+      "name": "FRANKLIN COUNTY DEMOCRATIC PARTY",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00359588",
+      "name": "BGR PAC",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00360354",
+      "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
+      "organization": "AMAZON.COM SERVICES LLC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00360362",
+      "name": "SCHWAN'S COMPANY POLITICAL ACTION COMMITTEE",
+      "organization": "SCHWAN'S COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00360669",
+      "name": "SOUTHWEST AIRLINES PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE (SWAPA PAC)",
+      "organization": "SOUTHWEST AIRLINES PILOTS ASSOCIATION (SWAPA PAC)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00361758",
+      "name": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
+      "organization": "T-MOBILE US, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00363879",
+      "name": "ENTERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (ENPAC)",
+      "organization": "ENTERGY CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00364778",
+      "name": "BANK OF AMERICA CORPORATION FEDERAL PAC",
+      "organization": "BANK OF AMERICA CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00365122",
+      "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
+      "organization": "VISA INC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00366013",
+      "name": "NASDAQ, INC. PAC (NASDAQ PAC)",
+      "organization": "NASDAQ, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00369090",
+      "name": "THE WENDYS COMPANY POLITICAL ACTION COMMITTEE",
+      "organization": "THE WENDYS COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00369751",
+      "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
+      "organization": "DELL TECHNOLOGIES, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00376376",
+      "name": "THE TRAVELERS COMPANIES, INC. POLITICAL ACTION COMMITTEE (T-PAC)",
+      "organization": "THE TRAVELERS COMPANIES INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00376863",
+      "name": "WESTFIELD FEDERAL EMPLOYEE POLITICAL ACTION COMMITTEE OF OHIO FARMERS INSURANCE COMPANY",
+      "organization": "OHIO FARMERS INSURANCE COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00379628",
+      "name": "NUCOR CORPORATION POLITICAL ACTION COMMITTEE",
+      "organization": "NUCOR CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00379768",
+      "name": "EXPERIAN NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (EXPERIAN PAC)",
+      "organization": "EXPERIAN NORTH AMERICA INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00380550",
+      "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
+      "organization": "FMR LLC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00384354",
+      "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
+      "organization": "MICHIGAN SUGAR COMPANY GROWERS ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00384818",
+      "name": "CVS HEALTH PAC",
+      "organization": "CVS HEALTH",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00386524",
+      "name": "TRUIST FINANCIAL CORPORATION FEDERAL PAC",
+      "organization": "TRUIST FINANCIAL CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00388777",
+      "name": "SAMMONS ENTERPRISES INC. POLITICAL ACTION COMMITTEE",
+      "organization": "SAMMONS ENTERPRISES, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00388819",
+      "name": "PHARMACY BENEFITS ALLIANCE, INC. POLITICAL ACTION COMMITTEE (PBA PAC)",
+      "organization": "PHARMACY BENEFITS ALLIANCE, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00388827",
+      "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
+      "organization": "ROCKET LIMITED PARTNERSHIP",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00397554",
+      "name": "WORTHINGTON ENTERPRISES PAC",
+      "organization": "WORTHINGTON ENTERPRISES",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00397851",
+      "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
+      "organization": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00399196",
+      "name": "BUILDING RELATIONSHIPS IN DIVERSE GEOGRAPHIC ENVIRONMENTS PAC (BRIDGE PAC)",
+      "organization": null,
+      "leadershipPacOf": "CLYBURN, JAMES E"
+    },
+    {
+      "committeeId": "C00400929",
+      "name": "CENCORA, INC. PAC",
+      "organization": "CENCORA, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00402107",
+      "name": "CUNA MUTUAL HOLDING COMPANY POLITICAL ACTION COMMITTEE/TRUSTAGE PAC",
+      "organization": "CUNA MUTUAL HOLDING COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00406215",
+      "name": "NATIONWIDE MUTUAL INSURANCE COMPANY FINANCIAL & INVESTMENTS POLITICAL ACTION COMMITTEE",
+      "organization": "NATIONWIDE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00409714",
+      "name": "FINANCIAL SERVICES INSTITUTE PAC",
+      "organization": "FINANCIAL SERVICES INSTITUTE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00410068",
+      "name": "FRATERNITY & SORORITY POLITICAL ACTION COMMITTEE",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00410266",
+      "name": "THE VANGUARD GROUP COMMITTEE FOR RESPONSIBLE GOVERNMENT",
+      "organization": "THE VANGUARD GROUP",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00410274",
+      "name": "MASTERCARD INTERNATIONAL INC. EMPLOYEE PAC (MASTERCARD PAC) OR (MASTERCARD EMPLOYEE PAC)",
+      "organization": "MASTERCARD INTERNATIONAL INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00410407",
+      "name": "EDJ HOLDING COMPANY, INC. POLITICAL ACTION COMMITTEE (EDWARD JONES PAC)",
+      "organization": "EDJ HOLDING COMPANY, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00411173",
+      "name": "COMMERCIAL REAL ESTATE FINANCE COUNCIL PAC",
+      "organization": "COMMERCIAL REAL ESTATE FINANCE COUNCIL",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00414474",
+      "name": "AMERIPRISE FINANCIAL INC. POLITICAL ACTION COMMITTEE (AMERIPRISEPAC)",
+      "organization": "AMERIPRISE FINANCIAL INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00418830",
+      "name": "M/I HOMES, INC. POLITICAL ACTION COMMITTEE",
+      "organization": "M/I HOMES, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00426775",
+      "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+      "organization": "CHARTER COMMUNICATIONS INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00428623",
+      "name": "GOOGLE LLC NETPAC",
+      "organization": "GOOGLE LLC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00430256",
+      "name": "MOLINA HEALTHCARE, INC. PAC",
+      "organization": "MOLINA HEALTHCARE INC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00431361",
+      "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
+      "organization": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00432252",
+      "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
+      "organization": "REGIONS FINANCIAL CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00448852",
+      "name": "BARCLAYS GROUP US INC. POLITICAL ACTION COMMITTEE",
+      "organization": "BARCLAYS GROUP US, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00451518",
+      "name": "CROWE PAC",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00452748",
+      "name": "GREATER OPPORTUNITIES FOR LEADERSHIP DEVELOPMENT (GOLD PAC)",
+      "organization": "BISHOP",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00457234",
+      "name": "MARSH & MCLENNAN COMPANIES, INC. POLITICAL ACTION COMMITTEE (MARSH PAC)",
+      "organization": "MARSH & MCLENNAN COMPANIES, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00458935",
+      "name": "AMERICAN FRIENDS OF ISRAEL POLITICAL ACTION COMMITTEE",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00467639",
+      "name": "MFA PAC",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00479246",
+      "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTEE (BLACKROCK PAC)",
+      "organization": "BLACKROCK FUNDS SERVICES GROUP LLC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00479899",
+      "name": "WOOLPERT, INC. PAC",
+      "organization": "WOOLPERT, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00481309",
+      "name": "NETJETS INC. PAC",
+      "organization": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00483693",
+      "name": "SIERRA CLUB INDEPENDENT ACTION",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00486217",
+      "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
+      "organization": "LPL FINANCIAL LLC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00488262",
+      "name": "NETJETS ASSOCIATION OF SHARED AIRCRAFT PILOTS PAC; NJASAP PAC",
+      "organization": "NETJETS ASSOCIATION OF SHARED AIRCRAFT PILOTS (NJASAP)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00492157",
+      "name": "INSPIRE BRANDS INC. POLITICAL ACTION COMMITTEE",
+      "organization": "INSPIRE BRANDS, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00494534",
+      "name": "THE BANK OF NEW YORK MELLON CORPORATION FEDERAL PAC (BNY FEDPAC)",
+      "organization": "THE BANK OF THE NEW YORK MELLON CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00495002",
+      "name": "AMERICAN INVESTMENT COUNCIL POLITICAL ACTION COMMITTEE",
+      "organization": "AMERICAN INVESTMENT COUNCIL",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00497917",
+      "name": "DEPOSITORY TRUST AND CLEARING CORPORATION PAC - DTCC PAC; THE",
+      "organization": "THE DEPOSITORY TRUST AND CLEARING CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00501429",
+      "name": "TD BANK US HOLDING COMPANY POLITICAL ACTION COMMITTEE (TD BANK PAC)",
+      "organization": "TD BANK US HOLDING COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00515148",
+      "name": "NORTHERN TRUST CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (NORTHERN TRUST FEDERAL PAC)",
+      "organization": "NORTHERN TRUST CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00520973",
+      "name": "ICE MILLER PAC",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00521914",
+      "name": "PRIMERICA INC POLITICAL ACTION COMMITTEE (PRIMERICA PAC)",
+      "organization": "PRIMERICA, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00536573",
+      "name": "ABBVIE POLITICAL ACTION COMMITTEE",
+      "organization": "ABBVIE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00541169",
+      "name": "NATIONAL ASSOCIATION OF MANUFACTURERS PAC (NAM-PAC)",
+      "organization": "NATIONAL ASSOCIATION OF MANUFACTURERS",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00542365",
+      "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
+      "organization": "TOYOTA MOTOR NORTH AMERICA, INC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00544817",
+      "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+      "organization": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00548198",
+      "name": "ELECTRONIC TRANSACTIONS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "organization": "ELECTRONIC TRANSACTIONS ASSOCIATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00551812",
+      "name": "BREAD FINANCIAL HOLDINGS, INC. PAC (AKA BREAD FINANCIAL PAC)",
+      "organization": "BREAD FINANCIAL HOLDINGS, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00579540",
+      "name": "ALLY FINANCIAL INC. ADVOCACY POLITICAL ACTION COMMITTEE",
+      "organization": "ALLY FINANCIAL INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00586859",
+      "name": "MORTGAGE GUARANTY INSURANCE CORPORATION POLITICAL ACTION COMMITTEE ('MGIC-PAC')",
+      "organization": "MORTGAGE GUARANTY INSURANCE CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00589119",
+      "name": "SYNCHRONY FINANCIAL EMPLOYEES POLITICAL ACTION COMMITTEE (SYNCPAC)",
+      "organization": "SYNCHRONY FINANCIAL",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00605477",
+      "name": "CLARKE FOR CONGRESS",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00611871",
+      "name": "BMO FINANCIAL CORP GOOD GOVERNANCE FUND: FEDERAL (BMO PAC)",
+      "organization": "BMO FINANCIAL CORP",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00639138",
+      "name": "SAZERAC COMPANY, INC. PAC (SAZERACPAC)",
+      "organization": "SAZERAC COMPANY, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00640243",
+      "name": "LSEG US HOLDCO INC. PAC",
+      "organization": "LSEG US HOLDCO INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00669655",
+      "name": "THE J.M. SMUCKER COMPANY PAC (SMUCKER PAC)",
+      "organization": "THE J.M. SMUCKER COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00672295",
+      "name": "FRIENDS OF LUCY MCBATH",
+      "organization": "KEEP GA06 BLUE",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00691634",
+      "name": "ADVANCED DRAINAGE SYSTEMS, INC. PAC",
+      "organization": "ADVANCED DRAINAGE SYSTEMS, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00710848",
+      "name": "DMFI PAC",
+      "organization": "JEWISH DEMOCRACY PROJECT",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00717686",
+      "name": "FINANCIAL SERVICES FORUM POLITICAL ACTION COMMITTEE",
+      "organization": "FINANCIAL SERVICES FORUM",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00719393",
+      "name": "DISCOVERY COMMUNICATIONS, LLC PAC",
+      "organization": "DISCOVERY COMMUNICATIONS, LLC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00737940",
+      "name": "DICKINSON WRIGHT PLLC PAC",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00763664",
+      "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
+      "organization": "TRACTOR SUPPLY COMPANY",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00786764",
+      "name": "SIDECAR HEALTH INC. POLITICAL ACTION COMMITTEE",
+      "organization": "SIDECAR HEALTH, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00792127",
+      "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
+      "organization": "FAIR ISAAC CORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00817585",
+      "name": "WESTERN ALLIANCE BANCORPORATION POLITICAL ACTION COMMITTEE (WABPAC)",
+      "organization": "WESTERN ALLIANCE BANCORPORATION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00824425",
+      "name": "TAFT STETTINIUS & HOLLISTER LLP POLITICAL ACTION COMMITTEE",
+      "organization": "TAFT STETTINIUS & HOLLISTER LLP",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00830208",
+      "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
+      "organization": "GE HEALTHCARE TECHNOLOGIES INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00850339",
+      "name": "SAREPTA THERAPEUTICS, INC. POLITICAL ACTION COMMITTEE (SAREPTA PAC)",
+      "organization": "SAREPTA THERAPEUTICS, INC.",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00856823",
+      "name": "MILLER FOR AMERICA",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00873281",
+      "name": "ATOMIC CREDIT UNION POLITICAL ACTION COMMITTEE (ACU PAC)",
+      "organization": "ATOMIC CREDIT UNION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00890590",
+      "name": "AXON ENTERPRISE INC POLITICAL ACTION COMMITTEE",
+      "organization": "AXON ENTERPRISE INC",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00894881",
+      "name": "DEMOCRATS WIN FUND",
+      "organization": "DEMOCRATS WIN FUND ACTION",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00902783",
+      "name": "FLIGHTSAFETY INTERNATIONAL INC. PAC",
+      "organization": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00903054",
+      "name": "STEAM FORWARD PAC",
+      "organization": null,
+      "leadershipPacOf": null
+    },
+    {
+      "committeeId": "C00904300",
+      "name": "ROBIN KELLY FOR SENATE",
+      "organization": null,
+      "leadershipPacOf": null
+    }
+  ],
+  "source": {
+    "url": "https://www.fec.gov/data/committees/",
+    "retrieved": "2026-12-31"
+  }
+}

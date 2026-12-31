@@ -78,7 +78,10 @@ describe("fetchCampaignFinance", () => {
         },
       ],
       contributors: [
-        { kind: "committee", name: "SOME PAC", city: "WASHINGTON", state: "DC", amountCents: 100000, donations: 2 },
+        {
+          kind: "committee", committeeId: "C9", name: "SOME PAC", city: "WASHINGTON", state: "DC",
+          amountCents: 100000, donations: 2, latestDate: "2026-09-29",
+        },
         { kind: "small-donors", amountCents: 5000 },
       ],
       itemizedThrough: "2026-09-29",

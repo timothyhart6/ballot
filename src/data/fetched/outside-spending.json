@@ -5,10 +5,12 @@
       "totalCents": 1000,
       "spenders": [
         {
+          "committeeId": "C00483693",
           "name": "SIERRA CLUB INDEPENDENT ACTION",
           "spenderType": "super-pac",
           "amountCents": 1000,
-          "expenditures": 1
+          "expenditures": 1,
+          "latestDate": "2026-04-07"
         }
       ]
     },
@@ -18,7 +20,7 @@
     },
     "source": {
       "url": "https://www.fec.gov/data/independent-expenditures/?candidate_id=H2OH03125&two_year_transaction_period=2026",
-      "retrieved": "2026-12-30"
+      "retrieved": "2026-12-31"
     }
   },
   {
@@ -33,7 +35,7 @@
     },
     "source": {
       "url": "https://www.fec.gov/data/independent-expenditures/?candidate_id=H0OH03137&two_year_transaction_period=2026",
-      "retrieved": "2026-12-30"
+      "retrieved": "2026-12-31"
     }
   }
 ]

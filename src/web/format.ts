@@ -15,3 +15,16 @@ const dates = new Intl.DateTimeFormat("en-US", { year: "numeric", month: "short"
 export function formatDate(isoDate: string): string {
   return dates.format(new Date(`${isoDate}T00:00:00Z`));
 }
+
+// The FEC writes people "LAST, FIRST MIDDLE" in capitals: "CLYBURN, JAMES E" -> "James E Clyburn".
+// A name with no comma is just recased: "BROWN" -> "Brown". Recasing is mechanical, so
+// "MCDONALD" comes out "Mcdonald".
+export function formatPersonName(fecName: string): string {
+  const [last = "", first = ""] = fecName.split(",").map((part) => part.trim());
+  return [first, last].filter((part) => part !== "").map(capitalizeWords).join(" ");
+}
+
+// Each word with a capital first letter, including after a hyphen or apostrophe ("O'Neil").
+function capitalizeWords(text: string): string {
+  return text.toLowerCase().replace(/(^|[\s'-])([a-z])/g, (_match, before: string, letter: string) => before + letter.toUpperCase());
+}

@@ -32,6 +32,16 @@ describe("fecGet", () => {
     expect(urls[0].searchParams.get("api_key")).toBe(KEY);
   });
 
+  test("sends a list as the same parameter repeated, one value each", async () => {
+    const { client, urls } = fakeClient([Response.json({ ok: true })]);
+
+    await fecGet(client, "/committees/", { committee_id: ["C1", "C2", "C3"], per_page: "100" });
+
+    expect(urls[0].searchParams.getAll("committee_id")).toEqual(["C1", "C2", "C3"]);
+    expect(urls[0].searchParams.getAll("per_page")).toEqual(["100"]);
+    expect(urls[0].searchParams.getAll("api_key")).toEqual([KEY]);
+  });
+
   test("throws on an HTTP error, naming the path but never the key", async () => {
     const { client } = fakeClient([new Response("oops", { status: 500 })]);
 

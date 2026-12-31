@@ -1,0 +1,73 @@
+/* The site's only stylesheet. Components add class names; how things look lives here. */
+
+/* A money figure that opens to its top entries. */
+.money summary {
+  cursor: pointer;
+}
+
+.money-total {
+  font-weight: bold;
+}
+
+.money table {
+  border-collapse: collapse;
+}
+
+.money th,
+.money td {
+  padding: 0.25rem 0.75rem 0.25rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+/* Amounts line up on the decimal point. */
+.money .amount {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.money-left-out {
+  font-style: italic;
+}
+
+/* A donor's name, with the organization behind it on its own smaller line. */
+.donor-detail {
+  display: block;
+  font-size: 0.85em;
+}
+
+/* One candidate. */
+.card {
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+  max-width: 40rem;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.money,
+.money-none {
+  margin: 0.5rem 0;
+}
+
+/* Sources, in small print at the bottom of a card. */
+.card-sources {
+  margin-top: 1rem;
+  font-size: 0.8em;
+  color: #555;
+}
+
+.card-sources p {
+  margin: 0.25rem 0;
+}
+
+/* A race's candidates: one card each, without list bullets. */
+.cards {
+  list-style: none;
+  padding: 0;
+}

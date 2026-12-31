@@ -180,8 +180,30 @@ describe("rankContributors", () => {
     );
 
     expect(ranked).toEqual([
-      { kind: "committee", name: "FEDERAL EXPRESS PAC", city: "WASHINGTON", state: "DC", amountCents: 750000, donations: 2 },
+      {
+        kind: "committee", committeeId: "C00000001", name: "FEDERAL EXPRESS PAC", city: "WASHINGTON", state: "DC",
+        amountCents: 750000, donations: 2, latestDate: "2026-05-01",
+      },
     ]);
+  });
+
+  test("keeps the date of a committee's latest donation, whatever order they come in", () => {
+    const ranked = rankContributors(
+      [
+        receipt({ contribution_receipt_date: "2026-03-01" }),
+        receipt({ contribution_receipt_date: "2026-08-15" }),
+        receipt({ contribution_receipt_date: "2025-11-30" }),
+      ],
+      0,
+    );
+
+    expect(ranked[0]).toMatchObject({ kind: "committee", donations: 3, latestDate: "2026-08-15" });
+  });
+
+  test("keeps a committee's missing ID as null", () => {
+    const ranked = rankContributors([receipt({ contributor_id: null })], 0);
+
+    expect(ranked[0]).toMatchObject({ kind: "committee", committeeId: null });
   });
 
   test("combines donations from a committee with no ID by its exact name", () => {
@@ -257,18 +279,27 @@ describe("rankContributors, transfers", () => {
     const ranked = rankContributors([transfer({ contribution_receipt_amount: 450000 })], 0);
 
     expect(ranked).toEqual([
-      { kind: "transfer", name: "OHIO GRASSROOTS VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 45000000, transfers: 1 },
+      {
+        kind: "transfer", committeeId: "C00916296", name: "OHIO GRASSROOTS VICTORY FUND", city: "COLUMBUS", state: "OH",
+        amountCents: 45000000, transfers: 1, latestDate: "2026-05-01",
+      },
     ]);
   });
 
   test("combines a committee's transfers by its committee ID, counting them", () => {
     const ranked = rankContributors(
-      [transfer({ contribution_receipt_amount: 450000 }), transfer({ contribution_receipt_amount: 9067.11 })],
+      [
+        transfer({ contribution_receipt_amount: 450000, contribution_receipt_date: "2026-09-02" }),
+        transfer({ contribution_receipt_amount: 9067.11, contribution_receipt_date: "2026-06-30" }),
+      ],
       0,
     );
 
     expect(ranked).toEqual([
-      { kind: "transfer", name: "OHIO GRASSROOTS VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 45906711, transfers: 2 },
+      {
+        kind: "transfer", committeeId: "C00916296", name: "OHIO GRASSROOTS VICTORY FUND", city: "COLUMBUS", state: "OH",
+        amountCents: 45906711, transfers: 2, latestDate: "2026-09-02",
+      },
     ]);
   });
 
@@ -326,8 +357,8 @@ describe("parseCampaignFinance", () => {
     ],
     contributors: [
       { kind: "small-donors", amountCents: 500 },
-      { kind: "committee", name: "SOME PAC", city: "WASHINGTON", state: "DC", amountCents: 400, donations: 2 },
-      { kind: "transfer", name: "SOME VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 350, transfers: 3 },
+      { kind: "committee", committeeId: "C1", name: "SOME PAC", city: "WASHINGTON", state: "DC", amountCents: 400, donations: 2, latestDate: "2026-06-01" },
+      { kind: "transfer", committeeId: null, name: "SOME VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 350, transfers: 3, latestDate: "2026-07-01" },
       { kind: "individual", name: "SMITH, JANE", city: "COLUMBUS", state: "OH", amountCents: 300, date: "2026-05-01" },
     ],
     itemizedThrough: "2026-09-30",
@@ -382,8 +413,18 @@ describe("parseCampaignFinance", () => {
     );
   });
 
+  test("rejects a committee without the date of its latest donation", () => {
+    const noDate = { kind: "committee", committeeId: "C1", name: "SOME PAC", city: "WASHINGTON", state: "DC", amountCents: 400, donations: 2 };
+    const bad = asJson({ ...reported, contributors: [noDate] });
+
+    expect(() => parseCampaignFinance(bad, "[0]")).toThrow("[0].contributors[0].latestDate should be text");
+  });
+
   test("rejects a transfer without a count of transfers", () => {
-    const transfer = { kind: "transfer", name: "SOME VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 350 };
+    const transfer = {
+      kind: "transfer", committeeId: null, name: "SOME VICTORY FUND", city: "COLUMBUS", state: "OH", amountCents: 350,
+      latestDate: "2026-07-01",
+    };
     const bad = asJson({ ...reported, contributors: [transfer] });
 
     expect(() => parseCampaignFinance(bad, "[0]")).toThrow("[0].contributors[0].transfers should be a whole number");

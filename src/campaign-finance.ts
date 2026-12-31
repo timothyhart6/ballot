@@ -7,6 +7,7 @@ import {
   readStringOrNull,
   readWholeNumber,
 } from "./parse.js";
+import { later } from "./dates.js";
 import { toCents } from "./money.js";
 import { parseSource, type Source } from "./source.js";
 
@@ -27,22 +28,26 @@ export type IndividualDonation = {
 // A PAC, party, or other committee, with all its donations combined.
 export type CommitteeContributor = {
   kind: "committee";
-  name: string;
+  committeeId: string | null; // the FEC's ID for the committee; null if the filing left it out
+  name: string; // as the receiving campaign wrote it
   city: string;
   state: string;
   amountCents: number;
   donations: number;
+  latestDate: string; // the most recent of its donations
 };
 
 // Money moved in from another committee, such as a joint fundraising committee, with all
 // its transfers combined. The amount is net of that committee's costs, as received.
 export type TransferContributor = {
   kind: "transfer";
+  committeeId: string | null;
   name: string;
   city: string;
   state: string;
   amountCents: number;
   transfers: number;
+  latestDate: string; // the most recent of its transfers
 };
 
 // Everyone who gave $200 or less, which the FEC reports only as a total.
@@ -131,31 +136,35 @@ export function rankContributors(receipts: FecReceipt[], smallDonorsCents: numbe
     if (receipt.election_type === null || !ELECTIONS.has(receipt.election_type)) continue;
 
     const amountCents = toCents(receipt.contribution_receipt_amount);
+    const date = receipt.contribution_receipt_date;
+    const committeeId = receipt.contributor_id;
     const name = receipt.contributor_name;
     const city = receipt.contributor_city ?? "";
     const state = receipt.contributor_state ?? "";
 
     if (receipt.line_number === INDIVIDUAL_LINE) {
-      individuals.push({ kind: "individual", name, city, state, amountCents, date: receipt.contribution_receipt_date });
+      individuals.push({ kind: "individual", name, city, state, amountCents, date });
     } else if (COMMITTEE_LINES.has(receipt.line_number)) {
-      const key = receipt.contributor_id ?? name;
+      const key = committeeId ?? name;
       const existing = committees.get(key);
       if (existing) {
         existing.amountCents += amountCents;
         existing.donations += 1;
+        existing.latestDate = later(existing.latestDate, date);
       } else {
-        committees.set(key, { kind: "committee", name, city, state, amountCents, donations: 1 });
+        committees.set(key, { kind: "committee", committeeId, name, city, state, amountCents, donations: 1, latestDate: date });
       }
     } else if (receipt.line_number === TRANSFER_LINE) {
       // The transfer itself, at its net amount. The original donors listed under it are memo
       // entries, already skipped above, so the money is counted once.
-      const key = receipt.contributor_id ?? name;
+      const key = committeeId ?? name;
       const existing = transfers.get(key);
       if (existing) {
         existing.amountCents += amountCents;
         existing.transfers += 1;
+        existing.latestDate = later(existing.latestDate, date);
       } else {
-        transfers.set(key, { kind: "transfer", name, city, state, amountCents, transfers: 1 });
+        transfers.set(key, { kind: "transfer", committeeId, name, city, state, amountCents, transfers: 1, latestDate: date });
       }
     }
     // Any other line (refunds received, interest, ...) is money in, but not a contribution.
@@ -270,20 +279,24 @@ function parseContributor(value: unknown, path: string): Contributor {
     case "committee":
       return {
         kind: "committee",
+        committeeId: readStringOrNull(object, "committeeId", path),
         name: readString(object, "name", path),
         city: readString(object, "city", path),
         state: readString(object, "state", path),
         amountCents: readWholeNumber(object, "amountCents", path),
         donations: readWholeNumber(object, "donations", path),
+        latestDate: readString(object, "latestDate", path),
       };
     case "transfer":
       return {
         kind: "transfer",
+        committeeId: readStringOrNull(object, "committeeId", path),
         name: readString(object, "name", path),
         city: readString(object, "city", path),
         state: readString(object, "state", path),
         amountCents: readWholeNumber(object, "amountCents", path),
         transfers: readWholeNumber(object, "transfers", path),
+        latestDate: readString(object, "latestDate", path),
       };
     case "small-donors":
       return { kind: "small-donors", amountCents: readWholeNumber(object, "amountCents", path) };

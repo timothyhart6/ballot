@@ -12,7 +12,7 @@
         "cashOnHandCents": 273175986,
         "source": {
           "url": "https://docquery.fec.gov/pdf/362/202612019945629362/202612019945629362.pdf",
-          "retrieved": "2026-12-30"
+          "retrieved": "2026-12-31"
         }
       },
       {
@@ -24,7 +24,7 @@
         "cashOnHandCents": 258190460,
         "source": {
           "url": "https://docquery.fec.gov/pdf/203/202612019945630203/202612019945630203.pdf",
-          "retrieved": "2026-12-30"
+          "retrieved": "2026-12-31"
         }
       }
     ],
@@ -35,475 +35,593 @@
       },
       {
         "kind": "committee",
+        "committeeId": "C00004275",
         "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1250000,
-        "donations": 5
+        "donations": 5,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00130773",
         "name": "NMHC PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1250000,
-        "donations": 5
+        "donations": 5,
+        "latestDate": "2026-07-28"
       },
       {
         "kind": "committee",
+        "committeeId": "C00077321",
         "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE (AICPA PAC)",
         "city": "DURHAM",
         "state": "NC",
         "amountCents": 1250000,
-        "donations": 5
+        "donations": 5,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00002469",
         "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 1000000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00030718",
         "name": "REALTORS POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-09-11"
       },
       {
         "kind": "committee",
+        "committeeId": "C00792127",
         "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
         "city": "SAN JOSE",
         "state": "CA",
         "amountCents": 1000000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-09-11"
       },
       {
         "kind": "committee",
+        "committeeId": "C00005249",
         "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS PAC",
         "city": "FALLS CHURCH",
         "state": "VA",
         "amountCents": 1000000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-07-28"
       },
       {
         "kind": "committee",
+        "committeeId": "C00551812",
         "name": "BREAD FINANCIAL HOLDINGS, INC. PAC (AKA BREAD FINANCIAL PAC)",
         "city": "PLANO",
         "state": "TX",
         "amountCents": 1000000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-07-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00065870",
         "name": "POLITICAL EDUCATION PATTERNS POLITICAL ARM INTL UNION OPERATING ENG LOCAL 18",
         "city": "CLEVELAND",
         "state": "OH",
         "amountCents": 1000000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-03-24"
       },
       {
         "kind": "committee",
+        "committeeId": "C00579540",
         "name": "ALLY FINANCIAL INC. ADVOCACY POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-07-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00589119",
         "name": "SYNCHRONY FINANCIAL EMPLOYEES POLITICAL ACTION COMMITTEE (SYNCPAC)",
         "city": "STAMFORD",
         "state": "CT",
         "amountCents": 1000000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00431361",
         "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00107235",
         "name": "PRICEWATERHOUSECOOPERS PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00004036",
         "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-06-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00096842",
         "name": "THE AMERICAN ELECTRIC POWER COMMITTEE FOR RESPONSIBLE GOVERNMENT",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 1000000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-03-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00051979",
         "name": "NISOURCE INC. PAC",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 1000000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-03-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00039578",
         "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-02-20"
       },
       {
         "kind": "committee",
+        "committeeId": "C00007542",
         "name": "SHEET METAL WORKERS' POLITICAL ACTION LEAGUE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-10-06"
       },
       {
         "kind": "committee",
+        "committeeId": "C00432252",
         "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00290502",
         "name": "FIFTH THIRD BANCORP PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-03-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00350744",
         "name": "THE GOLDMAN SACHS GROUP, INC. PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 5
+        "donations": 5,
+        "latestDate": "2026-09-01"
       },
       {
         "kind": "committee",
+        "committeeId": "C00121319",
         "name": "THRIVENT FINANCIAL FOR LUTHERANS - EMPLOYEE POLITICAL ACTION COMMITTEE",
         "city": "APPLETON",
         "state": "WI",
         "amountCents": 1000000,
-        "donations": 5
+        "donations": 5,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00165589",
         "name": "THE HUNTINGTON BANCSHARES INCORPORATED PAC",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 1000000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-03-24"
       },
       {
         "kind": "committee",
+        "committeeId": "C00284885",
         "name": "THE HOME DEPOT INC. PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-05-20"
       },
       {
         "kind": "committee",
+        "committeeId": "C00410266",
         "name": "VANGUARD COMMITTEE FOR RESPONSIBLE GOVERNMENT",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00488262",
         "name": "NETJETS ASSOCIATION OF SHARED AIRCRAFT PILOTS PAC; NJASAP PAC",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 1000000,
-        "donations": 7
+        "donations": 7,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00012245",
         "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-08-10"
       },
       {
         "kind": "committee",
+        "committeeId": "C00326595",
         "name": "CAPITAL ONE FINANCIAL CORP. ASSOC. POLITICAL FUND",
         "city": "MCLEAN",
         "state": "VA",
         "amountCents": 1000000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-08-10"
       },
       {
         "kind": "committee",
+        "committeeId": "C00158881",
         "name": "NEW YORK LIFE INSURANCE POLITICAL ACTION COMMITTEE",
         "city": "NEW YORK",
         "state": "NY",
         "amountCents": 1000000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-06-12"
       },
       {
         "kind": "committee",
+        "committeeId": "C00011114",
         "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES-AFL-CIO",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 1000000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00073155",
         "name": "KEYCORP ADVOCATES FUND",
         "city": "CLEVELAND",
         "state": "OH",
         "amountCents": 950000,
-        "donations": 5
+        "donations": 5,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00040253",
         "name": "ALLSTATE INSURANCE COMPANY",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 900000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00399196",
         "name": "BRIDGE PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 800000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-07-14"
       },
       {
         "kind": "committee",
+        "committeeId": "C00544817",
         "name": "STATE FARM FEDERAL PAC",
         "city": "BLOOMINGTON",
         "state": "IL",
         "amountCents": 800000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00320002",
         "name": "USBANCORP INC POLITICAL ACTION COMMITTEE",
         "city": "MINNEAPOLIS",
         "state": "MN",
         "amountCents": 800000,
-        "donations": 5
+        "donations": 5,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00426775",
         "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
         "city": "STAMFORD",
         "state": "CT",
         "amountCents": 800000,
-        "donations": 5
+        "donations": 5,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00227744",
         "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 750000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-11-25"
       },
       {
         "kind": "committee",
+        "committeeId": "C00093054",
         "name": "WALMART INC. POLITICAL ACTION COMMITTEE FOR RESPONSIBLE GOVERNMENT",
         "city": "BENTONVILLE",
         "state": "AR",
         "amountCents": 750000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2025-07-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00027342",
         "name": "IBEW PAC VOLUNTARY FUND",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 750000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-08-04"
       },
       {
         "kind": "committee",
+        "committeeId": "C00501429",
         "name": "TD BANK",
         "city": "NEW YORK",
         "state": "NY",
         "amountCents": 750000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00332833",
         "name": "CARDINAL HEALTH INC. PAC",
         "city": "DUBLIN",
         "state": "OH",
         "amountCents": 750000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00325332",
         "name": "AMERICAN SENIORS HOUSING ASSOCIATION",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 750000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00007880",
         "name": "AMERICA'S CREDIT UNION PAC OF CREDIT UNION NATIONAL ASSOCIATION, INC.",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 750000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00418830",
         "name": "M/I HOMES, INC. POLITICAL ACTION COMMITTEE",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 710000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-11-03"
       },
       {
         "kind": "committee",
+        "committeeId": "C00068692",
         "name": "FEDERAL EXPRESS POLITICAL ACTION COMMITTEE",
         "city": "MEMPHIS",
         "state": "TN",
         "amountCents": 700000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-09-01"
       },
       {
         "kind": "committee",
+        "committeeId": "C00002089",
         "name": "CWA - COPE PCC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 650000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-12-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00414474",
         "name": "AMERIPRISE FINANCIAL INC. PAC (AMERIPRISEPAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 650000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00141218",
         "name": "EXELON CORPORATION POLITICAL ACTION COMMITTEE (EXELON PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 650000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-09-01"
       },
       {
         "kind": "committee",
+        "committeeId": "C00640243",
         "name": "LSEG US HOLDCO INC. PAC",
         "city": "NEW YORK",
         "state": "NY",
         "amountCents": 600000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00479899",
         "name": "WOOLPERT INC PAC",
         "city": "BEAVERCREEK",
         "state": "OH",
         "amountCents": 600000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00040998",
         "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION PAC",
         "city": "DUBLIN",
         "state": "OH",
         "amountCents": 600000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-07-06"
       },
       {
         "kind": "committee",
+        "committeeId": "C00611871",
         "name": "BMO FINANCIAL CORP GOOD GOVERNANCE FUND: FEDERAL (BMO PAC)",
         "city": "CHICAGO",
         "state": "IL",
         "amountCents": 600000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-02-11"
       },
       {
         "kind": "committee",
+        "committeeId": "C00034157",
         "name": "AFLAC PAC",
         "city": "COLUMBUS",
         "state": "GA",
         "amountCents": 600000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-08-25"
       },
       {
         "kind": "committee",
+        "committeeId": "C00066472",
         "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
         "city": "CHICAGO",
         "state": "IL",
         "amountCents": 600000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-04-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00024521",
         "name": "AMERICAN ASSOCIATION FOR JUSTICE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 600000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00105981",
         "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 600000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-07-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00497917",
         "name": "DEPOSITORY TRUST & CLEARING CORPORATION PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 600000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-03-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00002972",
         "name": "THE NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION ACTION COMMITTEE FOR RURAL ELECTRIFICATION (ACRE)",
         "city": "ARLINGTON",
         "state": "VA",
         "amountCents": 600000,
-        "donations": 6
+        "donations": 6,
+        "latestDate": "2026-05-05"
       },
       {
         "kind": "committee",
+        "committeeId": "C00380550",
         "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 550000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-09-18"
       },
       {
         "kind": "individual",
@@ -515,443 +633,553 @@
       },
       {
         "kind": "committee",
+        "committeeId": "C00035519",
         "name": "PNC PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-09-11"
       },
       {
         "kind": "committee",
+        "committeeId": "C00022343",
         "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-07-08"
       },
       {
         "kind": "committee",
+        "committeeId": "C00337626",
         "name": "MORGAN STANLEY POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-07-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00110338",
         "name": "AMERICAN CRYSTAL SUGAR COMPANY PAC",
         "city": "MOORHEAD",
         "state": "MN",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00331694",
         "name": "AMERICA WORKS",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-05-05"
       },
       {
         "kind": "committee",
+        "committeeId": "C00007922",
         "name": "LABORERS INTERNATIONAL UNION PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-05-02"
       },
       {
         "kind": "committee",
+        "committeeId": "C00458935",
         "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-04-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00001016",
         "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00386524",
         "name": "TRUIST FINANCIAL CORPORATION FEDERAL PAC (FORMERLY SUNTRUST BANKS INC. POLITICAL ACTION CO",
         "city": "RICHMOND",
         "state": "VA",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-12-19"
       },
       {
         "kind": "committee",
+        "committeeId": "C00430256",
         "name": "MOLINA HEALTHCARE, INC. PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-11-21"
       },
       {
         "kind": "committee",
+        "committeeId": "C00409714",
         "name": "FINANCIAL SERVICES INSTITUTE, INC. PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-10-20"
       },
       {
         "kind": "committee",
+        "committeeId": "C00479246",
         "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTEE",
         "city": "NEW YORK",
         "state": "NY",
         "amountCents": 500000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-10-10"
       },
       {
         "kind": "committee",
+        "committeeId": "C00104299",
         "name": "JPMORGAN CHASE & CO. PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-08-10"
       },
       {
         "kind": "committee",
+        "committeeId": "C00113241",
         "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
         "city": "ARLINGTON",
         "state": "VA",
         "amountCents": 500000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00128918",
         "name": "PRINCIPAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
         "city": "DES MOINES",
         "state": "IA",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-03-16"
       },
       {
         "kind": "committee",
+        "committeeId": "C00303339",
         "name": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENTS TRUSTS, INC. PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-04-14"
       },
       {
         "kind": "committee",
+        "committeeId": "C00198606",
         "name": "ADTALEM GLOBAL EDUCATION INC POLITICAL ACTION COMMITTEE",
         "city": "DOWNERS GROVE",
         "state": "IL",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-03-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00164145",
         "name": "UNITED SERVICES AUTOMOBILE ASSOCIATION EMPLOYEE PAC - USAA EMPLOYEE PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00388827",
         "name": "ROCKET PAC",
         "city": "LANSING",
         "state": "MI",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00369751",
         "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-08-19"
       },
       {
         "kind": "committee",
+        "committeeId": "C00410407",
         "name": "EDWARD JONES PAC",
         "city": "SAINT LOUIS",
         "state": "MO",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-08-13"
       },
       {
         "kind": "committee",
+        "committeeId": "C00364778",
         "name": "BANK OF AMERICA CORPORATION FEDERAL PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-08-04"
       },
       {
         "kind": "committee",
+        "committeeId": "C00817585",
         "name": "WESTERN ALLIANCE BANCORPORATION POLITICAL ACTION COMMITTEE (WABPAC)",
         "city": "PHOENIX",
         "state": "AZ",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-05-05"
       },
       {
         "kind": "committee",
+        "committeeId": "C00365122",
         "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-12-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00186288",
         "name": "VERIZON WIRELESS COMMUNICATIONS INC./VERIZON WIRELESS GOOD GOVERNMENT CLUB",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-01-07"
       },
       {
         "kind": "committee",
+        "committeeId": "C00238725",
         "name": "NATIONAL AIR TRAFFIC CONTROLLERS PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-06-12"
       },
       {
         "kind": "committee",
+        "committeeId": "C00197228",
         "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00040279",
         "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
         "city": "ABBOTT PARK",
         "state": "IL",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00029447",
         "name": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-16"
       },
       {
         "kind": "committee",
+        "committeeId": "C00012914",
         "name": "AMERICAN LAND TITLE ASSOCIATION TITLE INDUSTRY PAC (TIPAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-16"
       },
       {
         "kind": "committee",
+        "committeeId": "C00400929",
         "name": "CENCORA, INC. PAC",
         "city": "CONSHOHOCKEN",
         "state": "PA",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-12"
       },
       {
         "kind": "committee",
+        "committeeId": "C00009985",
         "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-05-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00188177",
         "name": "H&R BLOCK INC. POLITICAL ACTION COMMITTEE (BLOCKPAC)",
         "city": "KANSAS CITY",
         "state": "MO",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00067504",
         "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION FUND A",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00406215",
         "name": "NATIONWIDE MUTUAL INSURANCE COMPANY FINANCIAL AND INVESTMENTS PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-03-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00763664",
         "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
         "city": "BRENTWOOD",
         "state": "TN",
         "amountCents": 500000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-12-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00076174",
         "name": "NATIONWIDE MUTUAL INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 500000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-08-19"
       },
       {
         "kind": "committee",
+        "committeeId": "C00083535",
         "name": "DUKE ENERGY CORPORATION PAC",
         "city": "CHARLOTTE",
         "state": "NC",
         "amountCents": 500000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00004812",
         "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 500000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00144766",
         "name": "NATIONAL BEER WHOLESALERS ASSOCIATION PAC",
         "city": "ALEXANDRIA",
         "state": "VA",
         "amountCents": 450000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00109017",
         "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
         "city": "DALLAS",
         "state": "TX",
         "amountCents": 450000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00536573",
         "name": "ABBVIE PAC",
         "city": "NORTH CHICAGO",
         "state": "IL",
         "amountCents": 450000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-05-14"
       },
       {
         "kind": "committee",
+        "committeeId": "C00096156",
         "name": "HONEYWELL INTERNATIONAL POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 450000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-05-05"
       },
       {
         "kind": "committee",
+        "committeeId": "C00248716",
         "name": "COMCAST CORPORATION & NBC UNIVERSAL PAC",
         "city": "PHILADELPHIA",
         "state": "PA",
         "amountCents": 450000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00147066",
         "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 450000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2025-12-17"
       },
       {
         "kind": "committee",
+        "committeeId": "C00210617",
         "name": "OHIOHEALTH STAR CORPORATION POLITICAL ACTION COMMITTEE DBA OHIOHEALTH PAC",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 450000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-03-24"
       },
       {
         "kind": "committee",
+        "committeeId": "C00257329",
         "name": "THE PROCTER AND GAMBLE COMPANY",
         "city": "CINCINNATI",
         "state": "OH",
         "amountCents": 400000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00255877",
         "name": "THE OPTIONS CLEARING CORPORATION PAC",
         "city": "CHICAGO",
         "state": "IL",
         "amountCents": 400000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00032698",
         "name": "INDEPENDENT COMMUNITY BANKERS PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 400000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-05-18"
       },
       {
         "kind": "committee",
+        "committeeId": "C00072751",
         "name": "STATE STREET BANK AND TRUST COMPANY VOLUNTARY POLITICAL ACTION COMMITTEE",
         "city": "BOSTON",
         "state": "MA",
         "amountCents": 400000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00001198",
         "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 400000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00197095",
         "name": "NORTHWESTERN MUTUAL FEDERAL POLITICAL ACTION COMMITTEE",
         "city": "MILWAUKEE",
         "state": "WI",
         "amountCents": 400000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00410274",
         "name": "MASTERCARD INTERNATIONAL INC. EMPLOYEES' PAC",
         "city": "PURCHASE",
         "state": "NY",
         "amountCents": 400000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00076810",
         "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 400000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00170258",
         "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 400000,
-        "donations": 4
+        "donations": 4,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "individual",
@@ -1051,83 +1279,103 @@
       },
       {
         "kind": "committee",
+        "committeeId": "C00247569",
         "name": "HEALTHCARE DISTRIBUTION ALLIANCE POLITICAL ACTION COMMITTEE",
         "city": "ARLINGTON",
         "state": "VA",
         "amountCents": 350000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00639138",
         "name": "SAZERAC COMPANY INC PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 350000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00327072",
         "name": "SANTANDER HOLDINGS USA INC. PAC (SANTANDER US PAC)",
         "city": "WYOMISSING",
         "state": "PA",
         "amountCents": 350000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-07-01"
       },
       {
         "kind": "committee",
+        "committeeId": "C00253369",
         "name": "INVESCO HOLDING COMPANY (US), INC. POLITICAL ACTION COMMITTEE",
         "city": "ATLANTA",
         "state": "GA",
         "amountCents": 350000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-06-25"
       },
       {
         "kind": "committee",
+        "committeeId": "C00161901",
         "name": "EQUITABLE HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
         "city": "NEW YORK",
         "state": "NY",
         "amountCents": 350000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-03-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00251876",
         "name": "AMGEN POLITICAL ACTION COMMITTEE",
         "city": "THOUSAND OAKS",
         "state": "CA",
         "amountCents": 350000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-09-10"
       },
       {
         "kind": "committee",
+        "committeeId": "C00034595",
         "name": "WELLS FARGO AND COMPANY EMPLOYEE PAC (AKA WELLS FARGO EMPLOYEE PAC)",
         "city": "MINNEAPOLIS",
         "state": "MN",
         "amountCents": 350000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-12-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00363879",
         "name": "ENTERGY CORPORATION POLITICAL ACTION COMMITTEE (ENPAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 350000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-12-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00448852",
         "name": "BARCLAYS GROUP US INC. POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 350000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-12-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00520973",
         "name": "ICE MILLER PAC",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 350000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-06-09"
       },
       {
         "kind": "individual",
@@ -1147,59 +1395,73 @@
       },
       {
         "kind": "committee",
+        "committeeId": "C00005157",
         "name": "BOILERMAKER-BLACKSMITHS LEGISLATIVE LEAP CAMPAIGN ASSISTANCE FUND",
         "city": "KANSAS CITY",
         "state": "KS",
         "amountCents": 300000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00081414",
         "name": "AMERICAN SUGAR CANE LEAGUE OF USA INC POLITICAL ACTION COMMITTEE",
         "city": "THIBODAUX",
         "state": "LA",
         "amountCents": 300000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00000901",
         "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 300000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-04-20"
       },
       {
         "kind": "committee",
+        "committeeId": "C00451518",
         "name": "CROWE PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 300000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00303024",
         "name": "LOCKHEED MARTIN EMPLOYEES' POLITICAL ACTION COMMITTEE",
         "city": "ARLINGTON",
         "state": "VA",
         "amountCents": 300000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-03-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00078451",
         "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GDC PAC)",
         "city": "FALLS CHURCH",
         "state": "VA",
         "amountCents": 300000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00830208",
         "name": "GE HEALTHCARE TECHNOLOGIES INC. PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 300000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "individual",
@@ -1227,11 +1489,13 @@
       },
       {
         "kind": "committee",
+        "committeeId": "C00354639",
         "name": "FRANKLIN COUNTY DEMOCRATIC PARTY",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 280000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-05-29"
       },
       {
         "kind": "individual",
@@ -1403,387 +1667,483 @@
       },
       {
         "kind": "committee",
+        "committeeId": "C00040394",
         "name": "THE WILLIAMS COMPANIES, INC. PAC",
         "city": "TULSA",
         "state": "OK",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-07-08"
       },
       {
         "kind": "committee",
+        "committeeId": "C00157545",
         "name": "AMERICAN FEDERATION OF TEACHERS COPE- VOLUNTARY A/C",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-09-13"
       },
       {
         "kind": "committee",
+        "committeeId": "C00235762",
         "name": "NAMA-PAC",
         "city": "CHICAGO",
         "state": "IL",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00008474",
         "name": "CITIGROUP INC. POLITICAL ACTION COMMITTEE - FEDERAL (CITIGROUP PAC-FEDERAL)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00107300",
         "name": "AMERICAN AIRLINES",
         "city": "FORT WORTH",
         "state": "TX",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00710848",
         "name": "DMFI PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-09-17"
       },
       {
         "kind": "committee",
+        "committeeId": "C00225342",
         "name": "MCGUIREWOODS",
         "city": "RICHMOND",
         "state": "VA",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-09-01"
       },
       {
         "kind": "committee",
+        "committeeId": "C00165522",
         "name": "BRICKER GRAYDON FEDERAL PAC",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-08-04"
       },
       {
         "kind": "committee",
+        "committeeId": "C00160770",
         "name": "WALGREEN CO PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-05-14"
       },
       {
         "kind": "committee",
+        "committeeId": "C00010868",
         "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES ACEC PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-05-14"
       },
       {
         "kind": "committee",
+        "committeeId": "C00541169",
         "name": "NATIONAL ASSOCIATION OF MANUFACTURERS PAC (NAM-PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00467639",
         "name": "MANAGED FUNDS ASSOCIATION PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00669655",
         "name": "SMUCKERS PAC",
         "city": "ORRVILLE",
         "state": "OH",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-16"
       },
       {
         "kind": "committee",
+        "committeeId": "C00494534",
         "name": "POLITICAL ACTION COMMITTEE/THE BANK OF NEW YORK MELLON CORPORATION-FEDERAL(BNY MELLON-FED)",
         "city": "PITTSBURGH",
         "state": "PA",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-02"
       },
       {
         "kind": "committee",
+        "committeeId": "C00108035",
         "name": "MCKESSON CORPORATION EMPLOYEES POLITICAL FUND",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-05-04"
       },
       {
         "kind": "committee",
+        "committeeId": "C00379768",
         "name": "EXPERIAN NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (EXPERIAN PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-05-04"
       },
       {
         "kind": "committee",
+        "committeeId": "C00000729",
         "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-05-04"
       },
       {
         "kind": "committee",
+        "committeeId": "C00177436",
         "name": "UNUM GROUP POLITICAL ACTION COMMITTEE (UNUMPAC)",
         "city": "CHATTANOOGA",
         "state": "TN",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00197749",
         "name": "TWDC ENTERPRISES 18 CORP. EMPLOYEES PAC AKA 'THE WALT DISNEY COMPANY EMPLOYEES PAC' OR 'DISNEY PAC'",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00167759",
         "name": "PARAMOUNT GLOBAL POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00139519",
         "name": "MOTION PICTURE ASSOCIATION INC POLITICAL ACTION COMMITTEE (MPAAMERICA PAC)",
         "city": "SHERMAN OAKS",
         "state": "CA",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00118943",
         "name": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
         "city": "SPRINGFIELD",
         "state": "MA",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00110577",
         "name": "LINCOLN NATIONAL CORPORATION POLITICAL ACTION COMMITTEE (AKA LINCOLN FINANCIAL GROUP POLIT",
         "city": "FORT WAYNE",
         "state": "IN",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00333104",
         "name": "THE AMERICAN SOCIETY OF PENSION PROFESSIONALS AND ACTUARIES POLITICAL ACTION COMMITTEE (ASPPA-NAPA PAC) A/K/A AMERICAN RETIREMENT ASSOCIATION POLITICAL ACTION COMMITTEE (ARA PAC)",
         "city": "ARLINGTON",
         "state": "VA",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-24"
       },
       {
         "kind": "committee",
+        "committeeId": "C00040923",
         "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00216895",
         "name": "ARNOLD & PORTER KAYE SCHOLER LLP (APKS) PARTNERS POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-02-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00024968",
         "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
         "city": "ALEXANDRIA",
         "state": "VA",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-02-11"
       },
       {
         "kind": "committee",
+        "committeeId": "C00064766",
         "name": "UPSPAC",
         "city": "GAHANNA",
         "state": "OH",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00171843",
         "name": "LIBERTY MUTUAL INSURANCE COMPANY - PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00204453",
         "name": "KING & SPALDING NONPARTISAN COMMITTEE FOR GOOD GOVERNMENT",
         "city": "ATLANTA",
         "state": "GA",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00199257",
         "name": "GENENTECH INC. POLITICAL ACTION COMMITTEE (GENENPAC)",
         "city": "SOUTH SAN FRANCISCO",
         "state": "CA",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-28"
       },
       {
         "kind": "committee",
+        "committeeId": "C00334193",
         "name": "FIRST CITIZENS BANCSHARES INC POLITICAL ACTION COMMITTEE (FIRST CITIZENS BANCSHARES PAC)",
         "city": "RALEIGH",
         "state": "NC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-13"
       },
       {
         "kind": "committee",
+        "committeeId": "C00384818",
         "name": "CVS HEALTH PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-28"
       },
       {
         "kind": "committee",
+        "committeeId": "C00147512",
         "name": "CONGRESSIONAL BLACK CAUCUS PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-25"
       },
       {
         "kind": "committee",
+        "committeeId": "C00542365",
         "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-12-15"
       },
       {
         "kind": "committee",
+        "committeeId": "C00369090",
         "name": "THE WENDY'S COMPANY PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-12-19"
       },
       {
         "kind": "committee",
+        "committeeId": "C00824425",
         "name": "TAFT STETTINIUS & HOLLISTER LLP POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-12-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00379628",
         "name": "NUCOR CORPORATION POLITICAL ACTION COMMITTEE",
         "city": "CHARLOTTE",
         "state": "NC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-12-19"
       },
       {
         "kind": "committee",
+        "committeeId": "C00027359",
         "name": "IRONWORKERS POLITICAL ACTION LEAGUE MULTI CANDIDATE COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-12-19"
       },
       {
         "kind": "committee",
+        "committeeId": "C00492157",
         "name": "INSPIRE BRANDS INC. POLITICAL ACTION COMMITTEE",
         "city": "ATLANTA",
         "state": "GA",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-12-09"
       },
       {
         "kind": "committee",
+        "committeeId": "C00302695",
         "name": "GRANGE MUTUAL CASUALTY COMPANY PAC",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-11-14"
       },
       {
         "kind": "committee",
+        "committeeId": "C00211318",
         "name": "DELOITTE POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-12-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00890590",
         "name": "AXON ENTERPRISE INC POLITICAL ACTION COMMITTEE",
         "city": "SCOTTSDALE",
         "state": "AZ",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-10-06"
       },
       {
         "kind": "committee",
+        "committeeId": "C00873281",
         "name": "ATOMIC CREDIT UNION POLITICAL ACTION COMMITTEE (ACU PAC)",
         "city": "PIKETON",
         "state": "OH",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-11-14"
       },
       {
         "kind": "committee",
+        "committeeId": "C00495002",
         "name": "AMERICAN INVESTMENT COUNCIL POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-10-01"
       },
       {
         "kind": "committee",
+        "committeeId": "C00691634",
         "name": "ADVANCED DRAINAGE SYSTEMS, INC. PAC",
         "city": "HILLIARD",
         "state": "OH",
         "amountCents": 250000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-11-14"
       },
       {
         "kind": "committee",
+        "committeeId": "C00267849",
         "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
         "city": "FORT WORTH",
         "state": "TX",
         "amountCents": 250000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00402107",
         "name": "CUNA MUTUAL HOLDING COMPANY POLITICAL ACTION COMMITTEE/TRUSTAGE PAC",
         "city": "MADISON",
         "state": "WI",
         "amountCents": 250000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "individual",
@@ -1827,179 +2187,223 @@
       },
       {
         "kind": "committee",
+        "committeeId": "C00023580",
         "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 200000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00098061",
         "name": "TARGET CORPORATION CITIZENS POLITICAL FORUM (TARGETCITIZENS POLITICAL FORUM)",
         "city": "MINNEAPOLIS",
         "state": "MN",
         "amountCents": 200000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-07-06"
       },
       {
         "kind": "committee",
+        "committeeId": "C00360362",
         "name": "SCHWAN'S COMPANY POLITICAL ACTION COMMITTEE",
         "city": "MARSHALL",
         "state": "MN",
         "amountCents": 200000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-02"
       },
       {
         "kind": "committee",
+        "committeeId": "C00902783",
         "name": "FLIGHTSAFETY INTERNATIONAL INC. PAC",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 200000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-02"
       },
       {
         "kind": "committee",
+        "committeeId": "C00040535",
         "name": "AMERICAN EXPRESS COMPANY POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 200000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-05-04"
       },
       {
         "kind": "committee",
+        "committeeId": "C00282038",
         "name": "SONY PICTURES ENTERTAINMENT, INC. PAC",
         "city": "CULVER CITY",
         "state": "CA",
         "amountCents": 200000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00360354",
         "name": "AMAZON.COM SERVICES, INC. SEPARATE SEGREGATED FUND (AMAZON PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 200000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00095869",
         "name": "POWERPAC OF THE EDISON ELECTRIC INSTITUTE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 200000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00428623",
         "name": "GOOGLE INC. NETPAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 200000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-25"
       },
       {
         "kind": "committee",
+        "committeeId": "C00410068",
         "name": "FRATERNITY AND SORORITY PAC",
         "city": "ALEXANDRIA",
         "state": "VA",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00091561",
         "name": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION POLITICAL ACTION COM (NARFE-PAC)",
         "city": "ALEXANDRIA",
         "state": "VA",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00235036",
         "name": "ZURICH HOLDING COMPANY OF AMERICA INC. COMMITTEE FOR GOOD GOVERNMENT (Z-PAC, ZURICH PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-11-21"
       },
       {
         "kind": "committee",
+        "committeeId": "C00013342",
         "name": "UNITED MINE WORKERS OF AMERICA",
         "city": "TRIANGLE",
         "state": "VA",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00452748",
         "name": "GREATER OPPORTUNITIES FOR LEADERSHIP DEVELOPMENT (GOLD PAC)",
         "city": "GAITHERSBURG",
         "state": "MD",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-09"
       },
       {
         "kind": "committee",
+        "committeeId": "C00194746",
         "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2025-04-24"
       },
       {
         "kind": "committee",
+        "committeeId": "C00106146",
         "name": "AMERICAN HOSPITAL ASSOCIATION POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-02-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00274431",
         "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00361758",
         "name": "T-MOBILE USA, INC.  POLITICAL ACTION COMMITTEE (T-PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00010983",
         "name": "JOHNSON & JOHNSON PAC",
         "city": "NEW BRUNSWICK",
         "state": "NJ",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00717686",
         "name": "FINANCIAL SERVICES FORUM POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00481309",
         "name": "NETJETS INC. PAC",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-02"
       },
       {
         "kind": "committee",
+        "committeeId": "C00521914",
         "name": "PRIMERICA INC POLITICAL ACTION COMMITTEE (PRIMERICA PAC)",
         "city": "DULUTH",
         "state": "GA",
         "amountCents": 200000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-03-23"
       },
       {
         "kind": "individual",
@@ -2227,67 +2631,83 @@
       },
       {
         "kind": "committee",
+        "committeeId": "C00903054",
         "name": "STEAM FORWARD PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 150000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00384354",
         "name": "MICHIGAN SUGAR COMPANY GROWERS POLITICAL ACTION COMMITTEE",
         "city": "BAY CITY",
         "state": "MI",
         "amountCents": 150000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00343707",
         "name": "MAXIMUS, INC. POLITICAL ACTION COMMITTEE",
         "city": "MC LEAN",
         "state": "VA",
         "amountCents": 150000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00119008",
         "name": "WASTE MANAGEMENT EMPLOYEES BETTER GOVERNMENT FUND",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 150000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-08-19"
       },
       {
         "kind": "committee",
+        "committeeId": "C00904300",
         "name": "ROBIN KELLY FOR SENATE",
         "city": "CHICAGO",
         "state": "IL",
         "amountCents": 150000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00074096",
         "name": "DOW INC. POLITICAL ACTION COMMITTEE",
         "city": "MIDLAND",
         "state": "MI",
         "amountCents": 150000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00515148",
         "name": "NORTHERN TRUST CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (NORTHERN TRUST FEDERAL PAC)",
         "city": "CHICAGO",
         "state": "IL",
         "amountCents": 150000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-10-06"
       },
       {
         "kind": "committee",
+        "committeeId": "C00737940",
         "name": "DICKINSON WRIGHT PLLC PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 150000,
-        "donations": 3
+        "donations": 3,
+        "latestDate": "2026-06-09"
       },
       {
         "kind": "individual",
@@ -2875,307 +3295,383 @@
       },
       {
         "kind": "committee",
+        "committeeId": "C00004325",
         "name": "SEAFARERS POLITICAL ACTIVITY DONATION - SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
         "city": "CAMP SPRINGS",
         "state": "MD",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-07-29"
       },
       {
         "kind": "committee",
+        "committeeId": null,
         "name": "FRIENDS OF FAVOR",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-09-10"
       },
       {
         "kind": "committee",
+        "committeeId": "C00173153",
         "name": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS SEPARATE SEGREGATED FUND (CRNA-PAC)",
         "city": "PARK RIDGE",
         "state": "IL",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-07-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00850339",
         "name": "SAREPTA PAC",
         "city": "SAUSALITO",
         "state": "CA",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00076133",
         "name": "DELTA  AIR LINES INC POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-09-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00376863",
         "name": "WESTFIELD EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE",
         "city": "WESTFIELD CENTER",
         "state": "OH",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-06-03"
       },
       {
         "kind": "committee",
+        "committeeId": "C00008268",
         "name": "TRANSPORT WORKERS UNION POLITICAL CONTRIBUTIONS COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-06-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00376376",
         "name": "THE TRAVELERS COMPANIES, INC. POLITICAL ACTION COMMITTEE (T-PAC)",
         "city": "HARTFORD",
         "state": "CT",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-05-20"
       },
       {
         "kind": "committee",
+        "committeeId": "C00127779",
         "name": "PRUDENTIAL FINANCIAL INC. FEDERAL POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-06-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00278895",
         "name": "NELSON MULLINS RILEY AND SCARBOROUGH",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-06-25"
       },
       {
         "kind": "committee",
+        "committeeId": "C00457234",
         "name": "MARSH & MCLENNAN COMPANIES, INC. PAC (MMCPAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-06-23"
       },
       {
         "kind": "committee",
+        "committeeId": null,
         "name": "FRIENDS OF ERICA CRAWLEY",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-06-12"
       },
       {
         "kind": "committee",
+        "committeeId": "C00312777",
         "name": "COZEN O'CONNOR POLITICAL ACTION COMMITTEE",
         "city": "PHILADELPHIA",
         "state": "PA",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-04-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00411173",
         "name": "COMMERCIAL REAL ESTATE FINANCE COUNCIL PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00586859",
         "name": "MORTGAGE GUARANTY INSURANCE CORPORATION POLITICAL ACTION COMMITTEE ('MGIC-PAC')",
         "city": "MILWAUKEE",
         "state": "WI",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00012328",
         "name": "FLORIDA SUGAR CANE LEAGUE PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00109926",
         "name": "AMALGAMATED SUGAR COMPANY POLITICAL ACTION COMMITTEE",
         "city": "BOISE",
         "state": "ID",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00233304",
         "name": "NAIOP-PAC",
         "city": "HERNDON",
         "state": "VA",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-02"
       },
       {
         "kind": "committee",
+        "committeeId": "C00548198",
         "name": "ELECTRONIC TRANSACTIONS ASSOCIATION POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-02"
       },
       {
         "kind": "committee",
+        "committeeId": "C00894881",
         "name": "DEMOCRATS WIN FUND",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-02"
       },
       {
         "kind": "committee",
+        "committeeId": "C00397554",
         "name": "WORTHINGTON INDUSTRIES PAC",
         "city": "WORTHINGTON",
         "state": "OH",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-05-04"
       },
       {
         "kind": "committee",
+        "committeeId": "C00366013",
         "name": "NASDAQ, INC. PAC (NASDAQ PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-05-04"
       },
       {
         "kind": "committee",
+        "committeeId": "C00217638",
         "name": "INTERNATIONAL COUNCIL OF SHOPPING CENTERS, INC PAC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-05-04"
       },
       {
         "kind": "committee",
+        "committeeId": "C00786764",
         "name": "SIDECAR HEALTH INC. POLITICAL ACTION COMMITTEE",
         "city": "EL SEGUNDO",
         "state": "CA",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-04-27"
       },
       {
         "kind": "committee",
+        "committeeId": "C00302232",
         "name": "COMMUNITY BANKERS ASSOCIATION OF OHIO FEDERAL PAC (CBAO FED PAC)",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-04-27"
       },
       {
         "kind": "committee",
+        "committeeId": "C00161414",
         "name": "PROTECTIVE LIFE CORPORATION FEDERAL POLITICAL ACTION COMMITTEE ('PROTECTPAC')",
         "city": "BIRMINGHAM",
         "state": "AL",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00719393",
         "name": "DISCOVERY COMMUNICATIONS, LLC PAC (WBD PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00486217",
         "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
         "city": "BOSTON",
         "state": "MA",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00213173",
         "name": "K&L GATES LLP POLITICAL ACTION COMMITTEE (DC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00137265",
         "name": "JOHN HANCOCK LIFE INSURANCE COMPANY (USA) FEDERAL POLITICAL ACTION COMMITTEE",
         "city": "BOSTON",
         "state": "MA",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-03-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00388777",
         "name": "SAMMONS ENTERPRISES INC. POLITICAL ACTION COMMITTEE",
         "city": "DALLAS",
         "state": "TX",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-02-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00094581",
         "name": "MUTUAL OF OMAHA COMPANIES PAC (IMPAC)",
         "city": "OMAHA",
         "state": "NE",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-28"
       },
       {
         "kind": "committee",
+        "committeeId": "C00085316",
         "name": "CIGNA CORPORATION POLITICAL ACTION COMMITTEE",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-26"
       },
       {
         "kind": "committee",
+        "committeeId": "C00397851",
         "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
         "city": "SAINT LOUIS",
         "state": "MO",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00354290",
         "name": "AMERICAN FAMILY MUTUAL INSURANCE COMPANY, S.I. FEDERAL PAC (AMFAM PAC)",
         "city": "MADISON",
         "state": "WI",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-31"
       },
       {
         "kind": "committee",
+        "committeeId": "C00360669",
         "name": "SOUTHWEST AIRLINES PILOTS' ASSOCIATION POLITICAL ACTION COMMITTEE (SWAPA PAC)",
         "city": "DALLAS",
         "state": "TX",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-12-30"
       },
       {
         "kind": "committee",
+        "committeeId": "C00161265",
         "name": "OHIO FARM BUREAU FEDERATION INC-AGRICULTURE FOR GOOD GOVERNMENT PAC (OFBF-AGGPAC)",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 100000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-12-30"
       },
       {
         "kind": "committee",
+        "committeeId": null,
         "name": "GREATER COLUMBUS CHAMBER OF COMMERCE",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 80000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-09"
       },
       {
         "kind": "individual",
@@ -3819,51 +4315,63 @@
       },
       {
         "kind": "committee",
+        "committeeId": null,
         "name": "FRIENDS OF SHANNON HARDIN",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 50000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-08-19"
       },
       {
         "kind": "committee",
+        "committeeId": "C00856823",
         "name": "MILLER FOR AMEIRCA",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 50000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-08-03"
       },
       {
         "kind": "committee",
+        "committeeId": "C00359588",
         "name": "BGR GOVERNMENT AFFAIRS, LLC",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 50000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-07-23"
       },
       {
         "kind": "committee",
+        "committeeId": "C00254656",
         "name": "SUGAR CANE GROWERS COOPERATIVE OF FLORIDA (PAC)",
         "city": "BELLE GLADE",
         "state": "FL",
         "amountCents": 50000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00164939",
         "name": "MINN-DAK FARMERS COOPERATIVE SUGAR PAC (MDSPAC)",
         "city": "WAHPETON",
         "state": "ND",
         "amountCents": 50000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-29"
       },
       {
         "kind": "committee",
+        "committeeId": "C00388819",
         "name": "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION POLITICAL ACTION COMMITTEE (PCMA PAC)",
         "city": "WASHINGTON",
         "state": "DC",
         "amountCents": 50000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-31"
       },
       {
         "kind": "individual",
@@ -3875,11 +4383,13 @@
       },
       {
         "kind": "committee",
+        "committeeId": null,
         "name": "CHERYL BROOKS SULLIVAN COMMITTEE",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 35000,
-        "donations": 2
+        "donations": 2,
+        "latestDate": "2026-06-09"
       },
       {
         "kind": "individual",
@@ -4579,11 +5089,13 @@
       },
       {
         "kind": "committee",
+        "committeeId": null,
         "name": "FRIENDS FOR BANKSTON",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 25000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-03-31"
       },
       {
         "kind": "individual",
@@ -4883,27 +5395,33 @@
       },
       {
         "kind": "committee",
+        "committeeId": null,
         "name": "FRIENDS OF MEREDITH LAWSON-ROWE",
         "city": "REYNOLDSBURG",
         "state": "OH",
         "amountCents": 15000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-06-05"
       },
       {
         "kind": "committee",
+        "committeeId": null,
         "name": "CHIPPS FOR MADISON TOWNSHIP",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 15000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2026-06-09"
       },
       {
         "kind": "committee",
+        "committeeId": null,
         "name": "FRIENDS OF HEARCEL CRAIG",
         "city": "COLUMBUS",
         "state": "OH",
         "amountCents": 15000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-12-30"
       },
       {
         "kind": "individual",
@@ -4995,19 +5513,23 @@
       },
       {
         "kind": "committee",
+        "committeeId": "C00672295",
         "name": "FRIENDS OF LUCY MCBATH INC.",
         "city": "MARIETTA",
         "state": "GA",
         "amountCents": 10000,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-10-06"
       },
       {
         "kind": "committee",
+        "committeeId": "C00605477",
         "name": "CLARKE FOR CONGRESS",
         "city": "BROOKLYN",
         "state": "NY",
         "amountCents": 8333,
-        "donations": 1
+        "donations": 1,
+        "latestDate": "2025-05-15"
       },
       {
         "kind": "individual",
@@ -5309,7 +5831,7 @@
     "itemizedThrough": "2026-09-30",
     "contributorsSource": {
       "url": "https://www.fec.gov/data/receipts/?committee_id=C00507368&two_year_transaction_period=2026",
-      "retrieved": "2026-12-30"
+      "retrieved": "2026-12-31"
     }
   },
   {
@@ -5317,7 +5839,7 @@
     "fecCandidateId": "H0OH03137",
     "source": {
       "url": "https://www.fec.gov/data/candidate/H0OH03137/",
-      "retrieved": "2026-12-30"
+      "retrieved": "2026-12-31"
     }
   }
 ]
