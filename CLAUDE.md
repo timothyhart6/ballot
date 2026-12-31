@@ -65,6 +65,12 @@ Concepts already covered (build on these; don't re-explain from scratch):
   missing key is a type error), object rest (`const { a, ...rest } = obj`), function
   hoisting, JSX fragments (`<>...</>`), and why `x!` is a cast to avoid. Vitest's
   `toMatchObject`, `toContainEqual`, and `expect.objectContaining`; RTL's `within`.
+- Regular expression literals (groups, `g`, `matchAll`, `replace` with a function), a
+  function passed in as a parameter, `||` to chain sort comparators, `.at(-1)`, and
+  generic types (`Cutoff<T>`). React: generic components, `ReactNode`, a prop that is a
+  render function, `cond && <X />` (and its `0` trap), `className`, `<details>`/`<summary>`,
+  a side-effect CSS import, prop drilling. Tests: `toBeVisible` vs `toBeInTheDocument`,
+  `{ hidden: true }`, `fireEvent`, `rerender`, `toHaveClass`.
 
 ## Stack
 
@@ -241,11 +247,23 @@ a deployed page, and each is taken through QRSPI on its own branch.
      against Sherrod Brown's 2026 data.
    - **Done: outside spending.** Independent expenditures (FEC Schedule E) for and against
      each candidate, separate from money raised: a total per side and the top 5 spenders
-     (ties shown), each labeled by type (super PAC, PAC, party, ...). Counted from regular
+     (ties shown), each labeled by type (super PAC, PAC, party, ...; the label was dropped
+     in the candidate card). Counted from regular
      reports only, primary and general combined. Fetched from OpenFEC with the campaign
      finance; nothing was hand-sourced. Beatty shows $10 for her (the Sierra Club's super
      PAC); Dulaney shows none reported, since his only spending is in a 24/48-hour notice.
-   - **Next: the all-contributors page.** A second page listing every contributor; needs
+   - **Done: the candidate card.** Each candidate is a card: name, then "Raised", "Spent
+     for", and "Spent against", each a total that opens (`<details>`) to a two-column table
+     of the top 5, amount then donor. Exactly 5: ties go to the most recent donation, and a
+     line counts the tied ones left out ("and 26 others also gave $10,000.00"). A committee
+     shows its short name and the organization behind it (or "leadership PAC of …"), from
+     a third fetched file, `committees.json`. Sources are small print at the bottom of the
+     card. A candidate with nothing to show gets one line. The site's first stylesheet.
+   - **Next: donor details.** What each donor is: industry (OpenSecrets bulk data, or
+     hand-entered labels), hand-curated short names, and confirmed leadership PAC sponsors.
+     Researched in the candidate-card slice: the FEC has no industry codes, LittleSis and
+     the Lobbying Disclosure API (lda.gov) are live, the OpenSecrets API is gone.
+   - **Then: the all-contributors page.** A second page listing every contributor; needs
      client-side routing and a CloudFront change so deep URLs work, and an ADR for the
      URL scheme. The data is already in `campaign-finance.json`.
    - Then social media, voting record, endorsements.
@@ -275,7 +293,9 @@ this project.
 
 Frontend principle, since Tim expects to redesign the page as he learns front end: keep
 data, components, and styling separate. Components take typed data as input and never
-know where it came from; layout and sizing live in CSS, not component logic.
+know where it came from; layout and sizing live in CSS, not component logic. All styling
+is in `src/web/styles.css` (plain CSS, imported once in `main.tsx`); components only add
+class names. Tailwind was considered and set aside for now; revisit with a redesign.
 
 ## To do
 
@@ -341,6 +361,24 @@ Smaller items deferred on purpose, kept here so they aren't forgotten:
   - *Special elections.* Only `P2026`/`G2026` designations count. Brown's Senate race is a
     special election, and his Schedule E has `S2026` (and `O2026`) rows; the donor list and
     outside spending filters would drop them. Revisit before adding that race.
+  - *Donor short names.* A PAC's short name is the parenthetical in its FEC name
+    ("BANKPAC", "AICPA PAC"), or the full name when there isn't one, which can be long
+    ("MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF ...").
+    Revisit with the donor-industry slice: a hand-curated table keyed by committee ID, with
+    the parenthetical as the fallback.
+  - *Leadership PAC sponsors.* A leadership PAC's sponsor is read from the FEC's sponsor list,
+    else from the surname it writes where other committees name their organization. America
+    Works Federal PAC has an empty sponsor entry, and its sponsor ID (`S6OH00379`) matches no
+    FEC candidate, so it shows "BROWN": probably Sherrod Brown, but the FEC doesn't confirm it.
+    Revisit with the donor-industry slice: hand-curated sponsors, confirmed from another source.
+  - *Ties on the same day.* The top 5 breaks a tie by the most recent donation; when that
+    date is also tied, the FEC's own order decides. In Beatty's data four $10,000 givers
+    last gave on Sep 29, 2026, so a re-fetch could show a different fifth. Tim chose to
+    leave it; an alphabetical last resort would make it stable.
+  - *Names in capitals.* Committee short names and organizations are shown as the FEC
+    writes them, in capitals ("BANKPAC", "AMERICAN BANKERS ASSOCIATION (ABA)"). Only a
+    leadership PAC sponsor is recased ("James E Clyburn"). Recasing mechanically breaks
+    acronyms and names like McDonald; fix with the hand-curated short names.
   - *Scaling to big races.* Fetching every itemized donation works for Beatty (1,383 rows,
     14 calls) but not Sherrod Brown (651,090 rows, ~6,500 calls). The key's rate-limit
     header says 60; api.data.gov's documented default is 1,000/hour. The top 5 only needs
@@ -394,9 +432,10 @@ npm run test:watch # vitest — re-runs tests on file save
 npm run check      # typecheck, then tests only if types pass
 npm run dev:web    # vite — local dev server for the site, reloads on save
 npm run build:web  # vite build — production build to dist-site/
-npm run fetch:finance # fetch FEC campaign finance and outside spending for the 3rd District
-                      # race into src/data/fetched/campaign-finance.json and
-                      # outside-spending.json (~25 API calls); commit both
+npm run fetch:finance # fetch FEC campaign finance, outside spending, and the details of
+                      # every committee in them for the 3rd District race, into
+                      # src/data/fetched/campaign-finance.json, outside-spending.json,
+                      # and committees.json (~29 API calls); commit all three
 npm run preview:web # vite preview — serves dist-site/ locally, as it will be deployed
 ```
 
